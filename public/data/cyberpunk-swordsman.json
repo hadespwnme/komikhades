@@ -1,19 +1,18 @@
 {
   "slug": "cyberpunk-swordsman",
   "title": "Cyberpunk Swordsman",
-  "thumbnail": "https://cdn.shinigami.gg/assets/cover/banner_1793889111946_uzb2mk.jpg",
-  "alt_title": "사이버펑크 협객전",
+  "thumbnail": "https://thumbnail.komiku.org/new/img/images/2026/11/05/20261105234516_6e3092f6ffb20856_8e3c8adc.jpg?w=1200",
+  "alt_title": "Pendekar Pedang Cyberpunk",
   "type": "Manhwa",
   "genres": [
     "Action",
     "Martial Arts",
     "Murim"
   ],
-  "author": "Kim Jong-seop",
-  "status": 1,
-  "synopsis": "Dari author yang mengerjakan Sichuan Tang Family.\n\nSetelah menuntaskan misi balas dendamnya, pendekar pedang yang dikenal sebagai \"Blood Immortal Kunlun\" memejamkan matanya untuk terakhir kali.\n\nSaat membuka mata kembali, ia mendapati dirinya berada di tempat pembuangan barang bekas di sebuah kota futuristik dan terlahir kembali sebagai \"Ash,\" sesosok makhluk humanoid yang dirakit dari rongsokan logam.\n\nTubuh mekanis, tanpa dantian ataupun energi internal.\n\nNamun… ia menyadari bahwa ia mampu mengalirkan listrik untuk melancarkan teknik bela dirinya.\n\n“Aku menuntut balas.”\n\nPada diri Akina, gadis yang membangkitkannya kembali, ia melihat bayangan dirinya di masa lalu.\n\nMeski sangat memahami kehampaan yang menanti di ujung jalan penuh dendam, ia kembali menggenggam pedangnya—kali ini, demi melindunginya.\n\nDi dunia yang didominasi oleh persenjataan canggih, seorang pendekar yang menguasai seni bela diri kuno telah kembali.",
-  "source": "shinigami",
-  "shinigami_manga_id": "b7baac67-f6ce-4e8f-a7d0-cbf6c6c0f045",
+  "author": "",
+  "status": "",
+  "synopsis": "Di kota futuristis yang dikuasai korporasi, teknologi implan dan kecerdasan buatan menentukan status setiap manusia. Seorang pendekar misterius bernama Kairo hidup sebagai pemburu bayaran, mengandalkan pedang berenergi dan tubuh yang telah diperkuat secara ilegal. Rutinitasnya berubah setelah ia menerima misi untuk mengawal seorang peretas muda yang membawa data rahasia tentang proyek pengendalian pikiran.\n\nDalam pelariannya dari pasukan korporasi, Kairo mulai mempertanyakan masa lalunya dan alasan tubuhnya terus mengalami kerusakan. Bersama sang peretas, ia menyusuri distrik kumuh, pasar gelap, dan menara elite untuk mengungkap konspirasi yang dapat mengubah tatanan kota. Di tengah bentrokan antara manusia, mesin, dan kelompok pemberontak, Kairo harus memilih antara menjadi senjata yang sempurna atau merebut kembali kehendak bebasnya.",
+  "source": "komiku",
   "chapters": [
     {
       "slug": "cyberpunk-swordsman-chapter-1",
@@ -180,8 +179,7 @@
         "https://img.komiku.org/upload5/cyberpunk-swordsman/1/2026-11-05/40_part4.webp",
         "https://img.komiku.org/upload5/cyberpunk-swordsman/1/2026-11-05/41.webp",
         "https://img.komiku.org/upload5/cyberpunk-swordsman/1/2026-11-05/42.webp"
-      ],
-      "shinigami_chapter_id": "36efa888-a2f8-4cc7-8f88-98b162a8c04e"
+      ]
     },
     {
       "slug": "cyberpunk-swordsman-chapter-2",
@@ -275,8 +273,7 @@
         "https://img.komiku.org/upload5/cyberpunk-swordsman/2/2026-11-06/22_part2.webp",
         "https://img.komiku.org/upload5/cyberpunk-swordsman/2/2026-11-06/23.webp",
         "https://img.komiku.org/upload5/cyberpunk-swordsman/2/2026-11-06/24.webp"
-      ],
-      "shinigami_chapter_id": "dad53843-b9a8-4327-89c8-435f2e7ff3de"
+      ]
     },
     {
       "slug": "cyberpunk-swordsman-chapter-3",
@@ -372,8 +369,7 @@
         "https://img.komiku.org/upload5/cyberpunk-swordsman/3/2026-11-06/22_part4.webp",
         "https://img.komiku.org/upload5/cyberpunk-swordsman/3/2026-11-06/23.webp",
         "https://img.komiku.org/upload5/cyberpunk-swordsman/3/2026-11-06/24.webp"
-      ],
-      "shinigami_chapter_id": "23339d96-b485-4d39-bc73-3db96f789cfc"
+      ]
     },
     {
       "slug": "cyberpunk-swordsman-chapter-4",
@@ -476,8 +472,7 @@
         "https://img.komiku.org/upload5/cyberpunk-swordsman/4/2026-11-06/24_part3.webp",
         "https://img.komiku.org/upload5/cyberpunk-swordsman/4/2026-11-06/25.webp",
         "https://img.komiku.org/upload5/cyberpunk-swordsman/4/2026-11-06/26.webp"
-      ],
-      "shinigami_chapter_id": "6c245d35-ddba-4c34-92f2-5319877b018d"
+      ]
     },
     {
       "slug": "cyberpunk-swordsman-chapter-5",
@@ -577,13 +572,12 @@
         "https://img.komiku.org/upload5/cyberpunk-swordsman/5/2026-11-06/23_part4.webp",
         "https://img.komiku.org/upload5/cyberpunk-swordsman/5/2026-11-06/24.webp",
         "https://img.komiku.org/upload5/cyberpunk-swordsman/5/2026-11-06/25.webp"
-      ],
-      "shinigami_chapter_id": "fed6e11f-9ba2-4cf9-b299-fb9c52ad2bf4"
+      ]
     },
     {
       "slug": "cyberpunk-swordsman-chapter-6",
       "number": "6",
-      "date": "07/11/2026",
+      "date": "06/11/2026",
       "chapter_id": 0,
       "page_count": 92,
       "pages": [
@@ -679,13 +673,12 @@
         "https://img.komiku.org/upload5/cyberpunk-swordsman/6/2026-11-06/24_part2.webp",
         "https://img.komiku.org/upload5/cyberpunk-swordsman/6/2026-11-06/25.webp",
         "https://img.komiku.org/upload5/cyberpunk-swordsman/6/2026-11-06/26.webp"
-      ],
-      "shinigami_chapter_id": "c9c17264-2b10-4dc6-acd2-2ec9314bac97"
+      ]
     },
     {
       "slug": "cyberpunk-swordsman-chapter-7",
       "number": "7",
-      "date": "13/11/2026",
+      "date": "14/11/2026",
       "chapter_id": 0,
       "page_count": 103,
       "pages": [
@@ -792,8 +785,7 @@
         "https://img.komiku.org/upload5/cyberpunk-swordsman/7/2026-11-13/26_part4_586df4.webp",
         "https://img.komiku.org/upload5/cyberpunk-swordsman/7/2026-11-13/27_afe97b.webp",
         "https://img.komiku.org/upload5/cyberpunk-swordsman/7/2026-11-13/28_9058ea.webp"
-      ],
-      "shinigami_chapter_id": "745691e8-c7b3-47be-8eec-f3574356a09d"
+      ]
     },
     {
       "slug": "cyberpunk-swordsman-chapter-8",
@@ -900,13 +892,12 @@
         "https://img.komiku.org/upload5/cyberpunk-swordsman/8/2026-11-14/25_part4_82a6a6.webp",
         "https://img.komiku.org/upload5/cyberpunk-swordsman/8/2026-11-14/26_09f726.webp",
         "https://img.komiku.org/upload5/cyberpunk-swordsman/8/2026-11-14/27_80eb37.webp"
-      ],
-      "shinigami_chapter_id": "01d89120-1a1e-4de2-84e3-04706287ff01"
+      ]
     },
     {
       "slug": "cyberpunk-swordsman-chapter-9",
       "number": "9",
-      "date": "21/11/2026",
+      "date": "22/11/2026",
       "chapter_id": 0,
       "page_count": 104,
       "pages": [
@@ -1014,13 +1005,12 @@
         "https://img.komiku.org/upload5/cyberpunk-swordsman/9/2026-11-21/27_part4_3ad130.webp",
         "https://img.komiku.org/upload5/cyberpunk-swordsman/9/2026-11-21/28_part1_b464e0.webp",
         "https://img.komiku.org/upload5/cyberpunk-swordsman/9/2026-11-21/28_part2_fe9449.webp"
-      ],
-      "shinigami_chapter_id": "fa67fe53-82e8-4b7a-851f-0b0bb0d2063e"
+      ]
     },
     {
       "slug": "cyberpunk-swordsman-chapter-10",
       "number": "10",
-      "date": "21/11/2026",
+      "date": "22/11/2026",
       "chapter_id": 0,
       "page_count": 108,
       "pages": [
@@ -1132,8 +1122,7 @@
         "https://img.komiku.org/upload5/cyberpunk-swordsman/10/2026-11-21/28_part1_97e441.webp",
         "https://img.komiku.org/upload5/cyberpunk-swordsman/10/2026-11-21/28_part2_cd78f4.webp",
         "https://img.komiku.org/upload5/cyberpunk-swordsman/10/2026-11-21/28_part3_e2a2e0.webp"
-      ],
-      "shinigami_chapter_id": "f51dbb31-8a16-4d55-b92b-c6bed39ecc2c"
+      ]
     },
     {
       "slug": "cyberpunk-swordsman-chapter-11",
@@ -1238,8 +1227,7 @@
         "https://img.komiku.org/upload5/cyberpunk-swordsman/11/2026-11-27/25_part2.webp",
         "https://img.komiku.org/upload5/cyberpunk-swordsman/11/2026-11-27/25_part3.webp",
         "https://img.komiku.org/upload5/cyberpunk-swordsman/11/2026-11-27/26.webp"
-      ],
-      "shinigami_chapter_id": "03e8fe0e-e1c5-4eaf-af8b-ab70be6574df"
+      ]
     },
     {
       "slug": "cyberpunk-swordsman-chapter-12",
@@ -1347,8 +1335,7 @@
         "https://img.komiku.org/upload5/cyberpunk-swordsman/12/2026-11-27/25_part4.webp",
         "https://img.komiku.org/upload5/cyberpunk-swordsman/12/2026-11-27/25_part5.webp",
         "https://img.komiku.org/upload5/cyberpunk-swordsman/12/2026-11-27/26.webp"
-      ],
-      "shinigami_chapter_id": "bf116608-ff76-47bc-ae6b-af2e1e586acf"
+      ]
     }
   ]
 }

@@ -1,110 +1,576 @@
 {
   "slug": "from-goblin-to-goblin-god",
-  "title": "From Goblin To Goblin God",
-  "thumbnail": "https://cdn.shinigami.gg/assets/cover/cc8e39a5d7f8.jpeg",
-  "alt_title": "从哥布林到哥布林神 | Goblin's Ascent: From Loser to Winner | Cong Ge Bu Lin Dao Ge Bu Lin Shen | From Goblin to Goblin God | ゴッドゴブリン〜異世界で始まる無双ライフ〜 | God Goblin: Isekai de Hajimaru Musou Life | Goblin's Life Simulator | Chuyển Sinh Thành Goblin | Từ Goblin Thành Thần Goblin | GOBLIN RUCHACZ | ゴッドゴブリン〜異世界で始まる無双ライフ〜 / 从哥布林到哥布林神 | A Ascensão do Goblin: De Fracassado a Lenda | Cóng Gē Bù Lín Dào Gē Bù Lín Shén | De duende a Dios Goblin | From Goblin to Goblin-God - Goblin's Life Simulator | Gobelin : Évolution Infinie | God Goblin | Kebangkitan Goblin: Dari Pecundang Jadi Pemenang",
+  "title": "From Goblin to Goblin God",
+  "thumbnail": "https://thumbnail.komiku.org/uploads/manga/from-goblin-to-goblin-god/manga_thumbnail-A2-From-Goblin-to-Goblin-God.jpg?w=1200",
+  "alt_title": "Dari Goblin Menjadi Dewa Goblin",
   "type": "Manhua",
   "genres": [
     "Action",
-    "Adventure",
     "Fantasy",
-    "Drama",
-    "Horror",
-    "Supernatural",
-    "Ecchi",
-    "Isekai"
+    "Reincarnation",
+    "Shounen"
   ],
-  "author": "淮南为橘., Origin Grid Comics",
-  "status": 1,
-  "synopsis": "Lin Tian bereinkarnasi menjadi goblin makhluk sihir terlemah di dunia dan awalnya dia harus bersembunyi Namun dia berhasil membangkitkan potensi penuhnya sebagai goblin Dia diberkahi dengan banyak keturunan dan semakin banyak anak yang dia miliki Lin Tian akan semakin kuat berkat bantuan dari para dewa",
-  "source": "shinigami",
-  "shinigami_manga_id": "9c356f48-035c-40b4-9834-c491e031fb0f",
+  "author": "Hwang Seong-guk",
+  "status": "Ongoing",
+  "synopsis": "Cerita ini mengikuti perjalanan seorang Goblin yang sederhana namun gigih, yang terlahir dalam dunia yang keras dan penuh bahaya. Dengan tekad kuat dan keinginan untuk bertahan hidup, dia berusaha melewati berbagai tantangan yang menguji keberanian dan kecerdasannya. Sepanjang perjalanan, Goblin ini bertemu berbagai makhluk dan individu yang memperluas pandangannya tentang dunia serta kekuatan yang tersembunyi dalam dirinya.\r\nDalam prosesnya, sang Goblin tidak hanya memperkuat dirinya secara fisik, tetapi juga spiritual dan mental. Dengan setiap pertempuran dan rintangan yang dihadapi, ia semakin mendekati tujuan tertingginya yaitu menjadi Dewa Goblin, sosok legendaris yang memiliki kekuatan luar biasa dan pengaruh besar dalam dunia mereka. Kisah ini menyuguhkan perpaduan antara petualangan, perjuangan, dan pertumbuhan diri yang inspiratif bagi para pembaca.",
+  "source": "komiku",
   "chapters": [
     {
-      "slug": "from-goblin-to-goblin-god-chapter-1",
-      "number": "1",
-      "date": "22/11/2024",
+      "slug": "from-goblin-to-goblin-god-chapter-01",
+      "number": "01",
+      "date": "13/07/2024",
       "chapter_id": 0,
-      "page_count": 0,
-      "pages": [],
-      "shinigami_chapter_id": "0c85dd6b-bf3d-40f1-bb61-daaae6bf790f"
+      "page_count": 89,
+      "pages": [
+        "https://img.komiku.org/uploads2/2836772-1.jpg",
+        "https://img.komiku.org/uploads2/2836772-2.jpg",
+        "https://img.komiku.org/uploads2/2836772-3_part1.jpg",
+        "https://img.komiku.org/uploads2/2836772-3_part2.jpg",
+        "https://img.komiku.org/uploads2/2836772-3_part3.jpg",
+        "https://img.komiku.org/uploads2/2836772-3_part4.jpg",
+        "https://img.komiku.org/uploads2/2836772-3_part5.jpg",
+        "https://img.komiku.org/uploads2/2836772-3_part6.jpg",
+        "https://img.komiku.org/uploads2/2836772-4_part1.jpg",
+        "https://img.komiku.org/uploads2/2836772-4_part2.jpg",
+        "https://img.komiku.org/uploads2/2836772-4_part3.jpg",
+        "https://img.komiku.org/uploads2/2836772-4_part4.jpg",
+        "https://img.komiku.org/uploads2/2836772-4_part5.jpg",
+        "https://img.komiku.org/uploads2/2836772-4_part6.jpg",
+        "https://img.komiku.org/uploads2/2836772-5_part1.jpg",
+        "https://img.komiku.org/uploads2/2836772-5_part2.jpg",
+        "https://img.komiku.org/uploads2/2836772-5_part3.jpg",
+        "https://img.komiku.org/uploads2/2836772-5_part4.jpg",
+        "https://img.komiku.org/uploads2/2836772-5_part5.jpg",
+        "https://img.komiku.org/uploads2/2836772-6_part1.jpg",
+        "https://img.komiku.org/uploads2/2836772-6_part2.jpg",
+        "https://img.komiku.org/uploads2/2836772-6_part3.jpg",
+        "https://img.komiku.org/uploads2/2836772-6_part4.jpg",
+        "https://img.komiku.org/uploads2/2836772-6_part5.jpg",
+        "https://img.komiku.org/uploads2/2836772-6_part6.jpg",
+        "https://img.komiku.org/uploads2/2836772-7_part1.jpg",
+        "https://img.komiku.org/uploads2/2836772-7_part2.jpg",
+        "https://img.komiku.org/uploads2/2836772-7_part3.jpg",
+        "https://img.komiku.org/uploads2/2836772-7_part4.jpg",
+        "https://img.komiku.org/uploads2/2836772-7_part5.jpg",
+        "https://img.komiku.org/uploads2/2836772-7_part6.jpg",
+        "https://img.komiku.org/uploads2/2836772-8_part1.jpg",
+        "https://img.komiku.org/uploads2/2836772-8_part2.jpg",
+        "https://img.komiku.org/uploads2/2836772-8_part3.jpg",
+        "https://img.komiku.org/uploads2/2836772-8_part4.jpg",
+        "https://img.komiku.org/uploads2/2836772-8_part5.jpg",
+        "https://img.komiku.org/uploads2/2836772-9_part1.jpg",
+        "https://img.komiku.org/uploads2/2836772-9_part2.jpg",
+        "https://img.komiku.org/uploads2/2836772-9_part3.jpg",
+        "https://img.komiku.org/uploads2/2836772-9_part4.jpg",
+        "https://img.komiku.org/uploads2/2836772-9_part5.jpg",
+        "https://img.komiku.org/uploads2/2836772-10_part1.jpg",
+        "https://img.komiku.org/uploads2/2836772-10_part2.jpg",
+        "https://img.komiku.org/uploads2/2836772-10_part3.jpg",
+        "https://img.komiku.org/uploads2/2836772-11_part1.jpg",
+        "https://img.komiku.org/uploads2/2836772-11_part2.jpg",
+        "https://img.komiku.org/uploads2/2836772-11_part3.jpg",
+        "https://img.komiku.org/uploads2/2836772-12_part1.jpg",
+        "https://img.komiku.org/uploads2/2836772-12_part2.jpg",
+        "https://img.komiku.org/uploads2/2836772-13_part1.jpg",
+        "https://img.komiku.org/uploads2/2836772-13_part2.jpg",
+        "https://img.komiku.org/uploads2/2836772-13_part3.jpg",
+        "https://img.komiku.org/uploads2/2836772-13_part4.jpg",
+        "https://img.komiku.org/uploads2/2836772-14_part1.jpg",
+        "https://img.komiku.org/uploads2/2836772-14_part2.jpg",
+        "https://img.komiku.org/uploads2/2836772-14_part3.jpg",
+        "https://img.komiku.org/uploads2/2836772-14_part4.jpg",
+        "https://img.komiku.org/uploads2/2836772-14_part5.jpg",
+        "https://img.komiku.org/uploads2/2836772-15_part1.jpg",
+        "https://img.komiku.org/uploads2/2836772-15_part2.jpg",
+        "https://img.komiku.org/uploads2/2836772-15_part3.jpg",
+        "https://img.komiku.org/uploads2/2836772-15_part4.jpg",
+        "https://img.komiku.org/uploads2/2836772-15_part5.jpg",
+        "https://img.komiku.org/uploads2/2836772-15_part6.jpg",
+        "https://img.komiku.org/uploads2/2836772-16_part1.jpg",
+        "https://img.komiku.org/uploads2/2836772-16_part2.jpg",
+        "https://img.komiku.org/uploads2/2836772-16_part3.jpg",
+        "https://img.komiku.org/uploads2/2836772-16_part4.jpg",
+        "https://img.komiku.org/uploads2/2836772-16_part5.jpg",
+        "https://img.komiku.org/uploads2/2836772-17_part1.jpg",
+        "https://img.komiku.org/uploads2/2836772-17_part2.jpg",
+        "https://img.komiku.org/uploads2/2836772-17_part3.jpg",
+        "https://img.komiku.org/uploads2/2836772-17_part4.jpg",
+        "https://img.komiku.org/uploads2/2836772-17_part5.jpg",
+        "https://img.komiku.org/uploads2/2836772-17_part6.jpg",
+        "https://img.komiku.org/uploads2/2836772-18_part1.jpg",
+        "https://img.komiku.org/uploads2/2836772-18_part2.jpg",
+        "https://img.komiku.org/uploads2/2836772-18_part3.jpg",
+        "https://img.komiku.org/uploads2/2836772-18_part4.jpg",
+        "https://img.komiku.org/uploads2/2836772-18_part5.jpg",
+        "https://img.komiku.org/uploads2/2836772-18_part6.jpg",
+        "https://img.komiku.org/uploads2/2836772-19_part1.jpg",
+        "https://img.komiku.org/uploads2/2836772-19_part2.jpg",
+        "https://img.komiku.org/uploads2/2836772-19_part3.jpg",
+        "https://img.komiku.org/uploads2/2836772-20.jpg",
+        "https://img.komiku.org/uploads2/2836772-21_part1.jpg",
+        "https://img.komiku.org/uploads2/2836772-21_part2.jpg",
+        "https://img.komiku.org/uploads2/2836772-22_part1.jpg",
+        "https://img.komiku.org/uploads2/2836772-22_part2.jpg"
+      ]
     },
     {
-      "slug": "from-goblin-to-goblin-god-chapter-2",
-      "number": "2",
-      "date": "22/11/2024",
+      "slug": "from-goblin-to-goblin-god-chapter-02",
+      "number": "02",
+      "date": "13/07/2024",
       "chapter_id": 0,
-      "page_count": 0,
-      "pages": [],
-      "shinigami_chapter_id": "e9ccd35a-9b37-43bf-83d6-5e51dff4cd6c"
+      "page_count": 73,
+      "pages": [
+        "https://img.komiku.org/uploads2/2836764-1.jpg",
+        "https://img.komiku.org/uploads2/2836764-2.jpg",
+        "https://img.komiku.org/uploads2/2836764-3.jpg",
+        "https://img.komiku.org/uploads2/2836764-4_part1.jpg",
+        "https://img.komiku.org/uploads2/2836764-4_part2.jpg",
+        "https://img.komiku.org/uploads2/2836764-4_part3.jpg",
+        "https://img.komiku.org/uploads2/2836764-4_part4.jpg",
+        "https://img.komiku.org/uploads2/2836764-4_part5.jpg",
+        "https://img.komiku.org/uploads2/2836764-5_part1.jpg",
+        "https://img.komiku.org/uploads2/2836764-5_part2.jpg",
+        "https://img.komiku.org/uploads2/2836764-5_part3.jpg",
+        "https://img.komiku.org/uploads2/2836764-5_part4.jpg",
+        "https://img.komiku.org/uploads2/2836764-5_part5.jpg",
+        "https://img.komiku.org/uploads2/2836764-5_part6.jpg",
+        "https://img.komiku.org/uploads2/2836764-6_part1.jpg",
+        "https://img.komiku.org/uploads2/2836764-6_part2.jpg",
+        "https://img.komiku.org/uploads2/2836764-6_part3.jpg",
+        "https://img.komiku.org/uploads2/2836764-6_part4.jpg",
+        "https://img.komiku.org/uploads2/2836764-6_part5.jpg",
+        "https://img.komiku.org/uploads2/2836764-6_part6.jpg",
+        "https://img.komiku.org/uploads2/2836764-7_part1.jpg",
+        "https://img.komiku.org/uploads2/2836764-7_part2.jpg",
+        "https://img.komiku.org/uploads2/2836764-7_part3.jpg",
+        "https://img.komiku.org/uploads2/2836764-7_part4.jpg",
+        "https://img.komiku.org/uploads2/2836764-7_part5.jpg",
+        "https://img.komiku.org/uploads2/2836764-7_part6.jpg",
+        "https://img.komiku.org/uploads2/2836764-8_part1.jpg",
+        "https://img.komiku.org/uploads2/2836764-8_part2.jpg",
+        "https://img.komiku.org/uploads2/2836764-8_part3.jpg",
+        "https://img.komiku.org/uploads2/2836764-8_part4.jpg",
+        "https://img.komiku.org/uploads2/2836764-8_part5.jpg",
+        "https://img.komiku.org/uploads2/2836764-8_part6.jpg",
+        "https://img.komiku.org/uploads2/2836764-9_part1.jpg",
+        "https://img.komiku.org/uploads2/2836764-9_part2.jpg",
+        "https://img.komiku.org/uploads2/2836764-9_part3.jpg",
+        "https://img.komiku.org/uploads2/2836764-9_part4.jpg",
+        "https://img.komiku.org/uploads2/2836764-9_part5.jpg",
+        "https://img.komiku.org/uploads2/2836764-9_part6.jpg",
+        "https://img.komiku.org/uploads2/2836764-10_part1.jpg",
+        "https://img.komiku.org/uploads2/2836764-10_part2.jpg",
+        "https://img.komiku.org/uploads2/2836764-10_part3.jpg",
+        "https://img.komiku.org/uploads2/2836764-10_part4.jpg",
+        "https://img.komiku.org/uploads2/2836764-10_part5.jpg",
+        "https://img.komiku.org/uploads2/2836764-10_part6.jpg",
+        "https://img.komiku.org/uploads2/2836764-11_part1.jpg",
+        "https://img.komiku.org/uploads2/2836764-11_part2.jpg",
+        "https://img.komiku.org/uploads2/2836764-11_part3.jpg",
+        "https://img.komiku.org/uploads2/2836764-11_part4.jpg",
+        "https://img.komiku.org/uploads2/2836764-11_part5.jpg",
+        "https://img.komiku.org/uploads2/2836764-11_part6.jpg",
+        "https://img.komiku.org/uploads2/2836764-12_part1.jpg",
+        "https://img.komiku.org/uploads2/2836764-12_part2.jpg",
+        "https://img.komiku.org/uploads2/2836764-12_part3.jpg",
+        "https://img.komiku.org/uploads2/2836764-12_part4.jpg",
+        "https://img.komiku.org/uploads2/2836764-12_part5.jpg",
+        "https://img.komiku.org/uploads2/2836764-12_part6.jpg",
+        "https://img.komiku.org/uploads2/2836764-13_part1.jpg",
+        "https://img.komiku.org/uploads2/2836764-13_part2.jpg",
+        "https://img.komiku.org/uploads2/2836764-13_part3.jpg",
+        "https://img.komiku.org/uploads2/2836764-13_part4.jpg",
+        "https://img.komiku.org/uploads2/2836764-13_part5.jpg",
+        "https://img.komiku.org/uploads2/2836764-13_part6.jpg",
+        "https://img.komiku.org/uploads2/2836764-14_part1.jpg",
+        "https://img.komiku.org/uploads2/2836764-14_part2.jpg",
+        "https://img.komiku.org/uploads2/2836764-14_part3.jpg",
+        "https://img.komiku.org/uploads2/2836764-14_part4.jpg",
+        "https://img.komiku.org/uploads2/2836764-14_part5.jpg",
+        "https://img.komiku.org/uploads2/2836764-14_part6.jpg",
+        "https://img.komiku.org/uploads2/2836764-15.jpg",
+        "https://img.komiku.org/uploads2/2836764-16_part1.jpg",
+        "https://img.komiku.org/uploads2/2836764-16_part2.jpg",
+        "https://img.komiku.org/uploads2/2836764-17_part1.jpg",
+        "https://img.komiku.org/uploads2/2836764-17_part2.jpg"
+      ]
     },
     {
-      "slug": "from-goblin-to-goblin-god-chapter-3",
-      "number": "3",
-      "date": "22/11/2024",
+      "slug": "from-goblin-to-goblin-god-chapter-03",
+      "number": "03",
+      "date": "13/07/2024",
       "chapter_id": 0,
-      "page_count": 0,
-      "pages": [],
-      "shinigami_chapter_id": "933ea040-ea70-44b5-9567-af9421dc2afa"
+      "page_count": 55,
+      "pages": [
+        "https://img.komiku.org/uploads2/2836757-1.jpg",
+        "https://img.komiku.org/uploads2/2836757-2.jpg",
+        "https://img.komiku.org/uploads2/2836757-3_part1.jpg",
+        "https://img.komiku.org/uploads2/2836757-3_part2.jpg",
+        "https://img.komiku.org/uploads2/2836757-3_part3.jpg",
+        "https://img.komiku.org/uploads2/2836757-3_part4.jpg",
+        "https://img.komiku.org/uploads2/2836757-3_part5.jpg",
+        "https://img.komiku.org/uploads2/2836757-4_part1.jpg",
+        "https://img.komiku.org/uploads2/2836757-4_part2.jpg",
+        "https://img.komiku.org/uploads2/2836757-4_part3.jpg",
+        "https://img.komiku.org/uploads2/2836757-4_part4.jpg",
+        "https://img.komiku.org/uploads2/2836757-4_part5.jpg",
+        "https://img.komiku.org/uploads2/2836757-4_part6.jpg",
+        "https://img.komiku.org/uploads2/2836757-5_part1.jpg",
+        "https://img.komiku.org/uploads2/2836757-5_part2.jpg",
+        "https://img.komiku.org/uploads2/2836757-5_part3.jpg",
+        "https://img.komiku.org/uploads2/2836757-5_part4.jpg",
+        "https://img.komiku.org/uploads2/2836757-5_part5.jpg",
+        "https://img.komiku.org/uploads2/2836757-5_part6.jpg",
+        "https://img.komiku.org/uploads2/2836757-6_part1.jpg",
+        "https://img.komiku.org/uploads2/2836757-6_part2.jpg",
+        "https://img.komiku.org/uploads2/2836757-6_part3.jpg",
+        "https://img.komiku.org/uploads2/2836757-6_part4.jpg",
+        "https://img.komiku.org/uploads2/2836757-6_part5.jpg",
+        "https://img.komiku.org/uploads2/2836757-6_part6.jpg",
+        "https://img.komiku.org/uploads2/2836757-7_part1.jpg",
+        "https://img.komiku.org/uploads2/2836757-7_part2.jpg",
+        "https://img.komiku.org/uploads2/2836757-7_part3.jpg",
+        "https://img.komiku.org/uploads2/2836757-7_part4.jpg",
+        "https://img.komiku.org/uploads2/2836757-7_part5.jpg",
+        "https://img.komiku.org/uploads2/2836757-8_part1.jpg",
+        "https://img.komiku.org/uploads2/2836757-8_part2.jpg",
+        "https://img.komiku.org/uploads2/2836757-8_part3.jpg",
+        "https://img.komiku.org/uploads2/2836757-8_part4.jpg",
+        "https://img.komiku.org/uploads2/2836757-8_part5.jpg",
+        "https://img.komiku.org/uploads2/2836757-8_part6.jpg",
+        "https://img.komiku.org/uploads2/2836757-9_part1.jpg",
+        "https://img.komiku.org/uploads2/2836757-9_part2.jpg",
+        "https://img.komiku.org/uploads2/2836757-9_part3.jpg",
+        "https://img.komiku.org/uploads2/2836757-9_part4.jpg",
+        "https://img.komiku.org/uploads2/2836757-9_part5.jpg",
+        "https://img.komiku.org/uploads2/2836757-9_part6.jpg",
+        "https://img.komiku.org/uploads2/2836757-10_part1.jpg",
+        "https://img.komiku.org/uploads2/2836757-10_part2.jpg",
+        "https://img.komiku.org/uploads2/2836757-10_part3.jpg",
+        "https://img.komiku.org/uploads2/2836757-10_part4.jpg",
+        "https://img.komiku.org/uploads2/2836757-10_part5.jpg",
+        "https://img.komiku.org/uploads2/2836757-11_part1.jpg",
+        "https://img.komiku.org/uploads2/2836757-11_part2.jpg",
+        "https://img.komiku.org/uploads2/2836757-11_part3.jpg",
+        "https://img.komiku.org/uploads2/2836757-12.jpg",
+        "https://img.komiku.org/uploads2/2836757-13_part1.jpg",
+        "https://img.komiku.org/uploads2/2836757-13_part2.jpg",
+        "https://img.komiku.org/uploads2/2836757-14_part1.jpg",
+        "https://img.komiku.org/uploads2/2836757-14_part2.jpg"
+      ]
     },
     {
-      "slug": "from-goblin-to-goblin-god-chapter-4",
-      "number": "4",
-      "date": "22/11/2024",
+      "slug": "from-goblin-to-goblin-god-chapter-04",
+      "number": "04",
+      "date": "20/07/2024",
       "chapter_id": 0,
-      "page_count": 0,
-      "pages": [],
-      "shinigami_chapter_id": "3a88e373-d054-4fa7-96a0-e57bb4d59853"
+      "page_count": 49,
+      "pages": [
+        "https://img.komiku.org/uploads2/2839053-1.jpg",
+        "https://img.komiku.org/uploads2/2839053-2_part1.jpg",
+        "https://img.komiku.org/uploads2/2839053-2_part2.jpg",
+        "https://img.komiku.org/uploads2/2839053-2_part3.jpg",
+        "https://img.komiku.org/uploads2/2839053-2_part4.jpg",
+        "https://img.komiku.org/uploads2/2839053-2_part5.jpg",
+        "https://img.komiku.org/uploads2/2839053-2_part6.jpg",
+        "https://img.komiku.org/uploads2/2839053-2_part7.jpg",
+        "https://img.komiku.org/uploads2/2839053-3_part1.jpg",
+        "https://img.komiku.org/uploads2/2839053-3_part2.jpg",
+        "https://img.komiku.org/uploads2/2839053-3_part3.jpg",
+        "https://img.komiku.org/uploads2/2839053-3_part4.jpg",
+        "https://img.komiku.org/uploads2/2839053-3_part5.jpg",
+        "https://img.komiku.org/uploads2/2839053-3_part6.jpg",
+        "https://img.komiku.org/uploads2/2839053-4_part1.jpg",
+        "https://img.komiku.org/uploads2/2839053-4_part2.jpg",
+        "https://img.komiku.org/uploads2/2839053-4_part3.jpg",
+        "https://img.komiku.org/uploads2/2839053-4_part4.jpg",
+        "https://img.komiku.org/uploads2/2839053-4_part5.jpg",
+        "https://img.komiku.org/uploads2/2839053-4_part6.jpg",
+        "https://img.komiku.org/uploads2/2839053-5_part1.jpg",
+        "https://img.komiku.org/uploads2/2839053-5_part2.jpg",
+        "https://img.komiku.org/uploads2/2839053-5_part3.jpg",
+        "https://img.komiku.org/uploads2/2839053-5_part4.jpg",
+        "https://img.komiku.org/uploads2/2839053-5_part5.jpg",
+        "https://img.komiku.org/uploads2/2839053-5_part6.jpg",
+        "https://img.komiku.org/uploads2/2839053-6_part1.jpg",
+        "https://img.komiku.org/uploads2/2839053-6_part2.jpg",
+        "https://img.komiku.org/uploads2/2839053-6_part3.jpg",
+        "https://img.komiku.org/uploads2/2839053-6_part4.jpg",
+        "https://img.komiku.org/uploads2/2839053-6_part5.jpg",
+        "https://img.komiku.org/uploads2/2839053-6_part6.jpg",
+        "https://img.komiku.org/uploads2/2839053-7_part1.jpg",
+        "https://img.komiku.org/uploads2/2839053-7_part2.jpg",
+        "https://img.komiku.org/uploads2/2839053-7_part3.jpg",
+        "https://img.komiku.org/uploads2/2839053-7_part4.jpg",
+        "https://img.komiku.org/uploads2/2839053-7_part5.jpg",
+        "https://img.komiku.org/uploads2/2839053-7_part6.jpg",
+        "https://img.komiku.org/uploads2/2839053-8_part1.jpg",
+        "https://img.komiku.org/uploads2/2839053-8_part2.jpg",
+        "https://img.komiku.org/uploads2/2839053-8_part3.jpg",
+        "https://img.komiku.org/uploads2/2839053-8_part4.jpg",
+        "https://img.komiku.org/uploads2/2839053-8_part5.jpg",
+        "https://img.komiku.org/uploads2/2839053-8_part6.jpg",
+        "https://img.komiku.org/uploads2/2839053-9.jpg",
+        "https://img.komiku.org/uploads2/2839053-10_part1.jpg",
+        "https://img.komiku.org/uploads2/2839053-10_part2.jpg",
+        "https://img.komiku.org/uploads2/2839053-11_part1.jpg",
+        "https://img.komiku.org/uploads2/2839053-11_part2.jpg"
+      ]
     },
     {
-      "slug": "from-goblin-to-goblin-god-chapter-5",
-      "number": "5",
-      "date": "22/11/2024",
+      "slug": "from-goblin-to-goblin-god-chapter-05",
+      "number": "05",
+      "date": "27/07/2024",
       "chapter_id": 0,
-      "page_count": 0,
-      "pages": [],
-      "shinigami_chapter_id": "8a831126-bb66-4619-aa5b-37a1949c2f1d"
+      "page_count": 36,
+      "pages": [
+        "https://img.komiku.org/uploads2/2841388-1.png",
+        "https://img.komiku.org/uploads2/2841388-2_part1.jpg",
+        "https://img.komiku.org/uploads2/2841388-2_part2.jpg",
+        "https://img.komiku.org/uploads2/2841388-2_part3.jpg",
+        "https://img.komiku.org/uploads2/2841388-2_part4.jpg",
+        "https://img.komiku.org/uploads2/2841388-2_part5.jpg",
+        "https://img.komiku.org/uploads2/2841388-3_part1.jpg",
+        "https://img.komiku.org/uploads2/2841388-3_part2.jpg",
+        "https://img.komiku.org/uploads2/2841388-3_part3.jpg",
+        "https://img.komiku.org/uploads2/2841388-3_part4.jpg",
+        "https://img.komiku.org/uploads2/2841388-3_part5.jpg",
+        "https://img.komiku.org/uploads2/2841388-4_part1.jpg",
+        "https://img.komiku.org/uploads2/2841388-4_part2.jpg",
+        "https://img.komiku.org/uploads2/2841388-4_part3.jpg",
+        "https://img.komiku.org/uploads2/2841388-4_part4.jpg",
+        "https://img.komiku.org/uploads2/2841388-4_part5.jpg",
+        "https://img.komiku.org/uploads2/2841388-5_part1.jpg",
+        "https://img.komiku.org/uploads2/2841388-5_part2.jpg",
+        "https://img.komiku.org/uploads2/2841388-5_part3.jpg",
+        "https://img.komiku.org/uploads2/2841388-5_part4.jpg",
+        "https://img.komiku.org/uploads2/2841388-5_part5.jpg",
+        "https://img.komiku.org/uploads2/2841388-6_part1.jpg",
+        "https://img.komiku.org/uploads2/2841388-6_part2.jpg",
+        "https://img.komiku.org/uploads2/2841388-6_part3.jpg",
+        "https://img.komiku.org/uploads2/2841388-6_part4.jpg",
+        "https://img.komiku.org/uploads2/2841388-6_part5.jpg",
+        "https://img.komiku.org/uploads2/2841388-7_part1.jpg",
+        "https://img.komiku.org/uploads2/2841388-7_part2.jpg",
+        "https://img.komiku.org/uploads2/2841388-7_part3.jpg",
+        "https://img.komiku.org/uploads2/2841388-7_part4.jpg",
+        "https://img.komiku.org/uploads2/2841388-7_part5.jpg",
+        "https://img.komiku.org/uploads2/2841388-8.jpg",
+        "https://img.komiku.org/uploads2/2841388-9_part1.jpg",
+        "https://img.komiku.org/uploads2/2841388-9_part2.jpg",
+        "https://img.komiku.org/uploads2/2841388-10_part1.jpg",
+        "https://img.komiku.org/uploads2/2841388-10_part2.jpg"
+      ]
     },
     {
-      "slug": "from-goblin-to-goblin-god-chapter-6",
-      "number": "6",
-      "date": "22/11/2024",
+      "slug": "from-goblin-to-goblin-god-chapter-06",
+      "number": "06",
+      "date": "01/08/2024",
       "chapter_id": 0,
-      "page_count": 0,
-      "pages": [],
-      "shinigami_chapter_id": "ae401c07-c7f8-48b7-b9f2-5000cd76f38f"
+      "page_count": 37,
+      "pages": [
+        "https://img.komiku.org/uploads2/2842915-1.jpg",
+        "https://img.komiku.org/uploads2/2842915-2_part1.jpg",
+        "https://img.komiku.org/uploads2/2842915-2_part2.jpg",
+        "https://img.komiku.org/uploads2/2842915-2_part3.jpg",
+        "https://img.komiku.org/uploads2/2842915-2_part4.jpg",
+        "https://img.komiku.org/uploads2/2842915-2_part5.jpg",
+        "https://img.komiku.org/uploads2/2842915-2_part6.jpg",
+        "https://img.komiku.org/uploads2/2842915-3_part1.jpg",
+        "https://img.komiku.org/uploads2/2842915-3_part2.jpg",
+        "https://img.komiku.org/uploads2/2842915-3_part3.jpg",
+        "https://img.komiku.org/uploads2/2842915-3_part4.jpg",
+        "https://img.komiku.org/uploads2/2842915-3_part5.jpg",
+        "https://img.komiku.org/uploads2/2842915-4_part1.jpg",
+        "https://img.komiku.org/uploads2/2842915-4_part2.jpg",
+        "https://img.komiku.org/uploads2/2842915-4_part3.jpg",
+        "https://img.komiku.org/uploads2/2842915-4_part4.jpg",
+        "https://img.komiku.org/uploads2/2842915-5_part1.jpg",
+        "https://img.komiku.org/uploads2/2842915-5_part2.jpg",
+        "https://img.komiku.org/uploads2/2842915-5_part3.jpg",
+        "https://img.komiku.org/uploads2/2842915-5_part4.jpg",
+        "https://img.komiku.org/uploads2/2842915-5_part5.jpg",
+        "https://img.komiku.org/uploads2/2842915-6_part1.jpg",
+        "https://img.komiku.org/uploads2/2842915-6_part2.jpg",
+        "https://img.komiku.org/uploads2/2842915-6_part3.jpg",
+        "https://img.komiku.org/uploads2/2842915-6_part4.jpg",
+        "https://img.komiku.org/uploads2/2842915-7_part1.jpg",
+        "https://img.komiku.org/uploads2/2842915-7_part2.jpg",
+        "https://img.komiku.org/uploads2/2842915-7_part3.jpg",
+        "https://img.komiku.org/uploads2/2842915-7_part4.jpg",
+        "https://img.komiku.org/uploads2/2842915-7_part5.jpg",
+        "https://img.komiku.org/uploads2/2842915-8_part1.jpg",
+        "https://img.komiku.org/uploads2/2842915-8_part2.jpg",
+        "https://img.komiku.org/uploads2/2842915-9.jpg",
+        "https://img.komiku.org/uploads2/2842915-10_part1.jpg",
+        "https://img.komiku.org/uploads2/2842915-10_part2.jpg",
+        "https://img.komiku.org/uploads2/2842915-11_part1.jpg",
+        "https://img.komiku.org/uploads2/2842915-11_part2.jpg"
+      ]
     },
     {
-      "slug": "from-goblin-to-goblin-god-chapter-7",
-      "number": "7",
-      "date": "22/11/2024",
+      "slug": "from-goblin-to-goblin-god-chapter-07",
+      "number": "07",
+      "date": "24/08/2024",
       "chapter_id": 0,
-      "page_count": 0,
-      "pages": [],
-      "shinigami_chapter_id": "85b5d253-d717-48e4-9823-527194f36d65"
+      "page_count": 44,
+      "pages": [
+        "https://img.komiku.org/uploads2/2845672-1.jpg",
+        "https://img.komiku.org/uploads2/2845672-2_part1.jpg",
+        "https://img.komiku.org/uploads2/2845672-2_part2.jpg",
+        "https://img.komiku.org/uploads2/2845672-2_part3.jpg",
+        "https://img.komiku.org/uploads2/2845672-2_part4.jpg",
+        "https://img.komiku.org/uploads2/2845672-2_part5.jpg",
+        "https://img.komiku.org/uploads2/2845672-2_part6.jpg",
+        "https://img.komiku.org/uploads2/2845672-2_part7.jpg",
+        "https://img.komiku.org/uploads2/2845672-2_part8.jpg",
+        "https://img.komiku.org/uploads2/2845672-3_part1.jpg",
+        "https://img.komiku.org/uploads2/2845672-3_part2.jpg",
+        "https://img.komiku.org/uploads2/2845672-3_part3.jpg",
+        "https://img.komiku.org/uploads2/2845672-3_part4.jpg",
+        "https://img.komiku.org/uploads2/2845672-3_part5.jpg",
+        "https://img.komiku.org/uploads2/2845672-3_part6.jpg",
+        "https://img.komiku.org/uploads2/2845672-4_part1.jpg",
+        "https://img.komiku.org/uploads2/2845672-4_part2.jpg",
+        "https://img.komiku.org/uploads2/2845672-4_part3.jpg",
+        "https://img.komiku.org/uploads2/2845672-4_part4.jpg",
+        "https://img.komiku.org/uploads2/2845672-4_part5.jpg",
+        "https://img.komiku.org/uploads2/2845672-4_part6.jpg",
+        "https://img.komiku.org/uploads2/2845672-4_part7.jpg",
+        "https://img.komiku.org/uploads2/2845672-5_part1.jpg",
+        "https://img.komiku.org/uploads2/2845672-5_part2.jpg",
+        "https://img.komiku.org/uploads2/2845672-5_part3.jpg",
+        "https://img.komiku.org/uploads2/2845672-5_part4.jpg",
+        "https://img.komiku.org/uploads2/2845672-5_part5.jpg",
+        "https://img.komiku.org/uploads2/2845672-5_part6.jpg",
+        "https://img.komiku.org/uploads2/2845672-6_part1.jpg",
+        "https://img.komiku.org/uploads2/2845672-6_part2.jpg",
+        "https://img.komiku.org/uploads2/2845672-6_part3.jpg",
+        "https://img.komiku.org/uploads2/2845672-6_part4.jpg",
+        "https://img.komiku.org/uploads2/2845672-6_part5.jpg",
+        "https://img.komiku.org/uploads2/2845672-6_part6.jpg",
+        "https://img.komiku.org/uploads2/2845672-7_part1.jpg",
+        "https://img.komiku.org/uploads2/2845672-7_part2.jpg",
+        "https://img.komiku.org/uploads2/2845672-7_part3.jpg",
+        "https://img.komiku.org/uploads2/2845672-7_part4.jpg",
+        "https://img.komiku.org/uploads2/2845672-7_part5.jpg",
+        "https://img.komiku.org/uploads2/2845672-8.jpg",
+        "https://img.komiku.org/uploads2/2845672-9_part1.jpg",
+        "https://img.komiku.org/uploads2/2845672-9_part2.jpg",
+        "https://img.komiku.org/uploads2/2845672-10_part1.jpg",
+        "https://img.komiku.org/uploads2/2845672-10_part2.jpg"
+      ]
     },
     {
-      "slug": "from-goblin-to-goblin-god-chapter-8",
-      "number": "8",
-      "date": "22/11/2024",
+      "slug": "from-goblin-to-goblin-god-chapter-08",
+      "number": "08",
+      "date": "24/08/2024",
       "chapter_id": 0,
-      "page_count": 0,
-      "pages": [],
-      "shinigami_chapter_id": "33e5eca0-d265-4620-b9a4-b6af31a11460"
+      "page_count": 44,
+      "pages": [
+        "https://img.komiku.org/uploads2/2850166-1.jpg",
+        "https://img.komiku.org/uploads2/2850166-2_part1.jpg",
+        "https://img.komiku.org/uploads2/2850166-2_part2.jpg",
+        "https://img.komiku.org/uploads2/2850166-2_part3.jpg",
+        "https://img.komiku.org/uploads2/2850166-2_part4.jpg",
+        "https://img.komiku.org/uploads2/2850166-3_part1.jpg",
+        "https://img.komiku.org/uploads2/2850166-3_part2.jpg",
+        "https://img.komiku.org/uploads2/2850166-3_part3.jpg",
+        "https://img.komiku.org/uploads2/2850166-4_part1.jpg",
+        "https://img.komiku.org/uploads2/2850166-4_part2.jpg",
+        "https://img.komiku.org/uploads2/2850166-4_part3.jpg",
+        "https://img.komiku.org/uploads2/2850166-4_part4.jpg",
+        "https://img.komiku.org/uploads2/2850166-5_part1.jpg",
+        "https://img.komiku.org/uploads2/2850166-5_part2.jpg",
+        "https://img.komiku.org/uploads2/2850166-5_part3.jpg",
+        "https://img.komiku.org/uploads2/2850166-6_part1.jpg",
+        "https://img.komiku.org/uploads2/2850166-6_part2.jpg",
+        "https://img.komiku.org/uploads2/2850166-6_part3.jpg",
+        "https://img.komiku.org/uploads2/2850166-6_part4.jpg",
+        "https://img.komiku.org/uploads2/2850166-7_part1.jpg",
+        "https://img.komiku.org/uploads2/2850166-7_part2.jpg",
+        "https://img.komiku.org/uploads2/2850166-7_part3.jpg",
+        "https://img.komiku.org/uploads2/2850166-7_part4.jpg",
+        "https://img.komiku.org/uploads2/2850166-8_part1.jpg",
+        "https://img.komiku.org/uploads2/2850166-8_part2.jpg",
+        "https://img.komiku.org/uploads2/2850166-8_part3.jpg",
+        "https://img.komiku.org/uploads2/2850166-8_part4.jpg",
+        "https://img.komiku.org/uploads2/2850166-9_part1.jpg",
+        "https://img.komiku.org/uploads2/2850166-9_part2.jpg",
+        "https://img.komiku.org/uploads2/2850166-9_part3.jpg",
+        "https://img.komiku.org/uploads2/2850166-9_part4.jpg",
+        "https://img.komiku.org/uploads2/2850166-10_part1.jpg",
+        "https://img.komiku.org/uploads2/2850166-10_part2.jpg",
+        "https://img.komiku.org/uploads2/2850166-10_part3.jpg",
+        "https://img.komiku.org/uploads2/2850166-10_part4.jpg",
+        "https://img.komiku.org/uploads2/2850166-11_part1.jpg",
+        "https://img.komiku.org/uploads2/2850166-11_part2.jpg",
+        "https://img.komiku.org/uploads2/2850166-11_part3.jpg",
+        "https://img.komiku.org/uploads2/2850166-11_part4.jpg",
+        "https://img.komiku.org/uploads2/2850166-12.jpg",
+        "https://img.komiku.org/uploads2/2850166-13_part1.jpg",
+        "https://img.komiku.org/uploads2/2850166-13_part2.jpg",
+        "https://img.komiku.org/uploads2/2850166-13_part3.jpg",
+        "https://img.komiku.org/uploads2/2850166-14.jpg"
+      ]
     },
     {
-      "slug": "from-goblin-to-goblin-god-chapter-9",
-      "number": "9",
-      "date": "22/11/2024",
+      "slug": "from-goblin-to-goblin-god-chapter-09",
+      "number": "09",
+      "date": "24/08/2024",
       "chapter_id": 0,
-      "page_count": 0,
-      "pages": [],
-      "shinigami_chapter_id": "eea8d52a-c9b0-4c13-a697-46d983c382bf"
+      "page_count": 44,
+      "pages": [
+        "https://img.komiku.org/uploads2/2850165-1.jpg",
+        "https://img.komiku.org/uploads2/2850165-2_part1.jpg",
+        "https://img.komiku.org/uploads2/2850165-2_part2.jpg",
+        "https://img.komiku.org/uploads2/2850165-2_part3.jpg",
+        "https://img.komiku.org/uploads2/2850165-2_part4.jpg",
+        "https://img.komiku.org/uploads2/2850165-2_part5.jpg",
+        "https://img.komiku.org/uploads2/2850165-3_part1.jpg",
+        "https://img.komiku.org/uploads2/2850165-3_part2.jpg",
+        "https://img.komiku.org/uploads2/2850165-3_part3.jpg",
+        "https://img.komiku.org/uploads2/2850165-3_part4.jpg",
+        "https://img.komiku.org/uploads2/2850165-4_part1.jpg",
+        "https://img.komiku.org/uploads2/2850165-4_part2.jpg",
+        "https://img.komiku.org/uploads2/2850165-4_part3.jpg",
+        "https://img.komiku.org/uploads2/2850165-4_part4.jpg",
+        "https://img.komiku.org/uploads2/2850165-5_part1.jpg",
+        "https://img.komiku.org/uploads2/2850165-5_part2.jpg",
+        "https://img.komiku.org/uploads2/2850165-5_part3.jpg",
+        "https://img.komiku.org/uploads2/2850165-5_part4.jpg",
+        "https://img.komiku.org/uploads2/2850165-6_part1.jpg",
+        "https://img.komiku.org/uploads2/2850165-6_part2.jpg",
+        "https://img.komiku.org/uploads2/2850165-6_part3.jpg",
+        "https://img.komiku.org/uploads2/2850165-6_part4.jpg",
+        "https://img.komiku.org/uploads2/2850165-7_part1.jpg",
+        "https://img.komiku.org/uploads2/2850165-7_part2.jpg",
+        "https://img.komiku.org/uploads2/2850165-7_part3.jpg",
+        "https://img.komiku.org/uploads2/2850165-7_part4.jpg",
+        "https://img.komiku.org/uploads2/2850165-8_part1.jpg",
+        "https://img.komiku.org/uploads2/2850165-8_part2.jpg",
+        "https://img.komiku.org/uploads2/2850165-8_part3.jpg",
+        "https://img.komiku.org/uploads2/2850165-8_part4.jpg",
+        "https://img.komiku.org/uploads2/2850165-9_part1.jpg",
+        "https://img.komiku.org/uploads2/2850165-9_part2.jpg",
+        "https://img.komiku.org/uploads2/2850165-9_part3.jpg",
+        "https://img.komiku.org/uploads2/2850165-9_part4.jpg",
+        "https://img.komiku.org/uploads2/2850165-10_part1.jpg",
+        "https://img.komiku.org/uploads2/2850165-10_part2.jpg",
+        "https://img.komiku.org/uploads2/2850165-10_part3.jpg",
+        "https://img.komiku.org/uploads2/2850165-11_part1.jpg",
+        "https://img.komiku.org/uploads2/2850165-11_part2.jpg",
+        "https://img.komiku.org/uploads2/2850165-11_part3.jpg",
+        "https://img.komiku.org/uploads2/2850165-12_part1.jpg",
+        "https://img.komiku.org/uploads2/2850165-12_part2.jpg",
+        "https://img.komiku.org/uploads2/2850165-12_part3.jpg",
+        "https://img.komiku.org/uploads2/2850165-13.jpg"
+      ]
     },
     {
       "slug": "from-goblin-to-goblin-god-chapter-10",
       "number": "10",
-      "date": "22/11/2024",
+      "date": "24/08/2024",
       "chapter_id": 0,
       "page_count": 49,
       "pages": [
@@ -157,13 +623,12 @@
         "https://img.komiku.org/uploads2/2850164-13_part2.jpg",
         "https://img.komiku.org/uploads2/2850164-13_part3.jpg",
         "https://img.komiku.org/uploads2/2850164-14.jpg"
-      ],
-      "shinigami_chapter_id": "25fd7021-486a-4319-8727-23a7b870e41f"
+      ]
     },
     {
       "slug": "from-goblin-to-goblin-god-chapter-11",
       "number": "11",
-      "date": "22/11/2024",
+      "date": "24/08/2024",
       "chapter_id": 0,
       "page_count": 50,
       "pages": [
@@ -217,13 +682,12 @@
         "https://img.komiku.org/uploads2/2850162-13_part2.jpg",
         "https://img.komiku.org/uploads2/2850162-13_part3.jpg",
         "https://img.komiku.org/uploads2/2850162-14.jpg"
-      ],
-      "shinigami_chapter_id": "bfd8cce5-93a4-45d4-851e-374cd133d62b"
+      ]
     },
     {
       "slug": "from-goblin-to-goblin-god-chapter-12",
       "number": "12",
-      "date": "22/11/2024",
+      "date": "30/08/2024",
       "chapter_id": 0,
       "page_count": 38,
       "pages": [
@@ -265,13 +729,12 @@
         "https://img.komiku.org/uploads2/2851594-10_part2.jpg",
         "https://img.komiku.org/uploads2/2851594-10_part3.jpg",
         "https://img.komiku.org/uploads2/2851594-11.jpg"
-      ],
-      "shinigami_chapter_id": "01ec39c9-31fa-46d6-b900-3738864406f4"
+      ]
     },
     {
       "slug": "from-goblin-to-goblin-god-chapter-13",
       "number": "13",
-      "date": "22/11/2024",
+      "date": "06/09/2024",
       "chapter_id": 0,
       "page_count": 41,
       "pages": [
@@ -316,13 +779,12 @@
         "https://img.komiku.org/uploads2/2852953-11_part2.jpg",
         "https://img.komiku.org/uploads2/2852953-11_part3.jpg",
         "https://img.komiku.org/uploads2/2852953-12.jpg"
-      ],
-      "shinigami_chapter_id": "f3e133ec-47a9-4d9a-b6c7-b1b9af6d602c"
+      ]
     },
     {
       "slug": "from-goblin-to-goblin-god-chapter-14",
       "number": "14",
-      "date": "22/11/2024",
+      "date": "13/09/2024",
       "chapter_id": 0,
       "page_count": 39,
       "pages": [
@@ -365,13 +827,12 @@
         "https://img.komiku.org/uploads2/2854767-10_part2.jpg",
         "https://img.komiku.org/uploads2/2854767-10_part3.jpg",
         "https://img.komiku.org/uploads2/2854767-11.jpg"
-      ],
-      "shinigami_chapter_id": "e4d8d6fb-5a1d-4c18-9902-7c42ab9f3138"
+      ]
     },
     {
       "slug": "from-goblin-to-goblin-god-chapter-15",
       "number": "15",
-      "date": "22/11/2024",
+      "date": "27/09/2024",
       "chapter_id": 0,
       "page_count": 33,
       "pages": [
@@ -408,13 +869,12 @@
         "https://img.komiku.org/uploads2/2856346-9_part2.jpg",
         "https://img.komiku.org/uploads2/2856346-9_part3.jpg",
         "https://img.komiku.org/uploads2/2856346-10.jpg"
-      ],
-      "shinigami_chapter_id": "d1f2b7b0-177b-46d3-8924-031232bbebdf"
+      ]
     },
     {
       "slug": "from-goblin-to-goblin-god-chapter-16",
       "number": "16",
-      "date": "22/11/2024",
+      "date": "27/09/2024",
       "chapter_id": 0,
       "page_count": 45,
       "pages": [
@@ -463,13 +923,12 @@
         "https://img.komiku.org/uploads2/2858194-13_part2.jpg",
         "https://img.komiku.org/uploads2/2858194-13_part3.jpg",
         "https://img.komiku.org/uploads2/2858194-14.jpg"
-      ],
-      "shinigami_chapter_id": "0f46d229-af73-4453-950d-2346659a38d4"
+      ]
     },
     {
       "slug": "from-goblin-to-goblin-god-chapter-17",
       "number": "17",
-      "date": "22/11/2024",
+      "date": "04/10/2024",
       "chapter_id": 0,
       "page_count": 27,
       "pages": [
@@ -500,13 +959,12 @@
         "https://img.komiku.org/uploads2/2859809-8_part2.jpg",
         "https://img.komiku.org/uploads2/2859809-8_part3.jpg",
         "https://img.komiku.org/uploads2/2859809-9.jpg"
-      ],
-      "shinigami_chapter_id": "f582021e-70a2-4c2d-a06e-4bbb1b4b7799"
+      ]
     },
     {
       "slug": "from-goblin-to-goblin-god-chapter-18",
       "number": "18",
-      "date": "22/11/2024",
+      "date": "04/10/2024",
       "chapter_id": 0,
       "page_count": 41,
       "pages": [
@@ -551,13 +1009,12 @@
         "https://img.komiku.org/uploads2/2859808-11_part2.jpg",
         "https://img.komiku.org/uploads2/2859808-11_part3.jpg",
         "https://img.komiku.org/uploads2/2859808-12.jpg"
-      ],
-      "shinigami_chapter_id": "486c76dd-a925-45c7-833f-a935857f3c50"
+      ]
     },
     {
       "slug": "from-goblin-to-goblin-god-chapter-19",
       "number": "19",
-      "date": "22/11/2024",
+      "date": "04/10/2024",
       "chapter_id": 0,
       "page_count": 44,
       "pages": [
@@ -605,13 +1062,12 @@
         "https://img.komiku.org/uploads2/2859807-12_part2.jpg",
         "https://img.komiku.org/uploads2/2859807-12_part3.jpg",
         "https://img.komiku.org/uploads2/2859807-13.jpg"
-      ],
-      "shinigami_chapter_id": "57dcbece-4798-445d-a899-6152f7e231b8"
+      ]
     },
     {
       "slug": "from-goblin-to-goblin-god-chapter-20",
       "number": "20",
-      "date": "22/11/2024",
+      "date": "11/10/2024",
       "chapter_id": 0,
       "page_count": 45,
       "pages": [
@@ -660,13 +1116,12 @@
         "https://img.komiku.org/uploads2/2861381-11_part2.jpg",
         "https://img.komiku.org/uploads2/2861381-11_part3.jpg",
         "https://img.komiku.org/uploads2/2861381-12.jpg"
-      ],
-      "shinigami_chapter_id": "a31d4049-4abf-4df6-a9f2-d4bc54a3b5c1"
+      ]
     },
     {
       "slug": "from-goblin-to-goblin-god-chapter-21",
       "number": "21",
-      "date": "22/11/2024",
+      "date": "18/10/2024",
       "chapter_id": 0,
       "page_count": 38,
       "pages": [
@@ -708,13 +1163,12 @@
         "https://img.komiku.org/uploads2/2862438-10_part2.jpg",
         "https://img.komiku.org/uploads2/2862438-10_part3.jpg",
         "https://img.komiku.org/uploads2/2862438-11.jpg"
-      ],
-      "shinigami_chapter_id": "b7b21788-647d-4491-ac67-c2149fe6bdb0"
+      ]
     },
     {
       "slug": "from-goblin-to-goblin-god-chapter-22",
       "number": "22",
-      "date": "22/11/2024",
+      "date": "25/10/2024",
       "chapter_id": 0,
       "page_count": 42,
       "pages": [
@@ -760,13 +1214,12 @@
         "https://img.komiku.org/uploads2/2864398-11_part3.jpg",
         "https://img.komiku.org/uploads2/2864398-11_part4.jpg",
         "https://img.komiku.org/uploads2/2864398-12.jpg"
-      ],
-      "shinigami_chapter_id": "8aefef36-6935-4aff-930c-c6241676e44d"
+      ]
     },
     {
       "slug": "from-goblin-to-goblin-god-chapter-23",
       "number": "23",
-      "date": "22/11/2024",
+      "date": "01/11/2024",
       "chapter_id": 0,
       "page_count": 38,
       "pages": [
@@ -808,13 +1261,12 @@
         "https://img.komiku.org/uploads2/2865670-10_part3.jpg",
         "https://img.komiku.org/uploads2/2865670-10_part4.jpg",
         "https://img.komiku.org/uploads2/2865670-11.jpg"
-      ],
-      "shinigami_chapter_id": "02b54872-1e04-43fd-817b-eb329cae6861"
+      ]
     },
     {
       "slug": "from-goblin-to-goblin-god-chapter-24",
       "number": "24",
-      "date": "22/11/2024",
+      "date": "08/11/2024",
       "chapter_id": 0,
       "page_count": 36,
       "pages": [
@@ -854,13 +1306,12 @@
         "https://img.komiku.org/uploads2/2866718-10_part2.jpg",
         "https://img.komiku.org/uploads2/2866718-10_part3.jpg",
         "https://img.komiku.org/uploads2/2866718-10_part4.jpg"
-      ],
-      "shinigami_chapter_id": "a20b47c3-4afe-4cc0-9c9c-bb1b605b7631"
+      ]
     },
     {
       "slug": "from-goblin-to-goblin-god-chapter-25",
       "number": "25",
-      "date": "22/11/2024",
+      "date": "16/11/2024",
       "chapter_id": 0,
       "page_count": 48,
       "pages": [
@@ -912,8 +1363,7 @@
         "https://img.komiku.org/uploads2/2867900-13_part2.jpg",
         "https://img.komiku.org/uploads2/2867900-14_part1.jpg",
         "https://img.komiku.org/uploads2/2867900-14_part2.jpg"
-      ],
-      "shinigami_chapter_id": "ac7e8360-23f5-483d-b296-bfdedcda114d"
+      ]
     },
     {
       "slug": "from-goblin-to-goblin-god-chapter-26",
@@ -960,13 +1410,12 @@
         "https://img.komiku.org/uploads2/2869019-10_part2.jpg",
         "https://img.komiku.org/uploads2/2869019-10_part3.jpg",
         "https://img.komiku.org/uploads2/2869019-10_part4.jpg"
-      ],
-      "shinigami_chapter_id": "67e39e72-bc54-4fdd-b9e3-a32c2345120f"
+      ]
     },
     {
       "slug": "from-goblin-to-goblin-god-chapter-27",
       "number": "27",
-      "date": "25/12/2024",
+      "date": "29/11/2024",
       "chapter_id": 0,
       "page_count": 36,
       "pages": [
@@ -1006,13 +1455,12 @@
         "https://img.komiku.org/uploads2/2870260-6_part2.jpg",
         "https://img.komiku.org/uploads2/2870260-7_part1.jpg",
         "https://img.komiku.org/uploads2/2870260-7_part2.jpg"
-      ],
-      "shinigami_chapter_id": "0027621b-556b-480e-ba29-a88648a29a9d"
+      ]
     },
     {
       "slug": "from-goblin-to-goblin-god-chapter-28",
       "number": "28",
-      "date": "25/12/2024",
+      "date": "06/12/2024",
       "chapter_id": 0,
       "page_count": 40,
       "pages": [
@@ -1056,13 +1504,12 @@
         "https://img.komiku.org/uploads2/2871567-10_part4.jpg",
         "https://img.komiku.org/uploads2/2871567-11_part1.jpg",
         "https://img.komiku.org/uploads2/2871567-11_part2.jpg"
-      ],
-      "shinigami_chapter_id": "ece696a6-d483-43a9-a190-d6bdc032d61d"
+      ]
     },
     {
       "slug": "from-goblin-to-goblin-god-chapter-29",
       "number": "29",
-      "date": "25/12/2024",
+      "date": "13/12/2024",
       "chapter_id": 0,
       "page_count": 43,
       "pages": [
@@ -1109,13 +1556,12 @@
         "https://img.komiku.org/uploads2/2873859-8_part2.jpg",
         "https://img.komiku.org/uploads2/2873859-8_part3.jpg",
         "https://img.komiku.org/uploads2/2873859-8_part4.jpg"
-      ],
-      "shinigami_chapter_id": "9d71ab39-2593-4f6c-bc61-cfa1f54bacf9"
+      ]
     },
     {
       "slug": "from-goblin-to-goblin-god-chapter-30",
       "number": "30",
-      "date": "25/12/2024",
+      "date": "20/12/2024",
       "chapter_id": 0,
       "page_count": 42,
       "pages": [
@@ -1161,8 +1607,7 @@
         "https://img.komiku.org/uploads2/2876116-11_part3.jpg",
         "https://img.komiku.org/uploads2/2876116-11_part4.jpg",
         "https://img.komiku.org/uploads2/2876116-12.jpg"
-      ],
-      "shinigami_chapter_id": "a5e6bdf5-1299-4f4c-8181-23a10d44465f"
+      ]
     },
     {
       "slug": "from-goblin-to-goblin-god-chapter-31",
@@ -1210,8 +1655,7 @@
         "https://img.komiku.org/uploads2/2877337-11_part1.jpg",
         "https://img.komiku.org/uploads2/2877337-11_part2.jpg",
         "https://img.komiku.org/uploads2/2877337-11_part3.jpg"
-      ],
-      "shinigami_chapter_id": "ab3b93a3-79d2-4b24-b99c-ff611117f71b"
+      ]
     },
     {
       "slug": "from-goblin-to-goblin-god-chapter-32",
@@ -1263,8 +1707,7 @@
         "https://img.komiku.org/uploads2/2878460-11_part4.jpg",
         "https://img.komiku.org/uploads2/2878460-12_part1.jpg",
         "https://img.komiku.org/uploads2/2878460-12_part2.jpg"
-      ],
-      "shinigami_chapter_id": "d316b03c-3558-4608-88fe-2dfdda3202c7"
+      ]
     },
     {
       "slug": "from-goblin-to-goblin-god-chapter-33",
@@ -1310,8 +1753,7 @@
         "https://img.komiku.org/uploads2/2880808-10_part1.jpg",
         "https://img.komiku.org/uploads2/2880808-10_part2.jpg",
         "https://img.komiku.org/uploads2/2880808-10_part3.jpg"
-      ],
-      "shinigami_chapter_id": "3bb5391f-8851-4f7d-ae91-a2f1ae9a807c"
+      ]
     },
     {
       "slug": "from-goblin-to-goblin-god-chapter-34",
@@ -1367,8 +1809,7 @@
         "https://img.komiku.org/uploads2/2883440-12_part4.jpg",
         "https://img.komiku.org/uploads2/2883440-13_part1.jpg",
         "https://img.komiku.org/uploads2/2883440-13_part2.jpg"
-      ],
-      "shinigami_chapter_id": "802791ea-9195-42ca-a28b-28f2fbe556aa"
+      ]
     },
     {
       "slug": "from-goblin-to-goblin-god-chapter-35",
@@ -1420,8 +1861,7 @@
         "https://img.komiku.org/uploads2/2885157-11_part3.jpg",
         "https://img.komiku.org/uploads2/2885157-11_part4.jpg",
         "https://img.komiku.org/uploads2/2885157-11_part5.jpg"
-      ],
-      "shinigami_chapter_id": "1573282b-59be-4f97-afa7-c7b97c5f14e1"
+      ]
     },
     {
       "slug": "from-goblin-to-goblin-god-chapter-36",
@@ -1481,13 +1921,12 @@
         "https://img.komiku.org/uploads2/2886817-13_part4.jpg",
         "https://img.komiku.org/uploads2/2886817-14_part1.jpg",
         "https://img.komiku.org/uploads2/2886817-14_part2.jpg"
-      ],
-      "shinigami_chapter_id": "d2530f6e-6f76-4a00-8c3d-f35bc7a4cc1e"
+      ]
     },
     {
       "slug": "from-goblin-to-goblin-god-chapter-37",
       "number": "37",
-      "date": "15/03/2025",
+      "date": "30/01/2025",
       "chapter_id": 0,
       "page_count": 44,
       "pages": [
@@ -1535,8 +1974,7 @@
         "https://img.komiku.org/uploads2/2887118-12_part2.jpg",
         "https://img.komiku.org/uploads2/2887118-12_part3.jpg",
         "https://img.komiku.org/uploads2/2887118-13.jpg"
-      ],
-      "shinigami_chapter_id": "af6ebe3e-ebad-4b65-ad28-e73e985a5329"
+      ]
     },
     {
       "slug": "from-goblin-to-goblin-god-chapter-38",
@@ -1592,8 +2030,7 @@
         "https://img.komiku.org/uploads2/2887175-12_part4.jpg",
         "https://img.komiku.org/uploads2/2887175-12_part5.jpg",
         "https://img.komiku.org/uploads2/2887175-13.jpg"
-      ],
-      "shinigami_chapter_id": "febff1ac-1c02-409c-9c97-803bfe85d74b"
+      ]
     },
     {
       "slug": "from-goblin-to-goblin-god-chapter-39",
@@ -1649,8 +2086,7 @@
         "https://img.komiku.org/uploads2/2887309-12_part3.jpg",
         "https://img.komiku.org/uploads2/2887309-12_part4.jpg",
         "https://img.komiku.org/uploads2/2887309-13.jpg"
-      ],
-      "shinigami_chapter_id": "7d4c1e6a-8fb8-47ba-bd54-982098bdf379"
+      ]
     },
     {
       "slug": "from-goblin-to-goblin-god-chapter-40",
@@ -1698,8 +2134,7 @@
         "https://img.komiku.org/uploads2/2887447-10_part4.jpg",
         "https://img.komiku.org/uploads2/2887447-11.jpg",
         "https://img.komiku.org/uploads2/2887447-12.jpg"
-      ],
-      "shinigami_chapter_id": "20f6503f-a538-46a5-88e7-fc57a027cfb7"
+      ]
     },
     {
       "slug": "from-goblin-to-goblin-god-chapter-41",
@@ -1745,8 +2180,7 @@
         "https://img.komiku.org/uploads2/2888777-10_part2.jpg",
         "https://img.komiku.org/uploads2/2888777-10_part3.jpg",
         "https://img.komiku.org/uploads2/2888777-11.jpg"
-      ],
-      "shinigami_chapter_id": "a469c66c-53d0-4099-9a9f-b759ed01ef24"
+      ]
     },
     {
       "slug": "from-goblin-to-goblin-god-chapter-42",
@@ -1800,8 +2234,7 @@
         "https://img.komiku.org/uploads2/2890735-11_part3.jpg",
         "https://img.komiku.org/uploads2/2890735-11_part4.jpg",
         "https://img.komiku.org/uploads2/2890735-12.jpg"
-      ],
-      "shinigami_chapter_id": "b8b3726a-4c16-4183-b4e7-fc85fb067a80"
+      ]
     },
     {
       "slug": "from-goblin-to-goblin-god-chapter-43",
@@ -1856,8 +2289,7 @@
         "https://img.komiku.org/uploads2/2892587-12_part2.jpg",
         "https://img.komiku.org/uploads2/2892587-12_part3.jpg",
         "https://img.komiku.org/uploads2/2892587-12_part4.jpg"
-      ],
-      "shinigami_chapter_id": "c08ba418-44dd-452e-8dba-7a015e26d0e9"
+      ]
     },
     {
       "slug": "from-goblin-to-goblin-god-chapter-44",
@@ -1913,8 +2345,7 @@
         "https://img.komiku.org/uploads2/2894233-12_part3.jpg",
         "https://img.komiku.org/uploads2/2894233-12_part4.jpg",
         "https://img.komiku.org/uploads2/2894233-13.jpg"
-      ],
-      "shinigami_chapter_id": "2e80f878-33a3-4ed1-968a-805160657374"
+      ]
     },
     {
       "slug": "from-goblin-to-goblin-god-chapter-45",
@@ -1973,8 +2404,7 @@
         "https://img.komiku.org/uploads2/2895932-13_part3.jpg",
         "https://img.komiku.org/uploads2/2895932-13_part4.jpg",
         "https://img.komiku.org/uploads2/2895932-14.jpg"
-      ],
-      "shinigami_chapter_id": "2f387d40-9f38-4d14-8ba5-a6bfa622fe65"
+      ]
     },
     {
       "slug": "from-goblin-to-goblin-god-chapter-46",
@@ -2033,8 +2463,7 @@
         "https://img.komiku.org/uploads3/2900678-13_part3.jpg",
         "https://img.komiku.org/uploads3/2900678-13_part4.jpg",
         "https://img.komiku.org/uploads3/2900678-14.jpg"
-      ],
-      "shinigami_chapter_id": "877b529e-b7d2-49a2-8124-c557dd3fac18"
+      ]
     },
     {
       "slug": "from-goblin-to-goblin-god-chapter-47",
@@ -2087,13 +2516,12 @@
         "https://img.komiku.org/uploads3/2909144-12_part3.jpg",
         "https://img.komiku.org/uploads3/2909144-12_part4.jpg",
         "https://img.komiku.org/uploads3/2909144-13.jpg"
-      ],
-      "shinigami_chapter_id": "14493c5c-65ca-4cf4-bc96-d163e60f64e0"
+      ]
     },
     {
       "slug": "from-goblin-to-goblin-god-chapter-48",
       "number": "48",
-      "date": "27/03/2025",
+      "date": "28/03/2025",
       "chapter_id": 0,
       "page_count": 41,
       "pages": [
@@ -2138,8 +2566,7 @@
         "https://img.komiku.org/uploads4/2914955-11_part2.jpg",
         "https://img.komiku.org/uploads4/2914955-11_part3.jpg",
         "https://img.komiku.org/uploads4/2914955-12.jpg"
-      ],
-      "shinigami_chapter_id": "b11f1097-9e3c-459e-80c1-9329789fd53c"
+      ]
     },
     {
       "slug": "from-goblin-to-goblin-god-chapter-49",
@@ -2198,8 +2625,7 @@
         "https://img.komiku.org/uploads4/2916779-13_part2.jpg",
         "https://img.komiku.org/uploads4/2916779-13_part3.jpg",
         "https://img.komiku.org/uploads4/2916779-14.jpg"
-      ],
-      "shinigami_chapter_id": "abaaf245-917a-4515-89c1-34875d732696"
+      ]
     },
     {
       "slug": "from-goblin-to-goblin-god-chapter-50",
@@ -2264,8 +2690,7 @@
         "https://img.komiku.org/uploads4/2920263-13_part2.jpg",
         "https://img.komiku.org/uploads4/2920263-13_part3.jpg",
         "https://img.komiku.org/uploads4/2920263-14.jpg"
-      ],
-      "shinigami_chapter_id": "990bc0f9-4577-41ba-bbee-a176780caf33"
+      ]
     },
     {
       "slug": "from-goblin-to-goblin-god-chapter-51",
@@ -2323,13 +2748,12 @@
         "https://img.komiku.org/uploads4/2924001-13_part2.jpg",
         "https://img.komiku.org/uploads4/2924001-13_part3.jpg",
         "https://img.komiku.org/uploads4/2924001-13_part4.jpg"
-      ],
-      "shinigami_chapter_id": "7b576c78-d2dd-4356-8341-c4afaa634e35"
+      ]
     },
     {
       "slug": "from-goblin-to-goblin-god-chapter-52",
       "number": "52",
-      "date": "24/04/2025",
+      "date": "14/05/2025",
       "chapter_id": 0,
       "page_count": 47,
       "pages": [
@@ -2380,13 +2804,12 @@
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/52/2025-05-13/12_part4.jpg",
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/52/2025-05-13/13_part1.jpg",
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/52/2025-05-13/13_part2.jpg"
-      ],
-      "shinigami_chapter_id": "70fe3b74-fe82-4261-aacd-86cb7c9d5dd2"
+      ]
     },
     {
       "slug": "from-goblin-to-goblin-god-chapter-53",
       "number": "53",
-      "date": "02/05/2025",
+      "date": "14/05/2025",
       "chapter_id": 0,
       "page_count": 44,
       "pages": [
@@ -2434,13 +2857,12 @@
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/53/2025-05-13/12_part1.jpg",
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/53/2025-05-13/12_part2.jpg",
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/53/2025-05-13/13.jpg"
-      ],
-      "shinigami_chapter_id": "a3329bdd-c793-4cc5-8c0b-87125321a5cf"
+      ]
     },
     {
       "slug": "from-goblin-to-goblin-god-chapter-54",
       "number": "54",
-      "date": "02/05/2025",
+      "date": "14/05/2025",
       "chapter_id": 0,
       "page_count": 47,
       "pages": [
@@ -2491,13 +2913,12 @@
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/54/2025-05-13/12_part3.jpg",
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/54/2025-05-13/12_part4.jpg",
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/54/2025-05-13/13.jpg"
-      ],
-      "shinigami_chapter_id": "b9114ec8-df3b-4443-b66f-9c3e51c3109e"
+      ]
     },
     {
       "slug": "from-goblin-to-goblin-god-chapter-55",
       "number": "55",
-      "date": "02/05/2025",
+      "date": "14/05/2025",
       "chapter_id": 0,
       "page_count": 49,
       "pages": [
@@ -2550,13 +2971,12 @@
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/55/2025-05-13/13_part1.jpg",
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/55/2025-05-13/13_part2.jpg",
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/55/2025-05-13/14.jpg"
-      ],
-      "shinigami_chapter_id": "eee37ee1-103a-4837-b9e2-961d0fed89a7"
+      ]
     },
     {
       "slug": "from-goblin-to-goblin-god-chapter-56",
       "number": "56",
-      "date": "09/05/2025",
+      "date": "14/05/2025",
       "chapter_id": 0,
       "page_count": 47,
       "pages": [
@@ -2607,8 +3027,7 @@
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/56/2025-05-13/13_part1.jpg",
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/56/2025-05-13/13_part2.jpg",
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/56/2025-05-13/14.jpg"
-      ],
-      "shinigami_chapter_id": "56011b90-0538-41e1-aa4d-979fe83f9199"
+      ]
     },
     {
       "slug": "from-goblin-to-goblin-god-chapter-57",
@@ -2666,8 +3085,7 @@
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/57/2025-05-16/13_part3.jpg",
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/57/2025-05-16/13_part4.jpg",
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/57/2025-05-16/14.jpg"
-      ],
-      "shinigami_chapter_id": "fffb76ce-01b9-4bf1-af88-0dee6fbcae9c"
+      ]
     },
     {
       "slug": "from-goblin-to-goblin-god-chapter-58",
@@ -2724,8 +3142,7 @@
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/58/2025-05-23/13_part2.jpg",
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/58/2025-05-23/13_part3.jpg",
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/58/2025-05-23/14.jpg"
-      ],
-      "shinigami_chapter_id": "34684a89-7e19-411b-83b9-2f8477b26ac5"
+      ]
     },
     {
       "slug": "from-goblin-to-goblin-god-chapter-59",
@@ -2780,8 +3197,7 @@
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/59/2025-05-30/12_part3.jpg",
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/59/2025-05-30/12_part4.jpg",
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/59/2025-05-30/13.jpg"
-      ],
-      "shinigami_chapter_id": "5dc0ab39-02e7-4753-9b8a-f64c50c8c547"
+      ]
     },
     {
       "slug": "from-goblin-to-goblin-god-chapter-60",
@@ -2854,8 +3270,7 @@
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/60/2025-06-06/39_part1.jpg",
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/60/2025-06-06/39_part2.jpg",
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/60/2025-06-06/40.jpg"
-      ],
-      "shinigami_chapter_id": "68d64c49-ff87-452a-a80c-c82427ccfe0d"
+      ]
     },
     {
       "slug": "from-goblin-to-goblin-god-chapter-61",
@@ -2928,13 +3343,12 @@
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/61/2025-06-06/36_part1.jpg",
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/61/2025-06-06/36_part2.jpg",
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/61/2025-06-06/37.jpg"
-      ],
-      "shinigami_chapter_id": "c38a656b-4661-438e-a3ad-cf89b6426bb6"
+      ]
     },
     {
       "slug": "from-goblin-to-goblin-god-chapter-62",
       "number": "62",
-      "date": "06/06/2025",
+      "date": "07/06/2025",
       "chapter_id": 0,
       "page_count": 64,
       "pages": [
@@ -3002,8 +3416,7 @@
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/62/2025-06-06/16_part3.jpg",
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/62/2025-06-06/16_part4.jpg",
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/62/2025-06-06/17.jpg"
-      ],
-      "shinigami_chapter_id": "6bb57bcc-b4ea-418c-bee9-9b16647528ab"
+      ]
     },
     {
       "slug": "from-goblin-to-goblin-god-chapter-63",
@@ -3068,8 +3481,7 @@
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/63/2025-06-13/14_part1.jpg",
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/63/2025-06-13/14_part2.jpg",
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/63/2025-06-13/15.jpg"
-      ],
-      "shinigami_chapter_id": "abdd8639-329a-49e8-9df4-c9975aeec63e"
+      ]
     },
     {
       "slug": "from-goblin-to-goblin-god-chapter-64",
@@ -3128,8 +3540,7 @@
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/64/2025-06-20/13_part1.jpg",
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/64/2025-06-20/13_part2.jpg",
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/64/2025-06-20/14.jpg"
-      ],
-      "shinigami_chapter_id": "484dced6-a3b3-48ec-a284-0af80aa05f95"
+      ]
     },
     {
       "slug": "from-goblin-to-goblin-god-chapter-65",
@@ -3186,13 +3597,12 @@
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/65/2025-06-27/12_part1.jpg",
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/65/2025-06-27/12_part2.jpg",
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/65/2025-06-27/13.jpg"
-      ],
-      "shinigami_chapter_id": "2f5d7508-8b51-463e-a86a-e9d5af69d266"
+      ]
     },
     {
       "slug": "from-goblin-to-goblin-god-chapter-66",
       "number": "66",
-      "date": "04/07/2025",
+      "date": "06/09/2026",
       "chapter_id": 0,
       "page_count": 40,
       "pages": [
@@ -3236,8 +3646,7 @@
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/66/2026-09-06/11_part2.webp",
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/66/2026-09-06/11_part3.webp",
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/66/2026-09-06/12.webp"
-      ],
-      "shinigami_chapter_id": "ca178dcd-f465-46e2-a33b-3da398f0bff3"
+      ]
     },
     {
       "slug": "from-goblin-to-goblin-god-chapter-67",
@@ -3288,8 +3697,7 @@
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/67/2025-07-11/11_part2.jpg",
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/67/2025-07-11/11_part3.jpg",
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/67/2025-07-11/12.jpg"
-      ],
-      "shinigami_chapter_id": "912cdc21-21ed-44db-8d8a-1990e4826c4f"
+      ]
     },
     {
       "slug": "from-goblin-to-goblin-god-chapter-68",
@@ -3346,8 +3754,7 @@
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/68/2025-07-25/12_part1.jpg",
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/68/2025-07-25/12_part2.jpg",
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/68/2025-07-25/13.jpg"
-      ],
-      "shinigami_chapter_id": "303f9071-8bd7-41d1-8c48-986df13c8dc7"
+      ]
     },
     {
       "slug": "from-goblin-to-goblin-god-chapter-69",
@@ -3409,8 +3816,7 @@
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/69/2025-08-01/14_part2.jpg",
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/69/2025-08-01/14_part3.jpg",
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/69/2025-08-01/15.jpg"
-      ],
-      "shinigami_chapter_id": "8a9df1e4-a6db-450a-9e5b-0f8bd40d21d8"
+      ]
     },
     {
       "slug": "from-goblin-to-goblin-god-chapter-70",
@@ -3467,8 +3873,7 @@
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/70/2025-08-08/13_part1.jpg",
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/70/2025-08-08/13_part2.jpg",
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/70/2025-08-08/14.jpg"
-      ],
-      "shinigami_chapter_id": "9081da76-8b4d-46af-9b00-68a998e74f53"
+      ]
     },
     {
       "slug": "from-goblin-to-goblin-god-chapter-71",
@@ -3516,13 +3921,12 @@
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/71/2025-08-15/10_part3.jpg",
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/71/2025-08-15/10_part4.jpg",
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/71/2025-08-15/11.jpg"
-      ],
-      "shinigami_chapter_id": "377a7a82-e2e5-4ea1-9f92-d9c90cf2f1b6"
+      ]
     },
     {
       "slug": "from-goblin-to-goblin-god-chapter-72",
       "number": "72",
-      "date": "22/08/2025",
+      "date": "23/08/2025",
       "chapter_id": 0,
       "page_count": 47,
       "pages": [
@@ -3573,8 +3977,7 @@
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/72/2025-08-22/13_part1.jpg",
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/72/2025-08-22/13_part2.jpg",
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/72/2025-08-22/14.jpg"
-      ],
-      "shinigami_chapter_id": "efd6a9a9-06f0-48f8-ac07-f2e3879075ec"
+      ]
     },
     {
       "slug": "from-goblin-to-goblin-god-chapter-73",
@@ -3625,13 +4028,12 @@
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/73/2025-08-29/10_part3.jpg",
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/73/2025-08-29/10_part4.jpg",
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/73/2025-08-29/11.jpg"
-      ],
-      "shinigami_chapter_id": "e09906a0-4b26-49b1-b593-aba5dc970b2a"
+      ]
     },
     {
       "slug": "from-goblin-to-goblin-god-chapter-74",
       "number": "74",
-      "date": "05/09/2025",
+      "date": "06/09/2025",
       "chapter_id": 0,
       "page_count": 42,
       "pages": [
@@ -3677,8 +4079,7 @@
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/74/2025-09-06/11_part3.webp",
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/74/2025-09-06/11_part4.webp",
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/74/2025-09-06/12.webp"
-      ],
-      "shinigami_chapter_id": "dc50fce2-d432-489b-9e70-58b8e4e65638"
+      ]
     },
     {
       "slug": "from-goblin-to-goblin-god-chapter-75",
@@ -3726,8 +4127,7 @@
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/75/2025-09-12/11_part2.jpg",
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/75/2025-09-12/11_part3.jpg",
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/75/2025-09-12/12.jpg"
-      ],
-      "shinigami_chapter_id": "2bcc2dc0-262c-4137-9438-4c6b86c07225"
+      ]
     },
     {
       "slug": "from-goblin-to-goblin-god-chapter-76",
@@ -3786,8 +4186,7 @@
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/76/2025-09-19/13_part3.webp",
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/76/2025-09-19/13_part4.webp",
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/76/2025-09-19/14.webp"
-      ],
-      "shinigami_chapter_id": "985a7efa-4b0b-4866-aa8c-68d570f113d8"
+      ]
     },
     {
       "slug": "from-goblin-to-goblin-god-chapter-77",
@@ -3838,8 +4237,7 @@
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/77/2025-09-26/11_part3.webp",
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/77/2025-09-26/11_part4.webp",
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/77/2025-09-26/12.webp"
-      ],
-      "shinigami_chapter_id": "2ae86744-9041-4823-9519-a4c87a1343e4"
+      ]
     },
     {
       "slug": "from-goblin-to-goblin-god-chapter-78",
@@ -3884,8 +4282,7 @@
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/78/2025-10-03/7_part3.jpg",
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/78/2025-10-03/7_part4.jpg",
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/78/2025-10-03/7_part5.jpg"
-      ],
-      "shinigami_chapter_id": "cba553d0-1ca9-4938-b878-a7a3ca4bd621"
+      ]
     },
     {
       "slug": "from-goblin-to-goblin-god-chapter-79",
@@ -3934,8 +4331,7 @@
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/79/2025-10-10/11_part1.webp",
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/79/2025-10-10/11_part2.webp",
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/79/2025-10-10/12.webp"
-      ],
-      "shinigami_chapter_id": "607507b3-34d8-44aa-a748-43f989fee054"
+      ]
     },
     {
       "slug": "from-goblin-to-goblin-god-chapter-80",
@@ -3986,8 +4382,7 @@
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/80/2025-10-17/11_part3.webp",
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/80/2025-10-17/11_part4.webp",
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/80/2025-10-17/12.webp"
-      ],
-      "shinigami_chapter_id": "9a0e70cb-0327-44b5-88f7-cdf32c2f0c68"
+      ]
     },
     {
       "slug": "from-goblin-to-goblin-god-chapter-81",
@@ -4034,8 +4429,7 @@
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/81/2025-10-24/10_part3.webp",
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/81/2025-10-24/10_part4.webp",
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/81/2025-10-24/11.webp"
-      ],
-      "shinigami_chapter_id": "63c0c120-0ca7-4254-a6b8-20652e6ea92c"
+      ]
     },
     {
       "slug": "from-goblin-to-goblin-god-chapter-82",
@@ -4084,8 +4478,7 @@
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/82/2025-10-31/11_part3.webp",
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/82/2025-10-31/11_part4.webp",
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/82/2025-10-31/12.webp"
-      ],
-      "shinigami_chapter_id": "ca1987a8-b151-4a87-96ce-7ab17ecb275a"
+      ]
     },
     {
       "slug": "from-goblin-to-goblin-god-chapter-83",
@@ -4142,8 +4535,7 @@
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/83/2025-11-07/13_part2.webp",
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/83/2025-11-07/13_part3.webp",
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/83/2025-11-07/14.webp"
-      ],
-      "shinigami_chapter_id": "54e2c06b-c1b4-4275-a487-b3649e3b67c4"
+      ]
     },
     {
       "slug": "from-goblin-to-goblin-god-chapter-84",
@@ -4194,8 +4586,7 @@
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/84/2025-11-14/11_part4.webp",
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/84/2025-11-14/12.webp",
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/84/2025-11-14/13.webp"
-      ],
-      "shinigami_chapter_id": "18a60a70-0cec-4b50-8af7-b7f188c73b32"
+      ]
     },
     {
       "slug": "from-goblin-to-goblin-god-chapter-85",
@@ -4248,13 +4639,12 @@
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/85/2025-11-21/12_part1.webp",
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/85/2025-11-21/12_part2.webp",
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/85/2025-11-21/13.webp"
-      ],
-      "shinigami_chapter_id": "edff8b83-e114-4818-aadb-ff1eca8218d8"
+      ]
     },
     {
       "slug": "from-goblin-to-goblin-god-chapter-86",
       "number": "86",
-      "date": "28/11/2025",
+      "date": "27/02/2026",
       "chapter_id": 0,
       "page_count": 44,
       "pages": [
@@ -4302,8 +4692,7 @@
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/86 Fix/2026-02-27/12_part1.webp",
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/86 Fix/2026-02-27/12_part2.webp",
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/86 Fix/2026-02-27/13.webp"
-      ],
-      "shinigami_chapter_id": "7a729c8e-e888-41a2-b1a9-8bb1c3b29464"
+      ]
     },
     {
       "slug": "from-goblin-to-goblin-god-chapter-87",
@@ -4351,8 +4740,7 @@
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/87/2025-12-05/10_part3.webp",
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/87/2025-12-05/10_part4.webp",
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/87/2025-12-05/11.webp"
-      ],
-      "shinigami_chapter_id": "7557e77d-9b4a-417c-98e6-a709061d1860"
+      ]
     },
     {
       "slug": "from-goblin-to-goblin-god-chapter-88",
@@ -4404,8 +4792,7 @@
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/88/2025-12-12/12_part1.webp",
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/88/2025-12-12/12_part2.webp",
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/88/2025-12-12/13.webp"
-      ],
-      "shinigami_chapter_id": "ecfa9fc8-8a87-45aa-90ca-ff1675ea2981"
+      ]
     },
     {
       "slug": "from-goblin-to-goblin-god-chapter-89",
@@ -4460,8 +4847,7 @@
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/89/2025-12-19/12_part3.webp",
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/89/2025-12-19/12_part4.webp",
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/89/2025-12-19/13.webp"
-      ],
-      "shinigami_chapter_id": "407371c1-0b95-4e07-b744-19f3342153bf"
+      ]
     },
     {
       "slug": "from-goblin-to-goblin-god-chapter-90",
@@ -4512,13 +4898,12 @@
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/90/2025-12-26/11_part2.webp",
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/90/2025-12-26/11_part3.webp",
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/90/2025-12-26/12.webp"
-      ],
-      "shinigami_chapter_id": "6e3df8a1-e120-4675-af2a-29c8346ac04c"
+      ]
     },
     {
       "slug": "from-goblin-to-goblin-god-chapter-91",
       "number": "91",
-      "date": "02/01/2026",
+      "date": "06/01/2026",
       "chapter_id": 0,
       "page_count": 37,
       "pages": [
@@ -4559,13 +4944,12 @@
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/91/2026-01-06/7_part6_4e8ca0.webp",
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/91/2026-01-06/8_part1_ea8239.webp",
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/91/2026-01-06/8_part2_7b51fe.webp"
-      ],
-      "shinigami_chapter_id": "5f169970-69b4-4f74-8529-9d2c32713541"
+      ]
     },
     {
       "slug": "from-goblin-to-goblin-god-chapter-92",
       "number": "92",
-      "date": "09/01/2026",
+      "date": "19/01/2026",
       "chapter_id": 0,
       "page_count": 38,
       "pages": [
@@ -4607,13 +4991,12 @@
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/92/2026-01-19/9_part2.webp",
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/92/2026-01-19/9_part3.webp",
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/92/2026-01-19/9_part4.webp"
-      ],
-      "shinigami_chapter_id": "15c359b9-b610-43e7-99f2-18000a8e1ccf"
+      ]
     },
     {
       "slug": "from-goblin-to-goblin-god-chapter-93",
       "number": "93",
-      "date": "16/01/2026",
+      "date": "23/01/2026",
       "chapter_id": 0,
       "page_count": 32,
       "pages": [
@@ -4649,8 +5032,7 @@
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/93/2026-01-23/9_part3.webp",
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/93/2026-01-23/9_part4.webp",
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/93/2026-01-23/10.webp"
-      ],
-      "shinigami_chapter_id": "b7963d3b-b87a-4d7b-a83b-f22ac5c05acc"
+      ]
     },
     {
       "slug": "from-goblin-to-goblin-god-chapter-94",
@@ -4699,8 +5081,7 @@
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/94/2026-01-23/11_part3.webp",
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/94/2026-01-23/11_part4.webp",
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/94/2026-01-23/12.webp"
-      ],
-      "shinigami_chapter_id": "dc1f5d4a-7078-4b7a-8d65-77cc09d1780a"
+      ]
     },
     {
       "slug": "from-goblin-to-goblin-god-chapter-95",
@@ -4749,8 +5130,7 @@
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/95/2026-01-30/11_part1.webp",
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/95/2026-01-30/11_part2.webp",
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/95/2026-01-30/12.webp"
-      ],
-      "shinigami_chapter_id": "3a6f21e5-358e-43b8-9e1c-c6bf4506ed17"
+      ]
     },
     {
       "slug": "from-goblin-to-goblin-god-chapter-96",
@@ -4802,8 +5182,7 @@
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/96/2026-02-06/11_part3.webp",
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/96/2026-02-06/11_part4.webp",
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/96/2026-02-06/12.webp"
-      ],
-      "shinigami_chapter_id": "7eecf20e-945b-4a7b-a3f0-f403b1a99cd8"
+      ]
     },
     {
       "slug": "from-goblin-to-goblin-god-chapter-97",
@@ -4855,8 +5234,7 @@
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/97/2026-02-20/12_part2.webp",
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/97/2026-02-20/12_part3.webp",
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/97/2026-02-20/13.webp"
-      ],
-      "shinigami_chapter_id": "07178736-9ae3-4405-838a-6959c773992e"
+      ]
     },
     {
       "slug": "from-goblin-to-goblin-god-chapter-98",
@@ -4913,8 +5291,7 @@
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/98 Fix/2026-02-27/13_part2.webp",
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/98 Fix/2026-02-27/13_part3.webp",
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/98 Fix/2026-02-27/14.webp"
-      ],
-      "shinigami_chapter_id": "8ff0236a-40c2-4561-8a1e-ffd6d24313b4"
+      ]
     },
     {
       "slug": "from-goblin-to-goblin-god-chapter-99",
@@ -4984,8 +5361,7 @@
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/99/2026-03-06/14_part1.webp",
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/99/2026-03-06/14_part2.webp",
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/99/2026-03-06/15.webp"
-      ],
-      "shinigami_chapter_id": "69f05af1-799f-439f-9da0-3b265e4349c7"
+      ]
     },
     {
       "slug": "from-goblin-to-goblin-god-chapter-100",
@@ -5046,8 +5422,7 @@
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/100/2026-03-13/14_part1.webp",
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/100/2026-03-13/14_part2.webp",
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/100/2026-03-13/15.webp"
-      ],
-      "shinigami_chapter_id": "8bfaabad-df13-4f64-96f4-3614cd27fc73"
+      ]
     },
     {
       "slug": "from-goblin-to-goblin-god-chapter-101",
@@ -5105,8 +5480,7 @@
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/101/2026-03-20/14_part1.webp",
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/101/2026-03-20/14_part2.webp",
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/101/2026-03-20/15.webp"
-      ],
-      "shinigami_chapter_id": "991d85ba-9531-4c34-96bc-10d5f3816543"
+      ]
     },
     {
       "slug": "from-goblin-to-goblin-god-chapter-102",
@@ -5158,8 +5532,7 @@
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/102/2026-03-27/11_part4.webp",
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/102/2026-03-27/11_part5.webp",
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/102/2026-03-27/12.webp"
-      ],
-      "shinigami_chapter_id": "a016b057-f921-4852-b8ab-b5da32176052"
+      ]
     },
     {
       "slug": "from-goblin-to-goblin-god-chapter-103",
@@ -5218,8 +5591,7 @@
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/103/2026-04-03/13_part3.webp",
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/103/2026-04-03/13_part4.webp",
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/103/2026-04-03/14.webp"
-      ],
-      "shinigami_chapter_id": "6568935d-a181-4634-9205-44d1a8d82632"
+      ]
     },
     {
       "slug": "from-goblin-to-goblin-god-chapter-104",
@@ -5273,8 +5645,7 @@
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/104/2026-04-10/12_part2.webp",
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/104/2026-04-10/12_part3.webp",
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/104/2026-04-10/13.webp"
-      ],
-      "shinigami_chapter_id": "0da73f93-4804-440f-9b1b-890845eeb276"
+      ]
     },
     {
       "slug": "from-goblin-to-goblin-god-chapter-105",
@@ -5322,8 +5693,7 @@
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/105/2026-04-17/10_part3.webp",
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/105/2026-04-17/10_part4.webp",
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/105/2026-04-17/11.webp"
-      ],
-      "shinigami_chapter_id": "07794f0f-ddd3-45ca-b5fe-771b87883668"
+      ]
     },
     {
       "slug": "from-goblin-to-goblin-god-chapter-106",
@@ -5378,8 +5748,7 @@
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/106/2026-05-01/12_part3.webp",
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/106/2026-05-01/12_part4.webp",
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/106/2026-05-01/13.webp"
-      ],
-      "shinigami_chapter_id": "f62cc0af-e8b6-477d-ba63-c91d910998de"
+      ]
     },
     {
       "slug": "from-goblin-to-goblin-god-chapter-107",
@@ -5433,8 +5802,7 @@
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/107/2026-05-08/12_part2.webp",
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/107/2026-05-08/12_part3.webp",
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/107/2026-05-08/13.webp"
-      ],
-      "shinigami_chapter_id": "3b316fd5-dee3-4ef6-8bcb-05df83e5b7ae"
+      ]
     },
     {
       "slug": "from-goblin-to-goblin-god-chapter-108",
@@ -5487,8 +5855,7 @@
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/108/2026-05-16/12_part1.webp",
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/108/2026-05-16/12_part2.webp",
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/108/2026-05-16/13.webp"
-      ],
-      "shinigami_chapter_id": "e7bcaef4-6284-4a8c-bbe3-07766ae8b101"
+      ]
     },
     {
       "slug": "from-goblin-to-goblin-god-chapter-109",
@@ -5542,13 +5909,12 @@
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/109/2026-05-22/12_part2.webp",
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/109/2026-05-22/12_part3.webp",
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/109/2026-05-22/13.webp"
-      ],
-      "shinigami_chapter_id": "8a06294e-f2ec-46ac-a87b-782b3d49330e"
+      ]
     },
     {
       "slug": "from-goblin-to-goblin-god-chapter-110",
       "number": "110",
-      "date": "29/05/2026",
+      "date": "22/06/2026",
       "chapter_id": 0,
       "page_count": 41,
       "pages": [
@@ -5593,8 +5959,7 @@
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/110/2026-06-21/11_part1.webp",
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/110/2026-06-21/11_part2.webp",
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/110/2026-06-21/12.webp"
-      ],
-      "shinigami_chapter_id": "2831f292-d41e-4a4f-8106-c2b0c42f5589"
+      ]
     },
     {
       "slug": "from-goblin-to-goblin-god-chapter-111",
@@ -5656,8 +6021,7 @@
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/111/2026-06-05/14_part2.webp",
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/111/2026-06-05/14_part3.webp",
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/111/2026-06-05/15.webp"
-      ],
-      "shinigami_chapter_id": "c9d339bd-3ba6-4304-92dc-6c521c452011"
+      ]
     },
     {
       "slug": "from-goblin-to-goblin-god-chapter-112",
@@ -5718,8 +6082,7 @@
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/112/2026-06-12/14_part2.webp",
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/112/2026-06-12/14_part3.webp",
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/112/2026-06-12/15.webp"
-      ],
-      "shinigami_chapter_id": "6d5f07f8-b196-49b4-adaf-a918a5b2a347"
+      ]
     },
     {
       "slug": "from-goblin-to-goblin-god-chapter-113",
@@ -5771,8 +6134,7 @@
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/113/2026-06-19/12_part2.webp",
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/113/2026-06-19/12_part3.webp",
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/113/2026-06-19/13.webp"
-      ],
-      "shinigami_chapter_id": "6f7e9845-f294-4e8e-af59-a96164093485"
+      ]
     },
     {
       "slug": "from-goblin-to-goblin-god-chapter-114",
@@ -5834,8 +6196,7 @@
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/114/2026-06-26/15_part2.webp",
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/114/2026-06-26/15_part3.webp",
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/114/2026-06-26/16.webp"
-      ],
-      "shinigami_chapter_id": "ef16b6cb-05ac-45c2-b408-0b9b08db9458"
+      ]
     },
     {
       "slug": "from-goblin-to-goblin-god-chapter-115",
@@ -5895,8 +6256,7 @@
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/115/2026-07-03/14_part2.webp",
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/115/2026-07-03/14_part3.webp",
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/115/2026-07-03/15.webp"
-      ],
-      "shinigami_chapter_id": "6ec6eb55-81e2-44a7-a27b-9167f8849d56"
+      ]
     },
     {
       "slug": "from-goblin-to-goblin-god-chapter-116",
@@ -5960,8 +6320,7 @@
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/116/2026-07-10/15_part1.webp",
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/116/2026-07-10/15_part2.webp",
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/116/2026-07-10/16.webp"
-      ],
-      "shinigami_chapter_id": "878d782f-b4a8-4673-829c-a04f5d3e721d"
+      ]
     },
     {
       "slug": "from-goblin-to-goblin-god-chapter-117",
@@ -6019,8 +6378,7 @@
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/117/2026-07-17/13_part2.webp",
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/117/2026-07-17/13_part3.webp",
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/117/2026-07-17/14.webp"
-      ],
-      "shinigami_chapter_id": "490b7ed7-2146-4ab9-86a3-c043350b80d5"
+      ]
     },
     {
       "slug": "from-goblin-to-goblin-god-chapter-118",
@@ -6085,8 +6443,7 @@
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/118/2026-07-24/15_part2.webp",
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/118/2026-07-24/15_part3.webp",
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/118/2026-07-24/16.webp"
-      ],
-      "shinigami_chapter_id": "9067a254-6322-40b4-abfb-55c80ef295da"
+      ]
     },
     {
       "slug": "from-goblin-to-goblin-god-chapter-119",
@@ -6151,8 +6508,7 @@
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/119/2026-07-31/16_part2.webp",
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/119/2026-07-31/16_part3.webp",
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/119/2026-07-31/17.webp"
-      ],
-      "shinigami_chapter_id": "bbcae001-932a-45dc-92f5-2da29a0901af"
+      ]
     },
     {
       "slug": "from-goblin-to-goblin-god-chapter-120",
@@ -6201,8 +6557,7 @@
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/120/2026-08-07/11_part2.webp",
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/120/2026-08-07/11_part3.webp",
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/120/2026-08-07/12.webp"
-      ],
-      "shinigami_chapter_id": "d9cc55ef-0a8a-4c5e-9d69-5f62d617385e"
+      ]
     },
     {
       "slug": "from-goblin-to-goblin-god-chapter-121",
@@ -6256,8 +6611,7 @@
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/121/2026-08-14/12_part2.webp",
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/121/2026-08-14/12_part3.webp",
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/121/2026-08-14/13.webp"
-      ],
-      "shinigami_chapter_id": "935c19d8-8f5e-47aa-95a1-51bdc28b3298"
+      ]
     },
     {
       "slug": "from-goblin-to-goblin-god-chapter-122",
@@ -6315,8 +6669,7 @@
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/122/2026-08-21/13_part2.webp",
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/122/2026-08-21/13_part3.webp",
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/122/2026-08-21/14.webp"
-      ],
-      "shinigami_chapter_id": "6ce7b022-6351-465f-ba4f-b9152e24bbc1"
+      ]
     },
     {
       "slug": "from-goblin-to-goblin-god-chapter-123",
@@ -6371,8 +6724,7 @@
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/123/2026-09-04/12_part2.webp",
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/123/2026-09-04/12_part3.webp",
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/123/2026-09-04/13.webp"
-      ],
-      "shinigami_chapter_id": "3bbfb6cf-ae70-4cd7-a323-1378d7baf05b"
+      ]
     },
     {
       "slug": "from-goblin-to-goblin-god-chapter-124",
@@ -6433,8 +6785,7 @@
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/124/2026-09-18/14_part2.webp",
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/124/2026-09-18/14_part3.webp",
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/124/2026-09-18/15.webp"
-      ],
-      "shinigami_chapter_id": "785e8035-41ad-429b-9cc6-57b5f6eb30c8"
+      ]
     },
     {
       "slug": "from-goblin-to-goblin-god-chapter-125",
@@ -6495,13 +6846,12 @@
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/125/2026-10-02/14_part2.webp",
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/125/2026-10-02/15.webp",
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/125/2026-10-02/16.webp"
-      ],
-      "shinigami_chapter_id": "4aacd561-acf0-433a-ac67-c78bf53063f4"
+      ]
     },
     {
       "slug": "from-goblin-to-goblin-god-chapter-126",
       "number": "126",
-      "date": "09/10/2026",
+      "date": "10/10/2026",
       "chapter_id": 0,
       "page_count": 45,
       "pages": [
@@ -6550,8 +6900,7 @@
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/126/2026-10-10/12_part4.webp",
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/126/2026-10-10/13.webp",
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/126/2026-10-10/14.webp"
-      ],
-      "shinigami_chapter_id": "bbceb8c1-bfb5-4187-b3cf-8c52f33f6979"
+      ]
     },
     {
       "slug": "from-goblin-to-goblin-god-chapter-127",
@@ -6603,8 +6952,7 @@
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/127/2026-10-16/11_part4.webp",
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/127/2026-10-16/12.webp",
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/127/2026-10-16/13.webp"
-      ],
-      "shinigami_chapter_id": "13924e41-0ef9-4616-b16e-f0299d4f27ea"
+      ]
     },
     {
       "slug": "from-goblin-to-goblin-god-chapter-128",
@@ -6679,8 +7027,7 @@
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/128/2026-10-23/54.webp",
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/128/2026-10-23/55_part1.webp",
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/128/2026-10-23/55_part2.webp"
-      ],
-      "shinigami_chapter_id": "9fbd4856-fa37-4d5c-ad63-1a6f487ccae3"
+      ]
     },
     {
       "slug": "from-goblin-to-goblin-god-chapter-129",
@@ -6741,8 +7088,7 @@
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/129/2026-10-30/48.webp",
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/129/2026-10-30/49.webp",
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/129/2026-10-30/50.webp"
-      ],
-      "shinigami_chapter_id": "0aa7a5bf-714f-432b-a226-74f8381495f6"
+      ]
     },
     {
       "slug": "from-goblin-to-goblin-god-chapter-130",
@@ -6801,17 +7147,7 @@
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/130/2026-11-07/47.webp",
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/130/2026-11-07/48.webp",
         "https://img.komiku.org/upload5/from-goblin-to-goblin-god/130/2026-11-07/49.webp"
-      ],
-      "shinigami_chapter_id": "d19b9333-ec3f-4d7c-abb3-39ebc7b3246e"
-    },
-    {
-      "slug": "from-goblin-to-goblin-god-chapter-131",
-      "number": "131",
-      "date": "27/11/2026",
-      "chapter_id": 0,
-      "page_count": 0,
-      "pages": [],
-      "shinigami_chapter_id": "fcdf2553-7431-4954-be76-fda7511c28a9"
+      ]
     }
   ]
 }
