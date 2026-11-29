@@ -6,7 +6,7 @@
       "title": "Solo Swordmaster",
       "thumbnail": "https://cdn.shinigami.gg/assets/cover/banner_1790853140048_nnazml.jpg",
       "rank": 1,
-      "score": 8.286571437394983,
+      "score": 8.243579151207456,
       "latest_chapter": "28",
       "total_chapters": 28
     },
@@ -16,7 +16,7 @@
       "title": "The Crimson Dragon Martial Emperor",
       "thumbnail": "https://cdn.shinigami.gg/assets/cover/banner_1790855681345_5klngk.jpg",
       "rank": 2,
-      "score": 5.7941797593766,
+      "score": 5.967436142737269,
       "latest_chapter": "29",
       "total_chapters": 30
     },
@@ -24,9 +24,9 @@
       "manga_id": "9938a4cf-2d02-4bf1-b14b-dc7473bcba18",
       "slug": "the-third-generation-of-chaebols-that-dominate",
       "title": "The Third Generation Of Chaebols That Dominate",
-      "thumbnail": "https://cdn.shinigami.gg/thumbnail/cover/banner_1795101480801_1gf375.jpg",
+      "thumbnail": "https://cdn.shinigami.gg/thumbnail/cover/banner_1795922023097_9i0fx0.jpg",
       "rank": 3,
-      "score": 8.966130327825686,
+      "score": 8.970017106814888,
       "latest_chapter": "21",
       "total_chapters": 21
     },
@@ -36,7 +36,7 @@
       "title": "Contract Killer Enrollment",
       "thumbnail": "https://cdn.shinigami.gg/assets/cover/banner_1785759902408_04b070.jpg",
       "rank": 4,
-      "score": 8.989357279794671,
+      "score": 9.00922577518862,
       "latest_chapter": "29",
       "total_chapters": 29
     },
@@ -46,7 +46,7 @@
       "title": "Immortal's Way Of Life",
       "thumbnail": "https://cdn.shinigami.gg/assets/cover/banner_1777845130582_6i9rxf.jpg",
       "rank": 5,
-      "score": 9.047336880859561,
+      "score": 9.066851284089323,
       "latest_chapter": "39",
       "total_chapters": 40
     },
@@ -56,7 +56,7 @@
       "title": "The Martial God Who Regressed To Level 2",
       "thumbnail": "https://cdn.shinigami.gg/assets/image/ca312e04-7494-46c0-bb80-3e2781890f5a.jpg",
       "rank": 6,
-      "score": 8.678684532657659,
+      "score": 8.73318055595731,
       "latest_chapter": "136",
       "total_chapters": 137
     },
@@ -66,7 +66,7 @@
       "title": "A Beast Hunter's Way Of Life",
       "thumbnail": "https://cdn.shinigami.gg/assets/cover/banner_1779114375694_xymz3h.jpg",
       "rank": 7,
-      "score": 8.73801021861643,
+      "score": 8.7323536346165,
       "latest_chapter": "44",
       "total_chapters": 45
     },
@@ -76,7 +76,7 @@
       "title": "A Mercenary’s Rebirth Among Nobles",
       "thumbnail": "https://cdn.shinigami.gg/assets/cover/banner_1769625790275_nik3i4.jpg",
       "rank": 8,
-      "score": 8.848312588223516,
+      "score": 8.904790275748917,
       "latest_chapter": "59",
       "total_chapters": 59
     },
@@ -86,262 +86,160 @@
       "title": "I Start With 13 Hidden Traits",
       "thumbnail": "https://cdn.shinigami.gg/assets/image/ddc72240-8bc7-458f-889a-63f3aa1b396b.jpg",
       "rank": 9,
-      "score": 8.768195367348973,
-      "latest_chapter": "56",
-      "total_chapters": 56
+      "score": 8.748548986832045,
+      "latest_chapter": "57",
+      "total_chapters": 57
     }
   ],
   "daily": [
-    {
-      "manga_id": "6691f8d2-c7c5-4b44-8bd7-f05ef66a88b3",
-      "slug": "the-third-prince-of-the-fallen-kingdom-has-regressed-2",
-      "title": "The Third Prince Of The Fallen Kingdom has Regressed",
-      "thumbnail": "https://cdn.shinigami.gg/assets/image/dbbcdbed-996c-4030-9e22-4fdf0127c6f9.jpg",
-      "rank": 1,
-      "score": 8.70861138647843,
-      "latest_chapter": "82",
-      "total_chapters": 83
-    },
     {
       "manga_id": "c0f1d049-ff7f-474d-8c6a-3a55e4c44147",
       "slug": "demonic-emperor",
       "title": "Demonic Emperor",
       "thumbnail": "https://cdn.shinigami.gg/assets/image/d00e4253-656d-481e-b3ef-701e4c6d451e.jpg",
+      "rank": 1,
+      "score": 9.651950527007038,
+      "latest_chapter": "942",
+      "total_chapters": 944
+    },
+    {
+      "manga_id": "6691f8d2-c7c5-4b44-8bd7-f05ef66a88b3",
+      "slug": "the-third-prince-of-the-fallen-kingdom-has-regressed-2",
+      "title": "The Third Prince Of The Fallen Kingdom has Regressed",
+      "thumbnail": "https://cdn.shinigami.gg/assets/image/dbbcdbed-996c-4030-9e22-4fdf0127c6f9.jpg",
       "rank": 2,
-      "score": 9.640140130766376,
-      "latest_chapter": "941",
-      "total_chapters": 943
+      "score": 8.727002297793387,
+      "latest_chapter": "82",
+      "total_chapters": 83
     },
     {
-      "manga_id": "ad6fa0a8-43b5-4dd1-aa89-1a1bbde66f65",
-      "slug": "solo-max-level-newbie-2",
-      "title": "Solo Max-Level Newbie",
-      "thumbnail": "https://cdn.shinigami.gg/assets/cover/banner_1771052268526_kne4py.jpg",
+      "manga_id": "75fe04d8-b729-4801-86b6-90231bee01be",
+      "slug": "damn-reincarnation-2-2",
+      "title": "Damn Reincarnation 2",
+      "thumbnail": "https://cdn.shinigami.gg/thumbnail/cover/banner_1795909451425_4jfsu2.jpg",
       "rank": 3,
-      "score": 9.354252552519979,
-      "latest_chapter": "287",
-      "total_chapters": 288
+      "score": 9.766834915008449,
+      "latest_chapter": "21",
+      "total_chapters": 21
     },
     {
-      "manga_id": "4a0b6c8f-1500-4e14-b2ed-364c72fa2963",
-      "slug": "chronicles-of-the-demon-faction-2",
-      "title": "Chronicles Of The Demon Faction",
-      "thumbnail": "https://cdn.shinigami.gg/assets/image/526ebf83-74e1-43fc-b822-cd560e499acb.jpg",
+      "manga_id": "6a76b7b6-43e6-4a2c-b62a-b8871f27e3d0",
+      "slug": "the-martial-genius-who-remembers-everything",
+      "title": "The Martial Genius Who Remembers Everything",
+      "thumbnail": "https://cdn.shinigami.gg/assets/cover/banner_1777548087109_dm1bhv.jpg",
       "rank": 4,
-      "score": 9.445998663788945,
-      "latest_chapter": "199",
-      "total_chapters": 199
+      "score": 9.02334790714711,
+      "latest_chapter": "37",
+      "total_chapters": 37
+    },
+    {
+      "manga_id": "f70af567-5f45-4859-8222-e41eb10ac169",
+      "slug": "swordmasters-youngest-son-2",
+      "title": "Swordmaster’s Youngest Son",
+      "thumbnail": "https://cdn.shinigami.gg/assets/image/9dadcd86-4ee5-4b94-90f3-be19955078a8.jpg",
+      "rank": 5,
+      "score": 9.606731271056026,
+      "latest_chapter": "223",
+      "total_chapters": 223
+    },
+    {
+      "manga_id": "e08e1f17-f730-4f7d-bdc2-8d912f583e07",
+      "slug": "magic-academys-genius-blinker-2",
+      "title": "Magic Academy’s Genius Blinker",
+      "thumbnail": "https://cdn.shinigami.gg/assets/image/6fff27cb-7373-4037-b1f1-7fc72914064b.jpg",
+      "rank": 6,
+      "score": 9.399296473329713,
+      "latest_chapter": "104",
+      "total_chapters": 104
+    },
+    {
+      "manga_id": "0ee5001f-242f-439a-838b-1505a1a49cb7",
+      "slug": "absolute-dominion-2",
+      "title": "Absolute Dominion",
+      "thumbnail": "https://cdn.shinigami.gg/assets/image/eddff826-dabb-4bbc-b61b-7cd901c31724.jpg",
+      "rank": 7,
+      "score": 9.180683320786049,
+      "latest_chapter": "119",
+      "total_chapters": 120
+    },
+    {
+      "manga_id": "d8da271a-ca8a-42c9-859e-71e6f8550216",
+      "slug": "the-necromancer-who-spares-no-expense-2",
+      "title": "The Necromancer Who Spares No Expense",
+      "thumbnail": "https://cdn.shinigami.gg/thumbnail/cover/banner_1795876268965_pxlohp.jpg",
+      "rank": 8,
+      "score": 7.639487201761801,
+      "latest_chapter": "26",
+      "total_chapters": 26
+    },
+    {
+      "manga_id": "9f61db45-0b4f-4cf5-94e7-66df6af0d1b2",
+      "slug": "noble-lady-reformation-guide-2",
+      "title": "Noble Lady Reformation Guide",
+      "thumbnail": "https://cdn.shinigami.gg/assets/cover/banner_1770949050381_973jj0.jpg",
+      "rank": 9,
+      "score": 9.038514083747685,
+      "latest_chapter": "53",
+      "total_chapters": 53
     },
     {
       "manga_id": "16778db0-17c0-43c4-aa4a-3a4a0df5ec0b",
       "slug": "overgeared",
       "title": "Overgeared",
       "thumbnail": "https://cdn.shinigami.gg/assets/image/4cb65129-5d7a-4960-847e-3337391b39f8.jpg",
-      "rank": 5,
-      "score": 9.248948391985756,
+      "rank": 10,
+      "score": 9.251535499089277,
       "latest_chapter": "350",
       "total_chapters": 351
     },
     {
-      "manga_id": "b8b7822a-c9b7-4e13-839f-0f082d48ff8f",
-      "slug": "the-jaegal-clans-son-in-law-for-a-bowl-of-jjajangmyeon",
-      "title": "The Jaegal Clan’s Son-in-Law for a Bowl of Jjajangmyeon",
-      "thumbnail": "https://cdn.shinigami.gg/thumbnail/cover/banner_1795780550085_bt2eqi.png",
-      "rank": 6,
-      "score": 7.7165880871870485,
-      "latest_chapter": "68",
-      "total_chapters": 68
+      "manga_id": "f7971864-3583-409c-8112-fd1fe458213e",
+      "slug": "reincarnators-stream",
+      "title": "Reincarnator’s Stream",
+      "thumbnail": "https://cdn.shinigami.gg/assets/image/a7af555c-a834-4942-b2a8-a728482c13f1.jpg",
+      "rank": 11,
+      "score": 8.869188237939253,
+      "latest_chapter": "75",
+      "total_chapters": 75
     },
     {
-      "manga_id": "3f69cbfe-5eae-4562-bc2e-eb0359c5c8f1",
-      "slug": "copy-skills-with-affinity",
-      "title": "Copy Skills With Affinity!",
-      "thumbnail": "https://cdn.shinigami.gg/assets/cover/banner_1790950356145_9e8bda.jpg",
-      "rank": 7,
-      "score": 8.5,
-      "latest_chapter": "16",
-      "total_chapters": 16
+      "manga_id": "103ec374-ff4d-411f-96f2-bbd30629e3d1",
+      "slug": "the-legendary-hero-is-an-academy-honors-student-2",
+      "title": "The Legendary Hero Is An Academy Honors Student",
+      "thumbnail": "https://cdn.shinigami.gg/assets/image/b4fcae22-b09e-4bb3-a58a-b83dd7a52ba4.jpg",
+      "rank": 12,
+      "score": 9.38886985706919,
+      "latest_chapter": "115",
+      "total_chapters": 116
     },
     {
       "manga_id": "ab331ca6-22e4-4bfc-afa4-9813ab345de0",
       "slug": "murim-login-2",
       "title": "Murim Login",
       "thumbnail": "https://cdn.shinigami.gg/assets/image/57a3ffaf-85df-4d67-8c7e-0366e016e2fa.jpg",
-      "rank": 8,
-      "score": 9.247221805013174,
+      "rank": 13,
+      "score": 9.262362922412121,
       "latest_chapter": "255",
       "total_chapters": 256
     },
     {
-      "manga_id": "c8077427-0ad6-4358-9497-98fd338f6425",
-      "slug": "my-dad-is-the-strongest-under-heaven-2",
-      "title": "My Dad Is The Strongest Under Heaven",
-      "thumbnail": "https://cdn.shinigami.gg/assets/cover/banner_1790768517206_puvcrk.jpg",
-      "rank": 9,
-      "score": 9.196373914358352,
-      "latest_chapter": "39",
-      "total_chapters": 39
-    },
-    {
-      "manga_id": "37e72b5f-6a11-4603-9b35-738e4a1d9997",
-      "slug": "lazy-prince-becomes-a-genius",
-      "title": "Lazy Prince Becomes A Genius",
-      "thumbnail": "https://cdn.shinigami.gg/assets/cover/banner_1780063608952_92e7ca.jpg",
-      "rank": 10,
-      "score": 9.31130125846156,
-      "latest_chapter": "170",
-      "total_chapters": 171
-    },
-    {
-      "manga_id": "4df769c3-3209-4745-a2c2-e547d44e080a",
-      "slug": "the-demon-king-overrun-by-heroes-2",
-      "title": "The Demon King Overrun By Heroes",
-      "thumbnail": "https://cdn.shinigami.gg/assets/cover/banner_1769625949984_ci8ut5.jpg",
-      "rank": 11,
-      "score": 9.314016280884179,
-      "latest_chapter": "58",
-      "total_chapters": 58
-    },
-    {
-      "manga_id": "a5d0bb1f-bfe4-4a5a-a72d-b7fa3695b202",
-      "slug": "a-mercenarys-rebirth-among-nobles-2",
-      "title": "A Mercenary’s Rebirth Among Nobles",
-      "thumbnail": "https://cdn.shinigami.gg/assets/cover/banner_1769625790275_nik3i4.jpg",
-      "rank": 12,
-      "score": 8.85774324445089,
-      "latest_chapter": "59",
-      "total_chapters": 59
-    },
-    {
-      "manga_id": "d3b05787-4c8e-42bb-ba9a-6b2fafd92f3c",
-      "slug": "nano-machine-2",
-      "title": "Nano Machine",
-      "thumbnail": "https://cdn.shinigami.gg/assets/image/38e34bb8-29c2-43f6-a2cc-ec9d4991ff5a.jpg",
-      "rank": 13,
-      "score": 9.55382596404085,
-      "latest_chapter": "340",
-      "total_chapters": 340
-    },
-    {
-      "manga_id": "799eb33b-c086-47a6-b4e0-4516cb87bc77",
-      "slug": "omniscient-readers-viewpoint-2",
-      "title": "Omniscient Reader’s Viewpoint",
-      "thumbnail": "https://cdn.shinigami.gg/assets/image/93e85535-1327-49ed-8acd-afaaf4a18978.jpg",
+      "manga_id": "d5d062e6-6ddb-445d-a3e4-2eba67cca1da",
+      "slug": "the-great-heavenly-demon-sovereign-2",
+      "title": "The Great Heavenly Demon Sovereign",
+      "thumbnail": "https://cdn.shinigami.gg/assets/image/07b471f1-6f76-4974-b846-47a6aeb497b3.jpg",
       "rank": 14,
-      "score": 9.830785411216425,
-      "latest_chapter": "317",
-      "total_chapters": 318
+      "score": 8.830573721908703,
+      "latest_chapter": "75",
+      "total_chapters": 75
     },
     {
-      "manga_id": "8d932279-c51c-4357-a291-3b08fb65a259",
-      "slug": "fighting-is-too-easy",
-      "title": "Fighting Is Too Easy",
-      "thumbnail": "https://cdn.shinigami.gg/assets/cover/banner_1790764030443_k9bz2j.jpg",
+      "manga_id": "832db5a4-bc6a-4f55-906c-2add30881568",
+      "slug": "ode-of-the-brave-2",
+      "title": "Ode Of The Brave",
+      "thumbnail": "https://cdn.shinigami.gg/assets/cover/banner_1790855219509_gctt7a.jpg",
       "rank": 15,
-      "score": 8.5,
-      "latest_chapter": "16",
-      "total_chapters": 16
-    },
-    {
-      "manga_id": "f7adc379-9bb4-48d0-8cf5-3b1600fcc2de",
-      "slug": "the-martial-god-who-regressed-to-level-2",
-      "title": "The Martial God Who Regressed To Level 2",
-      "thumbnail": "https://cdn.shinigami.gg/assets/image/ca312e04-7494-46c0-bb80-3e2781890f5a.jpg",
-      "rank": 16,
-      "score": 8.678684532657659,
-      "latest_chapter": "136",
-      "total_chapters": 137
-    }
-  ],
-  "weekly": [
-    {
-      "manga_id": "943af057-0f0d-4fcc-8d04-aa5988db65a2",
-      "slug": "the-worlds-greatest-jegal-academy-2",
-      "title": "The World's Greatest Jegal Academy",
-      "thumbnail": "https://cdn.shinigami.gg/thumbnail/cover/banner_1795443997261_xt5pfj.jpg",
-      "rank": 1,
-      "score": 8.5,
-      "latest_chapter": "15",
-      "total_chapters": 15
-    },
-    {
-      "manga_id": "6691f8d2-c7c5-4b44-8bd7-f05ef66a88b3",
-      "slug": "the-third-prince-of-the-fallen-kingdom-has-regressed-2",
-      "title": "The Third Prince Of The Fallen Kingdom has Regressed",
-      "thumbnail": "https://cdn.shinigami.gg/assets/image/dbbcdbed-996c-4030-9e22-4fdf0127c6f9.jpg",
-      "rank": 2,
-      "score": 8.70861138647843,
-      "latest_chapter": "82",
-      "total_chapters": 83
-    },
-    {
-      "manga_id": "799eb33b-c086-47a6-b4e0-4516cb87bc77",
-      "slug": "omniscient-readers-viewpoint-2",
-      "title": "Omniscient Reader’s Viewpoint",
-      "thumbnail": "https://cdn.shinigami.gg/assets/image/93e85535-1327-49ed-8acd-afaaf4a18978.jpg",
-      "rank": 3,
-      "score": 9.830785411216425,
-      "latest_chapter": "317",
-      "total_chapters": 318
-    },
-    {
-      "manga_id": "d3b05787-4c8e-42bb-ba9a-6b2fafd92f3c",
-      "slug": "nano-machine-2",
-      "title": "Nano Machine",
-      "thumbnail": "https://cdn.shinigami.gg/assets/image/38e34bb8-29c2-43f6-a2cc-ec9d4991ff5a.jpg",
-      "rank": 4,
-      "score": 9.55382596404085,
-      "latest_chapter": "340",
-      "total_chapters": 340
-    },
-    {
-      "manga_id": "c0f1d049-ff7f-474d-8c6a-3a55e4c44147",
-      "slug": "demonic-emperor",
-      "title": "Demonic Emperor",
-      "thumbnail": "https://cdn.shinigami.gg/assets/image/d00e4253-656d-481e-b3ef-701e4c6d451e.jpg",
-      "rank": 5,
-      "score": 9.640140130766376,
-      "latest_chapter": "941",
-      "total_chapters": 943
-    },
-    {
-      "manga_id": "16778db0-17c0-43c4-aa4a-3a4a0df5ec0b",
-      "slug": "overgeared",
-      "title": "Overgeared",
-      "thumbnail": "https://cdn.shinigami.gg/assets/image/4cb65129-5d7a-4960-847e-3337391b39f8.jpg",
-      "rank": 6,
-      "score": 9.248948391985756,
-      "latest_chapter": "350",
-      "total_chapters": 351
-    },
-    {
-      "manga_id": "05bbcbc4-56a6-47e6-ac36-1d482339a322",
-      "slug": "eleceed-2",
-      "title": "Eleceed",
-      "thumbnail": "https://cdn.shinigami.gg/assets/image/6c83f3db-948b-426f-a0ad-7074d8118632.jpg",
-      "rank": 7,
-      "score": 9.615968376928398,
-      "latest_chapter": "428",
-      "total_chapters": 429
-    },
-    {
-      "manga_id": "00e89c30-cf10-475c-8369-f44ab90f0673",
-      "slug": "invincible-mumu-2",
-      "title": "Invincible Mumu",
-      "thumbnail": "https://cdn.shinigami.gg/thumbnail/cover/banner_1795383666995_u5se3e.jpg",
-      "rank": 8,
-      "score": 8.5,
-      "latest_chapter": "7",
-      "total_chapters": 7
-    },
-    {
-      "manga_id": "75fe04d8-b729-4801-86b6-90231bee01be",
-      "slug": "damn-reincarnation-2-2",
-      "title": "Damn Reincarnation 2",
-      "thumbnail": "https://cdn.shinigami.gg/assets/cover/banner_1794619163672_m37it6.jpg",
-      "rank": 9,
-      "score": 9.762650288694186,
-      "latest_chapter": "20",
+      "score": 8.971359658248412,
+      "latest_chapter": "18",
       "total_chapters": 20
     },
     {
@@ -349,8 +247,110 @@
       "slug": "the-martial-god-who-regressed-to-level-2",
       "title": "The Martial God Who Regressed To Level 2",
       "thumbnail": "https://cdn.shinigami.gg/assets/image/ca312e04-7494-46c0-bb80-3e2781890f5a.jpg",
+      "rank": 16,
+      "score": 8.73318055595731,
+      "latest_chapter": "136",
+      "total_chapters": 137
+    }
+  ],
+  "weekly": [
+    {
+      "manga_id": "6691f8d2-c7c5-4b44-8bd7-f05ef66a88b3",
+      "slug": "the-third-prince-of-the-fallen-kingdom-has-regressed-2",
+      "title": "The Third Prince Of The Fallen Kingdom has Regressed",
+      "thumbnail": "https://cdn.shinigami.gg/assets/image/dbbcdbed-996c-4030-9e22-4fdf0127c6f9.jpg",
+      "rank": 1,
+      "score": 8.727002297793387,
+      "latest_chapter": "82",
+      "total_chapters": 83
+    },
+    {
+      "manga_id": "943af057-0f0d-4fcc-8d04-aa5988db65a2",
+      "slug": "the-worlds-greatest-jegal-academy-2",
+      "title": "The World's Greatest Jegal Academy",
+      "thumbnail": "https://cdn.shinigami.gg/thumbnail/cover/banner_1795920020217_idn6eg.jpg",
+      "rank": 2,
+      "score": 8.5,
+      "latest_chapter": "15",
+      "total_chapters": 15
+    },
+    {
+      "manga_id": "c0f1d049-ff7f-474d-8c6a-3a55e4c44147",
+      "slug": "demonic-emperor",
+      "title": "Demonic Emperor",
+      "thumbnail": "https://cdn.shinigami.gg/assets/image/d00e4253-656d-481e-b3ef-701e4c6d451e.jpg",
+      "rank": 3,
+      "score": 9.651950527007038,
+      "latest_chapter": "942",
+      "total_chapters": 944
+    },
+    {
+      "manga_id": "799eb33b-c086-47a6-b4e0-4516cb87bc77",
+      "slug": "omniscient-readers-viewpoint-2",
+      "title": "Omniscient Reader’s Viewpoint",
+      "thumbnail": "https://cdn.shinigami.gg/assets/image/93e85535-1327-49ed-8acd-afaaf4a18978.jpg",
+      "rank": 4,
+      "score": 9.82621828078122,
+      "latest_chapter": "317",
+      "total_chapters": 318
+    },
+    {
+      "manga_id": "d3b05787-4c8e-42bb-ba9a-6b2fafd92f3c",
+      "slug": "nano-machine-2",
+      "title": "Nano Machine",
+      "thumbnail": "https://cdn.shinigami.gg/assets/image/38e34bb8-29c2-43f6-a2cc-ec9d4991ff5a.jpg",
+      "rank": 5,
+      "score": 9.55359093452538,
+      "latest_chapter": "340",
+      "total_chapters": 340
+    },
+    {
+      "manga_id": "16778db0-17c0-43c4-aa4a-3a4a0df5ec0b",
+      "slug": "overgeared",
+      "title": "Overgeared",
+      "thumbnail": "https://cdn.shinigami.gg/assets/image/4cb65129-5d7a-4960-847e-3337391b39f8.jpg",
+      "rank": 6,
+      "score": 9.251535499089277,
+      "latest_chapter": "350",
+      "total_chapters": 351
+    },
+    {
+      "manga_id": "75fe04d8-b729-4801-86b6-90231bee01be",
+      "slug": "damn-reincarnation-2-2",
+      "title": "Damn Reincarnation 2",
+      "thumbnail": "https://cdn.shinigami.gg/thumbnail/cover/banner_1795909451425_4jfsu2.jpg",
+      "rank": 7,
+      "score": 9.766834915008449,
+      "latest_chapter": "21",
+      "total_chapters": 21
+    },
+    {
+      "manga_id": "05bbcbc4-56a6-47e6-ac36-1d482339a322",
+      "slug": "eleceed-2",
+      "title": "Eleceed",
+      "thumbnail": "https://cdn.shinigami.gg/assets/image/6c83f3db-948b-426f-a0ad-7074d8118632.jpg",
+      "rank": 8,
+      "score": 9.610290105204076,
+      "latest_chapter": "428",
+      "total_chapters": 429
+    },
+    {
+      "manga_id": "00e89c30-cf10-475c-8369-f44ab90f0673",
+      "slug": "invincible-mumu-2",
+      "title": "Invincible Mumu",
+      "thumbnail": "https://cdn.shinigami.gg/thumbnail/cover/banner_1795924624145_rl2rhx.jpg",
+      "rank": 9,
+      "score": 8.5,
+      "latest_chapter": "7",
+      "total_chapters": 7
+    },
+    {
+      "manga_id": "f7adc379-9bb4-48d0-8cf5-3b1600fcc2de",
+      "slug": "the-martial-god-who-regressed-to-level-2",
+      "title": "The Martial God Who Regressed To Level 2",
+      "thumbnail": "https://cdn.shinigami.gg/assets/image/ca312e04-7494-46c0-bb80-3e2781890f5a.jpg",
       "rank": 10,
-      "score": 8.678684532657659,
+      "score": 8.73318055595731,
       "latest_chapter": "136",
       "total_chapters": 137
     },
@@ -360,17 +360,27 @@
       "title": "Damn Reincarnation",
       "thumbnail": "https://cdn.shinigami.gg/assets/image/10bdfe19-1a1c-4cc0-b321-b97dad9a12b6.jpg",
       "rank": 11,
-      "score": 9.150064710728898,
+      "score": 9.172841742940168,
       "latest_chapter": "81.5",
       "total_chapters": 82
+    },
+    {
+      "manga_id": "ab331ca6-22e4-4bfc-afa4-9813ab345de0",
+      "slug": "murim-login-2",
+      "title": "Murim Login",
+      "thumbnail": "https://cdn.shinigami.gg/assets/image/57a3ffaf-85df-4d67-8c7e-0366e016e2fa.jpg",
+      "rank": 12,
+      "score": 9.262362922412121,
+      "latest_chapter": "255",
+      "total_chapters": 256
     },
     {
       "manga_id": "1aba726d-fb23-4e05-aafa-f6b5bb67c489",
       "slug": "return-of-the-mount-hua-sect-2",
       "title": "Return Of The Mount Hua Sect",
       "thumbnail": "https://cdn.shinigami.gg/assets/image/5cb281ec-ee18-4ec1-9df3-08b661c80eea.jpg",
-      "rank": 12,
-      "score": 9.825188464259043,
+      "rank": 13,
+      "score": 9.828000578740445,
       "latest_chapter": "189",
       "total_chapters": 195
     },
@@ -379,20 +389,10 @@
       "slug": "revenge-of-the-iron-blooded-sword-hound-2",
       "title": "Revenge Of The Iron-Blooded Sword Hound",
       "thumbnail": "https://cdn.shinigami.gg/assets/image/d96303ba-bada-4003-aba8-08192706a941.jpg",
-      "rank": 13,
-      "score": 9.623542438248688,
+      "rank": 14,
+      "score": 9.61829404735951,
       "latest_chapter": "190",
       "total_chapters": 190
-    },
-    {
-      "manga_id": "ab331ca6-22e4-4bfc-afa4-9813ab345de0",
-      "slug": "murim-login-2",
-      "title": "Murim Login",
-      "thumbnail": "https://cdn.shinigami.gg/assets/image/57a3ffaf-85df-4d67-8c7e-0366e016e2fa.jpg",
-      "rank": 14,
-      "score": 9.247221805013174,
-      "latest_chapter": "255",
-      "total_chapters": 256
     },
     {
       "manga_id": "f96af365-8bf3-4b23-ab53-7bb6994a375d",
@@ -400,19 +400,19 @@
       "title": "Pick Me Up",
       "thumbnail": "https://cdn.shinigami.gg/assets/image/97526c67-93d8-48e2-a287-dfd4f21f9674.jpg",
       "rank": 15,
-      "score": 9.718141066850542,
+      "score": 9.725066738944422,
       "latest_chapter": "229",
       "total_chapters": 229
     },
     {
-      "manga_id": "4b42395f-8cb2-4e42-bddd-662f4d6683bd",
-      "slug": "legend-of-heavenly-chaos-demon",
-      "title": "Legend Of Heavenly Chaos Demon",
-      "thumbnail": "https://cdn.shinigami.gg/assets/image/6aee0a25-13c4-4789-87f4-a78fabca60e1.jpg",
+      "manga_id": "f70af567-5f45-4859-8222-e41eb10ac169",
+      "slug": "swordmasters-youngest-son-2",
+      "title": "Swordmaster’s Youngest Son",
+      "thumbnail": "https://cdn.shinigami.gg/assets/image/9dadcd86-4ee5-4b94-90f3-be19955078a8.jpg",
       "rank": 16,
-      "score": 9.682041906740073,
-      "latest_chapter": "126",
-      "total_chapters": 128
+      "score": 9.606731271056026,
+      "latest_chapter": "223",
+      "total_chapters": 223
     }
   ],
   "all_time": [
@@ -422,9 +422,9 @@
       "title": "Demonic Emperor",
       "thumbnail": "https://cdn.shinigami.gg/assets/image/d00e4253-656d-481e-b3ef-701e4c6d451e.jpg",
       "rank": 1,
-      "score": 9.640140130766376,
-      "latest_chapter": "941",
-      "total_chapters": 943
+      "score": 9.651950527007038,
+      "latest_chapter": "942",
+      "total_chapters": 944
     },
     {
       "manga_id": "d3b05787-4c8e-42bb-ba9a-6b2fafd92f3c",
@@ -432,7 +432,7 @@
       "title": "Nano Machine",
       "thumbnail": "https://cdn.shinigami.gg/assets/image/38e34bb8-29c2-43f6-a2cc-ec9d4991ff5a.jpg",
       "rank": 2,
-      "score": 9.55382596404085,
+      "score": 9.55359093452538,
       "latest_chapter": "340",
       "total_chapters": 340
     },
@@ -442,7 +442,7 @@
       "title": "Eleceed",
       "thumbnail": "https://cdn.shinigami.gg/assets/image/6c83f3db-948b-426f-a0ad-7074d8118632.jpg",
       "rank": 3,
-      "score": 9.615968376928398,
+      "score": 9.610290105204076,
       "latest_chapter": "428",
       "total_chapters": 429
     },
@@ -452,7 +452,7 @@
       "title": "Revenge Of The Iron-Blooded Sword Hound",
       "thumbnail": "https://cdn.shinigami.gg/assets/image/d96303ba-bada-4003-aba8-08192706a941.jpg",
       "rank": 4,
-      "score": 9.623542438248688,
+      "score": 9.61829404735951,
       "latest_chapter": "190",
       "total_chapters": 190
     },
@@ -462,7 +462,7 @@
       "title": "Pick Me Up",
       "thumbnail": "https://cdn.shinigami.gg/assets/image/97526c67-93d8-48e2-a287-dfd4f21f9674.jpg",
       "rank": 5,
-      "score": 9.718141066850542,
+      "score": 9.725066738944422,
       "latest_chapter": "229",
       "total_chapters": 229
     },
@@ -472,7 +472,7 @@
       "title": "Swordmaster’s Youngest Son",
       "thumbnail": "https://cdn.shinigami.gg/assets/image/9dadcd86-4ee5-4b94-90f3-be19955078a8.jpg",
       "rank": 6,
-      "score": 9.596779018986892,
+      "score": 9.606731271056026,
       "latest_chapter": "223",
       "total_chapters": 223
     },
@@ -482,7 +482,7 @@
       "title": "Solo Max-Level Newbie",
       "thumbnail": "https://cdn.shinigami.gg/assets/cover/banner_1771052268526_kne4py.jpg",
       "rank": 7,
-      "score": 9.354252552519979,
+      "score": 9.367496997597597,
       "latest_chapter": "287",
       "total_chapters": 288
     },
@@ -492,7 +492,7 @@
       "title": "The Villain Of Destiny",
       "thumbnail": "https://cdn.shinigami.gg/assets/image/e6ba24d4fbd0.jpeg",
       "rank": 8,
-      "score": 9.435897255947278,
+      "score": 9.447650351594936,
       "latest_chapter": "372",
       "total_chapters": 372
     },
@@ -502,7 +502,7 @@
       "title": "The Greatest Estate Developer",
       "thumbnail": "https://cdn.shinigami.gg/assets/image/1fc811da-99f2-4fe8-9c34-c9d7f12185ec.jpg",
       "rank": 9,
-      "score": 9.769664632522627,
+      "score": 9.779836220844919,
       "latest_chapter": "222",
       "total_chapters": 243
     },
@@ -512,7 +512,7 @@
       "title": "Return Of The Mount Hua Sect",
       "thumbnail": "https://cdn.shinigami.gg/assets/image/5cb281ec-ee18-4ec1-9df3-08b661c80eea.jpg",
       "rank": 10,
-      "score": 9.825188464259043,
+      "score": 9.828000578740445,
       "latest_chapter": "189",
       "total_chapters": 195
     },
@@ -522,7 +522,7 @@
       "title": "Infinite Mage",
       "thumbnail": "https://cdn.shinigami.gg/assets/image/6119463c-3b63-4ec7-bab7-54bd76628000.jpg",
       "rank": 11,
-      "score": 9.583965699228333,
+      "score": 9.586262492307863,
       "latest_chapter": "195",
       "total_chapters": 195
     },
@@ -532,7 +532,7 @@
       "title": "Mercenary Enrollment",
       "thumbnail": "https://cdn.shinigami.gg/assets/image/c668834b4847.jpeg",
       "rank": 12,
-      "score": 9.07570498929045,
+      "score": 9.084147683213587,
       "latest_chapter": "280",
       "total_chapters": 281
     },
@@ -542,7 +542,7 @@
       "title": "The Return of The Disaster Class Hero",
       "thumbnail": "https://cdn.shinigami.gg/assets/image/c2ea08e9-c81b-445b-b1c6-edc5daef0adb.jpg",
       "rank": 13,
-      "score": 9.52294638945888,
+      "score": 9.533075772213104,
       "latest_chapter": "198",
       "total_chapters": 199
     },
@@ -552,7 +552,7 @@
       "title": "Omniscient Reader’s Viewpoint",
       "thumbnail": "https://cdn.shinigami.gg/assets/image/93e85535-1327-49ed-8acd-afaaf4a18978.jpg",
       "rank": 14,
-      "score": 9.830785411216425,
+      "score": 9.82621828078122,
       "latest_chapter": "317",
       "total_chapters": 318
     },
@@ -562,7 +562,7 @@
       "title": "Overgeared",
       "thumbnail": "https://cdn.shinigami.gg/assets/image/4cb65129-5d7a-4960-847e-3337391b39f8.jpg",
       "rank": 15,
-      "score": 9.248948391985756,
+      "score": 9.251535499089277,
       "latest_chapter": "350",
       "total_chapters": 351
     },
@@ -572,7 +572,7 @@
       "title": "The Regressed Mercenary’s Machinations",
       "thumbnail": "https://cdn.shinigami.gg/assets/image/d0114782-58b8-4fe0-a573-0b4fe7e2d3ea.jpg",
       "rank": 16,
-      "score": 9.702932918272435,
+      "score": 9.704991502740196,
       "latest_chapter": "115",
       "total_chapters": 115
     }
