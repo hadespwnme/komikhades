@@ -108,6 +108,15 @@ export default function ReaderClient({
     return () => observer.disconnect();
   }, [chapter.number, chapter.slug, sections]);
 
+  // Keep refresh/resume on the chapter currently visible in infinity mode.
+  useEffect(() => {
+    if (!infinityOn || position.chapterSlug === chapter.slug) return;
+    const nextUrl = `/comic/${encodeURIComponent(comicSlug)}/${encodeURIComponent(position.chapterSlug)}`;
+    if (window.location.pathname !== nextUrl) {
+      window.history.replaceState(window.history.state, "", nextUrl);
+    }
+  }, [chapter.slug, comicSlug, infinityOn, position.chapterSlug]);
+
   const loadNextChapter = async () => {
     if (!nextToLoad || loadingRef.current) return;
     loadingRef.current = true;
@@ -146,6 +155,10 @@ export default function ReaderClient({
   const handleInfinityChange = (enabled: boolean) => {
     setInfinityOn(enabled);
     if (!enabled) {
+      const initialUrl = `/comic/${encodeURIComponent(comicSlug)}/${encodeURIComponent(chapter.slug)}`;
+      if (window.location.pathname !== initialUrl) {
+        window.history.replaceState(window.history.state, "", initialUrl);
+      }
       setSections([initialSection]);
       setPosition({ chapterSlug: chapter.slug, chapterNumber: chapter.number, page: 0 });
       setLoadError(false);
