@@ -54,8 +54,8 @@ export default function ReaderClient({
   const loadingRef = useRef(false);
   const saveTimer = useRef<ReturnType<typeof setTimeout> | null>(null);
 
-  const initialIndex = allChapters.findIndex((item) => item.slug === chapter.slug);
-  const nextToLoad = allChapters[initialIndex + sections.length];
+  const lastLoadedIndex = allChapters.findIndex((item) => item.slug === sections[sections.length - 1]?.slug);
+  const nextToLoad = allChapters[lastLoadedIndex + 1];
   const activeIndex = allChapters.findIndex((item) => item.slug === position.chapterSlug);
   const activeNextSlug = allChapters[activeIndex + 1]?.slug ?? nextChapter?.slug;
 
@@ -155,12 +155,17 @@ export default function ReaderClient({
   const handleInfinityChange = (enabled: boolean) => {
     setInfinityOn(enabled);
     if (!enabled) {
-      const initialUrl = `/comic/${encodeURIComponent(comicSlug)}/${encodeURIComponent(chapter.slug)}`;
-      if (window.location.pathname !== initialUrl) {
-        window.history.replaceState(window.history.state, "", initialUrl);
+      const currentSection = sections.find((section) => section.slug === position.chapterSlug) ?? initialSection;
+      const currentUrl = `/comic/${encodeURIComponent(comicSlug)}/${encodeURIComponent(currentSection.slug)}`;
+      if (window.location.pathname !== currentUrl) {
+        window.history.replaceState(window.history.state, "", currentUrl);
       }
-      setSections([initialSection]);
-      setPosition({ chapterSlug: chapter.slug, chapterNumber: chapter.number, page: 0 });
+      setSections([currentSection]);
+      setPosition({
+        chapterSlug: currentSection.slug,
+        chapterNumber: currentSection.number,
+        page: position.page,
+      });
       setLoadError(false);
     }
   };
