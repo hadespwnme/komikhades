@@ -1,26 +1,21 @@
 {
   "slug": "murims-debt-king",
   "title": "Murim’s Debt King",
-  "thumbnail": "https://cdn.shinigami.gg/thumbnail/cover/banner_1795913791260_ldczwq.jpg",
-  "alt_title": "무림사채왕 | Bá Chủ Nợ Nần Murim | Murim Loan Shark King | Murim's Debt King | 武林放贷王 | 무림의 빚왕",
+  "thumbnail": "https://thumbnail.komiku.org/new/img/images/2026/06/13/20260613154510_316a9bffd644f116_f5e4bc9f.webp?w=1200",
+  "alt_title": "Raja Utang Murim",
   "type": "Manhwa",
   "genres": [
-    "Comedy",
-    "Action",
-    "Fantasy",
-    "Martial Arts",
-    "Drama"
+    "Action"
   ],
-  "author": "Hong-Sil, Sallyeojuseyo",
-  "status": 1,
-  "synopsis": "Tempat di mana uang dibutuhkan untuk menempa satu pedang, untuk memberi makan dan pakaian kepada murid-muridmu—tidak, bahkan hanya untuk bernapas. Murim.  Apa kau butuh uang? Apa peringkat kreditmu turun? Datanglah ke Bank Kontinental. Pinjaman tanpa jaminan, persetujuan di hari yang sama.  Kau bilang kau tidak punya uang untuk membayarnya kembali? Ah. Jangan khawatir. Kami juga menerima pembayaran dengan tubuhmu. Tenang! Kau akan menderita cedera internal jika terus tegang!  Terima kasih atas bisnis Anda, pelanggan yang terhormat!",
-  "source": "shinigami",
-  "shinigami_manga_id": "a0ebc4cb-b9c5-4b71-a1c9-41193d2d67be",
+  "author": "-",
+  "status": "Ongoing",
+  "synopsis": "Seorang penagih utang era modern terbangun di dunia murim sebagai murid rendahan dengan warisan terburuk: buku besar hitam berisi daftar utang seantero daratan, lengkap dengan kontrak qi yang mengikat hidupnya pada setiap angka. Gagal menagih berarti nadinya hancur. Alih-alih panik, ia mengaktifkan mode bertahan hidup dengan strategi yang out of the box: pasal, klausul, bunga majemuk, dan negosiasi yang menohok ego para tetua, pangeran sekte, hingga rentenir bayangan.\n\nPerlahan, ia merakit tim yang tidak rapi tapi efektif, lalu membangun Paviliun Penagihan yang legal dan ditakuti. Setiap arc memadukan duel dan audit, perkelahian dan perjanjian, lobi dan jurus. Tujuan akhirnya jelas: menjadi Raja Utang Murim, bukan semata menimbun emas, melainkan membalik ekosistem rente yang mencekik rakyat kecil, sambil menegakkan aturan main baru agar semua pihak yang berutang paham, sadar, dan tepat bayar.",
+  "source": "komiku",
   "chapters": [
     {
       "slug": "murims-debt-king-chapter-1",
       "number": "1",
-      "date": "11/06/2026",
+      "date": "13/06/2026",
       "chapter_id": 0,
       "page_count": 232,
       "pages": [
@@ -256,13 +251,12 @@
         "https://img.komiku.org/upload5/murim-s-debt-king/1/2026-06-13/60_part2.webp",
         "https://img.komiku.org/upload5/murim-s-debt-king/1/2026-06-13/60_part3.webp",
         "https://img.komiku.org/upload5/murim-s-debt-king/1/2026-06-13/61.webp"
-      ],
-      "shinigami_chapter_id": "5726cc5d-1bf9-4639-9ffa-e22f66f59f6b"
+      ]
     },
     {
       "slug": "murims-debt-king-chapter-2",
       "number": "2",
-      "date": "11/06/2026",
+      "date": "13/06/2026",
       "chapter_id": 0,
       "page_count": 191,
       "pages": [
@@ -457,13 +451,12 @@
         "https://img.komiku.org/upload5/murim-s-debt-king/2/2026-06-13/49_part2.webp",
         "https://img.komiku.org/upload5/murim-s-debt-king/2/2026-06-13/49_part3.webp",
         "https://img.komiku.org/upload5/murim-s-debt-king/2/2026-06-13/50.webp"
-      ],
-      "shinigami_chapter_id": "7c688231-a388-47d0-8073-7a560c59ef98"
+      ]
     },
     {
       "slug": "murims-debt-king-chapter-3",
       "number": "3",
-      "date": "11/06/2026",
+      "date": "13/06/2026",
       "chapter_id": 0,
       "page_count": 172,
       "pages": [
@@ -639,13 +632,12 @@
         "https://img.komiku.org/upload5/murim-s-debt-king/3/2026-06-13/45_part2.webp",
         "https://img.komiku.org/upload5/murim-s-debt-king/3/2026-06-13/45_part3.webp",
         "https://img.komiku.org/upload5/murim-s-debt-king/3/2026-06-13/46.webp"
-      ],
-      "shinigami_chapter_id": "f78b77fa-2d97-4b70-8a8f-0f3ea40b2c75"
+      ]
     },
     {
       "slug": "murims-debt-king-chapter-4",
       "number": "4",
-      "date": "11/06/2026",
+      "date": "13/06/2026",
       "chapter_id": 0,
       "page_count": 153,
       "pages": [
@@ -802,13 +794,12 @@
         "https://img.komiku.org/upload5/murim-s-debt-king/4/2026-06-13/39_part2.webp",
         "https://img.komiku.org/upload5/murim-s-debt-king/4/2026-06-13/39_part3.webp",
         "https://img.komiku.org/upload5/murim-s-debt-king/4/2026-06-13/40.webp"
-      ],
-      "shinigami_chapter_id": "cdfcf1c5-6ce3-40a6-963c-60ab354251aa"
+      ]
     },
     {
       "slug": "murims-debt-king-chapter-5",
       "number": "5",
-      "date": "11/06/2026",
+      "date": "13/06/2026",
       "chapter_id": 0,
       "page_count": 173,
       "pages": [
@@ -985,8 +976,7 @@
         "https://img.komiku.org/upload5/murim-s-debt-king/5/2026-06-13/44_part2.webp",
         "https://img.komiku.org/upload5/murim-s-debt-king/5/2026-06-13/44_part3.webp",
         "https://img.komiku.org/upload5/murim-s-debt-king/5/2026-06-13/45.webp"
-      ],
-      "shinigami_chapter_id": "2a879a41-a620-4e5e-9741-2f2d4f802386"
+      ]
     },
     {
       "slug": "murims-debt-king-chapter-6",
@@ -1156,8 +1146,7 @@
         "https://img.komiku.org/upload5/murim-s-debt-king/6/2026-06-20/42_part2.webp",
         "https://img.komiku.org/upload5/murim-s-debt-king/6/2026-06-20/42_part3.webp",
         "https://img.komiku.org/upload5/murim-s-debt-king/6/2026-06-20/43.webp"
-      ],
-      "shinigami_chapter_id": "c22764e1-c675-4fdd-9a5f-e3f9cda1768f"
+      ]
     },
     {
       "slug": "murims-debt-king-chapter-7",
@@ -1370,8 +1359,7 @@
         "https://img.komiku.org/upload5/murim-s-debt-king/7/2026-06-26/52_part2.webp",
         "https://img.komiku.org/upload5/murim-s-debt-king/7/2026-06-26/52_part3.webp",
         "https://img.komiku.org/upload5/murim-s-debt-king/7/2026-06-26/53.webp"
-      ],
-      "shinigami_chapter_id": "2bd4f3bf-3667-465c-986b-ee0c49d3cf4c"
+      ]
     },
     {
       "slug": "murims-debt-king-chapter-8",
@@ -1587,13 +1575,12 @@
         "https://img.komiku.org/upload5/murim-s-debt-king/8/2026-07-03/53_part2.webp",
         "https://img.komiku.org/upload5/murim-s-debt-king/8/2026-07-03/53_part3.webp",
         "https://img.komiku.org/upload5/murim-s-debt-king/8/2026-07-03/54.webp"
-      ],
-      "shinigami_chapter_id": "7bb8a2d8-ea40-4eaf-9d9d-631227bb6541"
+      ]
     },
     {
       "slug": "murims-debt-king-chapter-9",
       "number": "9",
-      "date": "10/07/2026",
+      "date": "11/07/2026",
       "chapter_id": 0,
       "page_count": 159,
       "pages": [
@@ -1756,8 +1743,7 @@
         "https://img.komiku.org/upload5/murim-s-debt-king/9/2026-07-10/41_part2.webp",
         "https://img.komiku.org/upload5/murim-s-debt-king/9/2026-07-10/41_part3.webp",
         "https://img.komiku.org/upload5/murim-s-debt-king/9/2026-07-10/42.webp"
-      ],
-      "shinigami_chapter_id": "7735a71c-e272-4ae8-b6ca-1ba2e2b2f2b3"
+      ]
     },
     {
       "slug": "murims-debt-king-chapter-10",
@@ -1914,8 +1900,7 @@
         "https://img.komiku.org/upload5/murim-s-debt-king/10/2026-07-17/38_part2.webp",
         "https://img.komiku.org/upload5/murim-s-debt-king/10/2026-07-17/38_part3.webp",
         "https://img.komiku.org/upload5/murim-s-debt-king/10/2026-07-17/39.webp"
-      ],
-      "shinigami_chapter_id": "47c06ee5-9629-4490-a235-e0b0356076d4"
+      ]
     },
     {
       "slug": "murims-debt-king-chapter-11",
@@ -2055,8 +2040,7 @@
         "https://img.komiku.org/upload5/murim-s-debt-king/11/2026-07-23/34_part2.webp",
         "https://img.komiku.org/upload5/murim-s-debt-king/11/2026-07-23/34_part3.webp",
         "https://img.komiku.org/upload5/murim-s-debt-king/11/2026-07-23/35.webp"
-      ],
-      "shinigami_chapter_id": "2a84b94d-9c07-4bf7-82a0-5e6bbadcaff9"
+      ]
     },
     {
       "slug": "murims-debt-king-chapter-12",
@@ -2210,8 +2194,7 @@
         "https://img.komiku.org/upload5/murim-s-debt-king/12/2026-07-31/37_part2.webp",
         "https://img.komiku.org/upload5/murim-s-debt-king/12/2026-07-31/37_part3.webp",
         "https://img.komiku.org/upload5/murim-s-debt-king/12/2026-07-31/38.webp"
-      ],
-      "shinigami_chapter_id": "3ccc599b-ebae-4da3-8f30-660683c8f571"
+      ]
     },
     {
       "slug": "murims-debt-king-chapter-13",
@@ -2333,8 +2316,7 @@
         "https://img.komiku.org/upload5/murim-s-debt-king/13/2026-08-07/29_part2.webp",
         "https://img.komiku.org/upload5/murim-s-debt-king/13/2026-08-07/29_part3.webp",
         "https://img.komiku.org/upload5/murim-s-debt-king/13/2026-08-07/30.webp"
-      ],
-      "shinigami_chapter_id": "6c425d25-2414-4266-84cc-eb88ae5c529e"
+      ]
     },
     {
       "slug": "murims-debt-king-chapter-14",
@@ -2510,8 +2492,7 @@
         "https://img.komiku.org/upload5/murim-s-debt-king/14/2026-08-13/43_part2.webp",
         "https://img.komiku.org/upload5/murim-s-debt-king/14/2026-08-13/43_part3.webp",
         "https://img.komiku.org/upload5/murim-s-debt-king/14/2026-08-13/44.webp"
-      ],
-      "shinigami_chapter_id": "aeb35a7e-8c67-4155-8d82-e9aeebd26a46"
+      ]
     },
     {
       "slug": "murims-debt-king-chapter-15",
@@ -2673,13 +2654,12 @@
         "https://img.komiku.org/upload5/murim-s-debt-king/15/2026-08-20/39_part2.webp",
         "https://img.komiku.org/upload5/murim-s-debt-king/15/2026-08-20/39_part3.webp",
         "https://img.komiku.org/upload5/murim-s-debt-king/15/2026-08-20/40.webp"
-      ],
-      "shinigami_chapter_id": "9cf09dfe-bbd7-41ed-a213-0ca1380f1cdb"
+      ]
     },
     {
       "slug": "murims-debt-king-chapter-16",
       "number": "16",
-      "date": "27/08/2026",
+      "date": "28/08/2026",
       "chapter_id": 0,
       "page_count": 142,
       "pages": [
@@ -2825,8 +2805,7 @@
         "https://img.komiku.org/upload5/murim-s-debt-king/16/2026-08-27/36_part2.webp",
         "https://img.komiku.org/upload5/murim-s-debt-king/16/2026-08-27/36_part3.webp",
         "https://img.komiku.org/upload5/murim-s-debt-king/16/2026-08-27/37.webp"
-      ],
-      "shinigami_chapter_id": "74bec671-223b-40cf-bdce-ac9474d2466d"
+      ]
     },
     {
       "slug": "murims-debt-king-chapter-17",
@@ -2972,8 +2951,7 @@
         "https://img.komiku.org/upload5/murim-s-debt-king/17/2026-09-03/35_part2.webp",
         "https://img.komiku.org/upload5/murim-s-debt-king/17/2026-09-03/35_part3.webp",
         "https://img.komiku.org/upload5/murim-s-debt-king/17/2026-09-03/36.webp"
-      ],
-      "shinigami_chapter_id": "ccea4725-69ae-47f1-b29a-4b3f8bf32635"
+      ]
     },
     {
       "slug": "murims-debt-king-chapter-18",
@@ -3130,8 +3108,7 @@
         "https://img.komiku.org/upload5/murim-s-debt-king/18/2026-09-10/38_part2.webp",
         "https://img.komiku.org/upload5/murim-s-debt-king/18/2026-09-10/38_part3.webp",
         "https://img.komiku.org/upload5/murim-s-debt-king/18/2026-09-10/39.webp"
-      ],
-      "shinigami_chapter_id": "946b59e2-f376-4d26-9079-3e9d38628cd0"
+      ]
     },
     {
       "slug": "murims-debt-king-chapter-19",
@@ -3278,8 +3255,7 @@
         "https://img.komiku.org/upload5/murim-s-debt-king/19/2026-09-17/35_part2.webp",
         "https://img.komiku.org/upload5/murim-s-debt-king/19/2026-09-17/35_part3.webp",
         "https://img.komiku.org/upload5/murim-s-debt-king/19/2026-09-17/36.webp"
-      ],
-      "shinigami_chapter_id": "c0c5751f-be72-4c22-adae-b9b1f8b74be2"
+      ]
     },
     {
       "slug": "murims-debt-king-chapter-20",
@@ -3464,8 +3440,7 @@
         "https://img.komiku.org/upload5/murim-s-debt-king/20/2026-09-24/45_part2.webp",
         "https://img.komiku.org/upload5/murim-s-debt-king/20/2026-09-24/45_part3.webp",
         "https://img.komiku.org/upload5/murim-s-debt-king/20/2026-09-24/46.webp"
-      ],
-      "shinigami_chapter_id": "3a82acaf-96c3-4343-b716-b3349541dc5d"
+      ]
     },
     {
       "slug": "murims-debt-king-chapter-21",
@@ -3607,8 +3582,7 @@
         "https://img.komiku.org/upload5/murim-s-debt-king/21/2026-10-01/34.webp",
         "https://img.komiku.org/upload5/murim-s-debt-king/21/2026-10-01/35.webp",
         "https://img.komiku.org/upload5/murim-s-debt-king/21/2026-10-01/36.webp"
-      ],
-      "shinigami_chapter_id": "72d2e31f-e3aa-4663-b0b8-9d58f9a378ec"
+      ]
     },
     {
       "slug": "murims-debt-king-chapter-22",
@@ -3757,8 +3731,7 @@
         "https://img.komiku.org/upload5/murim-s-debt-king/22/2026-10-08/35_part5.webp",
         "https://img.komiku.org/upload5/murim-s-debt-king/22/2026-10-08/36.webp",
         "https://img.komiku.org/upload5/murim-s-debt-king/22/2026-10-08/37.webp"
-      ],
-      "shinigami_chapter_id": "dea0d55b-8da4-40fe-ad67-9e4973863a65"
+      ]
     },
     {
       "slug": "murims-debt-king-chapter-23",
@@ -3901,8 +3874,7 @@
         "https://img.komiku.org/upload5/murim-s-debt-king/23/2026-10-15/34_part4.webp",
         "https://img.komiku.org/upload5/murim-s-debt-king/23/2026-10-15/35.webp",
         "https://img.komiku.org/upload5/murim-s-debt-king/23/2026-10-15/36.webp"
-      ],
-      "shinigami_chapter_id": "d6f30ff0-f946-4a01-a865-e8d0a40bf409"
+      ]
     },
     {
       "slug": "murims-debt-king-chapter-24",
@@ -4054,8 +4026,7 @@
         "https://img.komiku.org/upload5/murim-s-debt-king/24/2026-10-22/36_part5.webp",
         "https://img.komiku.org/upload5/murim-s-debt-king/24/2026-10-22/37.webp",
         "https://img.komiku.org/upload5/murim-s-debt-king/24/2026-10-22/38.webp"
-      ],
-      "shinigami_chapter_id": "2c33a9a7-5378-4a22-97d7-322311f013d3"
+      ]
     },
     {
       "slug": "murims-debt-king-chapter-25",
@@ -4214,13 +4185,149 @@
         "https://img.komiku.org/upload5/murim-s-debt-king/25/2026-10-29/38_part3.webp",
         "https://img.komiku.org/upload5/murim-s-debt-king/25/2026-10-29/39.webp",
         "https://img.komiku.org/upload5/murim-s-debt-king/25/2026-10-29/40.webp"
-      ],
-      "shinigami_chapter_id": "721df3a1-dc63-4c01-a10e-a2f9088a3286"
+      ]
+    },
+    {
+      "slug": "murims-debt-king-chapter-26-2",
+      "number": "26.2",
+      "date": "14/11/2026",
+      "chapter_id": 0,
+      "page_count": 128,
+      "pages": [
+        "https://img.komiku.org/upload5/murim-s-debt-king/26/2026-11-13/1_bff2ed.webp",
+        "https://img.komiku.org/upload5/murim-s-debt-king/26/2026-11-13/2_part1_e9568f.webp",
+        "https://img.komiku.org/upload5/murim-s-debt-king/26/2026-11-13/2_part2_dd4d7a.webp",
+        "https://img.komiku.org/upload5/murim-s-debt-king/26/2026-11-13/2_part3_75295b.webp",
+        "https://img.komiku.org/upload5/murim-s-debt-king/26/2026-11-13/2_part4_9a9694.webp",
+        "https://img.komiku.org/upload5/murim-s-debt-king/26/2026-11-13/3_part1_fa14a3.webp",
+        "https://img.komiku.org/upload5/murim-s-debt-king/26/2026-11-13/3_part2_0e3fe8.webp",
+        "https://img.komiku.org/upload5/murim-s-debt-king/26/2026-11-13/3_part3_45133a.webp",
+        "https://img.komiku.org/upload5/murim-s-debt-king/26/2026-11-13/4_part1_76fe14.webp",
+        "https://img.komiku.org/upload5/murim-s-debt-king/26/2026-11-13/4_part2_496ac3.webp",
+        "https://img.komiku.org/upload5/murim-s-debt-king/26/2026-11-13/4_part3_82d20e.webp",
+        "https://img.komiku.org/upload5/murim-s-debt-king/26/2026-11-13/4_part4_568920.webp",
+        "https://img.komiku.org/upload5/murim-s-debt-king/26/2026-11-13/5_part1_01dc6f.webp",
+        "https://img.komiku.org/upload5/murim-s-debt-king/26/2026-11-13/5_part2_b507b2.webp",
+        "https://img.komiku.org/upload5/murim-s-debt-king/26/2026-11-13/5_part3_e4e04d.webp",
+        "https://img.komiku.org/upload5/murim-s-debt-king/26/2026-11-13/5_part4_9168e2.webp",
+        "https://img.komiku.org/upload5/murim-s-debt-king/26/2026-11-13/6_part1_9e1919.webp",
+        "https://img.komiku.org/upload5/murim-s-debt-king/26/2026-11-13/6_part2_f05fee.webp",
+        "https://img.komiku.org/upload5/murim-s-debt-king/26/2026-11-13/6_part3_0891f5.webp",
+        "https://img.komiku.org/upload5/murim-s-debt-king/26/2026-11-13/6_part4_654eba.webp",
+        "https://img.komiku.org/upload5/murim-s-debt-king/26/2026-11-13/7_part1_f451e1.webp",
+        "https://img.komiku.org/upload5/murim-s-debt-king/26/2026-11-13/7_part2_311082.webp",
+        "https://img.komiku.org/upload5/murim-s-debt-king/26/2026-11-13/7_part3_61ab13.webp",
+        "https://img.komiku.org/upload5/murim-s-debt-king/26/2026-11-13/7_part4_05787c.webp",
+        "https://img.komiku.org/upload5/murim-s-debt-king/26/2026-11-13/8_part1_c240f1.webp",
+        "https://img.komiku.org/upload5/murim-s-debt-king/26/2026-11-13/8_part2_ad3811.webp",
+        "https://img.komiku.org/upload5/murim-s-debt-king/26/2026-11-13/8_part3_215133.webp",
+        "https://img.komiku.org/upload5/murim-s-debt-king/26/2026-11-13/8_part4_e90034.webp",
+        "https://img.komiku.org/upload5/murim-s-debt-king/26/2026-11-13/9_part1_403824.webp",
+        "https://img.komiku.org/upload5/murim-s-debt-king/26/2026-11-13/9_part2_14e668.webp",
+        "https://img.komiku.org/upload5/murim-s-debt-king/26/2026-11-13/9_part3_af6f96.webp",
+        "https://img.komiku.org/upload5/murim-s-debt-king/26/2026-11-13/9_part4_9a29a4.webp",
+        "https://img.komiku.org/upload5/murim-s-debt-king/26/2026-11-13/10_part1_16d3f3.webp",
+        "https://img.komiku.org/upload5/murim-s-debt-king/26/2026-11-13/10_part2_d656b9.webp",
+        "https://img.komiku.org/upload5/murim-s-debt-king/26/2026-11-13/10_part3_a1db9b.webp",
+        "https://img.komiku.org/upload5/murim-s-debt-king/26/2026-11-13/10_part4_6025c3.webp",
+        "https://img.komiku.org/upload5/murim-s-debt-king/26/2026-11-13/11_part1_c29235.webp",
+        "https://img.komiku.org/upload5/murim-s-debt-king/26/2026-11-13/11_part2_760537.webp",
+        "https://img.komiku.org/upload5/murim-s-debt-king/26/2026-11-13/11_part3_52e611.webp",
+        "https://img.komiku.org/upload5/murim-s-debt-king/26/2026-11-13/11_part4_0e1726.webp",
+        "https://img.komiku.org/upload5/murim-s-debt-king/26/2026-11-13/12_part1_6306ae.webp",
+        "https://img.komiku.org/upload5/murim-s-debt-king/26/2026-11-13/12_part2_d94d2c.webp",
+        "https://img.komiku.org/upload5/murim-s-debt-king/26/2026-11-13/12_part3_bd74ed.webp",
+        "https://img.komiku.org/upload5/murim-s-debt-king/26/2026-11-13/12_part4_b8e6ef.webp",
+        "https://img.komiku.org/upload5/murim-s-debt-king/26/2026-11-13/13_part1_ad408f.webp",
+        "https://img.komiku.org/upload5/murim-s-debt-king/26/2026-11-13/13_part2_ea5fc6.webp",
+        "https://img.komiku.org/upload5/murim-s-debt-king/26/2026-11-13/13_part3_ef8844.webp",
+        "https://img.komiku.org/upload5/murim-s-debt-king/26/2026-11-13/13_part4_cb38a4.webp",
+        "https://img.komiku.org/upload5/murim-s-debt-king/26/2026-11-13/14_part1_a56b0c.webp",
+        "https://img.komiku.org/upload5/murim-s-debt-king/26/2026-11-13/14_part2_d19e94.webp",
+        "https://img.komiku.org/upload5/murim-s-debt-king/26/2026-11-13/14_part3_96b295.webp",
+        "https://img.komiku.org/upload5/murim-s-debt-king/26/2026-11-13/14_part4_2e840d.webp",
+        "https://img.komiku.org/upload5/murim-s-debt-king/26/2026-11-13/15_part1_0f2c01.webp",
+        "https://img.komiku.org/upload5/murim-s-debt-king/26/2026-11-13/15_part2_045445.webp",
+        "https://img.komiku.org/upload5/murim-s-debt-king/26/2026-11-13/15_part3_f6930c.webp",
+        "https://img.komiku.org/upload5/murim-s-debt-king/26/2026-11-13/15_part4_32b630.webp",
+        "https://img.komiku.org/upload5/murim-s-debt-king/26/2026-11-13/16_part1_19dfc4.webp",
+        "https://img.komiku.org/upload5/murim-s-debt-king/26/2026-11-13/16_part2_809ed4.webp",
+        "https://img.komiku.org/upload5/murim-s-debt-king/26/2026-11-13/16_part3_aec527.webp",
+        "https://img.komiku.org/upload5/murim-s-debt-king/26/2026-11-13/17_part1_14a8cb.webp",
+        "https://img.komiku.org/upload5/murim-s-debt-king/26/2026-11-13/17_part2_915911.webp",
+        "https://img.komiku.org/upload5/murim-s-debt-king/26/2026-11-13/17_part3_bea67b.webp",
+        "https://img.komiku.org/upload5/murim-s-debt-king/26/2026-11-13/17_part4_c0d165.webp",
+        "https://img.komiku.org/upload5/murim-s-debt-king/26/2026-11-13/18_part1_519c08.webp",
+        "https://img.komiku.org/upload5/murim-s-debt-king/26/2026-11-13/18_part2_7aa7f8.webp",
+        "https://img.komiku.org/upload5/murim-s-debt-king/26/2026-11-13/18_part3_1dd84a.webp",
+        "https://img.komiku.org/upload5/murim-s-debt-king/26/2026-11-13/18_part4_41bdb9.webp",
+        "https://img.komiku.org/upload5/murim-s-debt-king/26/2026-11-13/19_part1_e67c3d.webp",
+        "https://img.komiku.org/upload5/murim-s-debt-king/26/2026-11-13/19_part2_3b76bf.webp",
+        "https://img.komiku.org/upload5/murim-s-debt-king/26/2026-11-13/19_part3_0af73c.webp",
+        "https://img.komiku.org/upload5/murim-s-debt-king/26/2026-11-13/19_part4_6ced35.webp",
+        "https://img.komiku.org/upload5/murim-s-debt-king/26/2026-11-13/20_part1_2f928d.webp",
+        "https://img.komiku.org/upload5/murim-s-debt-king/26/2026-11-13/20_part2_51a00e.webp",
+        "https://img.komiku.org/upload5/murim-s-debt-king/26/2026-11-13/20_part3_a5622a.webp",
+        "https://img.komiku.org/upload5/murim-s-debt-king/26/2026-11-13/20_part4_421580.webp",
+        "https://img.komiku.org/upload5/murim-s-debt-king/26/2026-11-13/21_part1_03e5ac.webp",
+        "https://img.komiku.org/upload5/murim-s-debt-king/26/2026-11-13/21_part2_fa72a9.webp",
+        "https://img.komiku.org/upload5/murim-s-debt-king/26/2026-11-13/21_part3_c9a523.webp",
+        "https://img.komiku.org/upload5/murim-s-debt-king/26/2026-11-13/21_part4_7117e6.webp",
+        "https://img.komiku.org/upload5/murim-s-debt-king/26/2026-11-13/22_part1_506f43.webp",
+        "https://img.komiku.org/upload5/murim-s-debt-king/26/2026-11-13/22_part2_747ab6.webp",
+        "https://img.komiku.org/upload5/murim-s-debt-king/26/2026-11-13/22_part3_a26d21.webp",
+        "https://img.komiku.org/upload5/murim-s-debt-king/26/2026-11-13/22_part4_ce04d7.webp",
+        "https://img.komiku.org/upload5/murim-s-debt-king/26/2026-11-13/23_part1_93d6a4.webp",
+        "https://img.komiku.org/upload5/murim-s-debt-king/26/2026-11-13/23_part2_a130b5.webp",
+        "https://img.komiku.org/upload5/murim-s-debt-king/26/2026-11-13/23_part3_5b09a9.webp",
+        "https://img.komiku.org/upload5/murim-s-debt-king/26/2026-11-13/23_part4_bc57d9.webp",
+        "https://img.komiku.org/upload5/murim-s-debt-king/26/2026-11-13/24_part1_74f6c0.webp",
+        "https://img.komiku.org/upload5/murim-s-debt-king/26/2026-11-13/24_part2_7980f3.webp",
+        "https://img.komiku.org/upload5/murim-s-debt-king/26/2026-11-13/24_part3_9a406c.webp",
+        "https://img.komiku.org/upload5/murim-s-debt-king/26/2026-11-13/24_part4_05a103.webp",
+        "https://img.komiku.org/upload5/murim-s-debt-king/26/2026-11-13/25_part1_c5c2db.webp",
+        "https://img.komiku.org/upload5/murim-s-debt-king/26/2026-11-13/25_part2_2f5470.webp",
+        "https://img.komiku.org/upload5/murim-s-debt-king/26/2026-11-13/25_part3_334b04.webp",
+        "https://img.komiku.org/upload5/murim-s-debt-king/26/2026-11-13/25_part4_947d47.webp",
+        "https://img.komiku.org/upload5/murim-s-debt-king/26/2026-11-13/26_part1_adb880.webp",
+        "https://img.komiku.org/upload5/murim-s-debt-king/26/2026-11-13/26_part2_58e7ca.webp",
+        "https://img.komiku.org/upload5/murim-s-debt-king/26/2026-11-13/26_part3_fd1806.webp",
+        "https://img.komiku.org/upload5/murim-s-debt-king/26/2026-11-13/26_part4_4d59fb.webp",
+        "https://img.komiku.org/upload5/murim-s-debt-king/26/2026-11-13/27_part1_550c9e.webp",
+        "https://img.komiku.org/upload5/murim-s-debt-king/26/2026-11-13/27_part2_34667b.webp",
+        "https://img.komiku.org/upload5/murim-s-debt-king/26/2026-11-13/27_part3_28389a.webp",
+        "https://img.komiku.org/upload5/murim-s-debt-king/26/2026-11-13/27_part4_66c91c.webp",
+        "https://img.komiku.org/upload5/murim-s-debt-king/26/2026-11-13/28_part1_cc240c.webp",
+        "https://img.komiku.org/upload5/murim-s-debt-king/26/2026-11-13/28_part2_d0efcc.webp",
+        "https://img.komiku.org/upload5/murim-s-debt-king/26/2026-11-13/28_part3_ab4c4f.webp",
+        "https://img.komiku.org/upload5/murim-s-debt-king/26/2026-11-13/28_part4_dba8f5.webp",
+        "https://img.komiku.org/upload5/murim-s-debt-king/26/2026-11-13/29_part1_1a4b3d.webp",
+        "https://img.komiku.org/upload5/murim-s-debt-king/26/2026-11-13/29_part2_5802ed.webp",
+        "https://img.komiku.org/upload5/murim-s-debt-king/26/2026-11-13/29_part3_e872c5.webp",
+        "https://img.komiku.org/upload5/murim-s-debt-king/26/2026-11-13/29_part4_f2ddc3.webp",
+        "https://img.komiku.org/upload5/murim-s-debt-king/26/2026-11-13/30_part1_983553.webp",
+        "https://img.komiku.org/upload5/murim-s-debt-king/26/2026-11-13/30_part2_7fa2f7.webp",
+        "https://img.komiku.org/upload5/murim-s-debt-king/26/2026-11-13/30_part3_4eb777.webp",
+        "https://img.komiku.org/upload5/murim-s-debt-king/26/2026-11-13/30_part4_dec444.webp",
+        "https://img.komiku.org/upload5/murim-s-debt-king/26/2026-11-13/31_part1_879834.webp",
+        "https://img.komiku.org/upload5/murim-s-debt-king/26/2026-11-13/31_part2_194462.webp",
+        "https://img.komiku.org/upload5/murim-s-debt-king/26/2026-11-13/31_part3_d08f97.webp",
+        "https://img.komiku.org/upload5/murim-s-debt-king/26/2026-11-13/31_part4_35eb97.webp",
+        "https://img.komiku.org/upload5/murim-s-debt-king/26/2026-11-13/32_part1_137aa9.webp",
+        "https://img.komiku.org/upload5/murim-s-debt-king/26/2026-11-13/32_part2_e18abb.webp",
+        "https://img.komiku.org/upload5/murim-s-debt-king/26/2026-11-13/32_part3_d9b8f2.webp",
+        "https://img.komiku.org/upload5/murim-s-debt-king/26/2026-11-13/32_part4_180c43.webp",
+        "https://img.komiku.org/upload5/murim-s-debt-king/26/2026-11-13/33_part1_3895fa.webp",
+        "https://img.komiku.org/upload5/murim-s-debt-king/26/2026-11-13/33_part2_4f6831.webp",
+        "https://img.komiku.org/upload5/murim-s-debt-king/26/2026-11-13/33_part3_43fd69.webp",
+        "https://img.komiku.org/upload5/murim-s-debt-king/26/2026-11-13/34_ebd302.webp",
+        "https://img.komiku.org/upload5/murim-s-debt-king/26/2026-11-13/35_5ec602.webp"
+      ]
     },
     {
       "slug": "murims-debt-king-chapter-26",
       "number": "26",
-      "date": "13/11/2026",
+      "date": "14/11/2026",
       "chapter_id": 0,
       "page_count": 128,
       "pages": [
@@ -4352,8 +4459,7 @@
         "https://img.komiku.org/upload5/murim-s-debt-king/26/2026-11-13/33_part3.webp",
         "https://img.komiku.org/upload5/murim-s-debt-king/26/2026-11-13/34.webp",
         "https://img.komiku.org/upload5/murim-s-debt-king/26/2026-11-13/35.webp"
-      ],
-      "shinigami_chapter_id": "69b5999e-bc93-45cd-a2ed-b92b0445fbc9"
+      ]
     },
     {
       "slug": "murims-debt-king-chapter-27",
@@ -4506,8 +4612,7 @@
         "https://img.komiku.org/upload5/murim-s-debt-king/27/2026-11-14/37_part4.webp",
         "https://img.komiku.org/upload5/murim-s-debt-king/27/2026-11-14/38.webp",
         "https://img.komiku.org/upload5/murim-s-debt-king/27/2026-11-14/39.webp"
-      ],
-      "shinigami_chapter_id": "712a0fbc-7f71-4883-abd6-0978eca98cb7"
+      ]
     },
     {
       "slug": "murims-debt-king-chapter-28",
@@ -4670,13 +4775,12 @@
         "https://img.komiku.org/upload5/murim-s-debt-king/28/2026-11-27/40_part2.webp",
         "https://img.komiku.org/upload5/murim-s-debt-king/28/2026-11-27/40_part3.webp",
         "https://img.komiku.org/upload5/murim-s-debt-king/28/2026-11-27/41.webp"
-      ],
-      "shinigami_chapter_id": "ef781700-d334-424b-8b53-fed07604efc7"
+      ]
     },
     {
       "slug": "murims-debt-king-chapter-29",
       "number": "29",
-      "date": "29/11/2026",
+      "date": "30/11/2026",
       "chapter_id": 0,
       "page_count": 120,
       "pages": [
@@ -4800,8 +4904,7 @@
         "https://img.komiku.org/upload5/murim-s-debt-king/29/2026-11-29/31_part1.webp",
         "https://img.komiku.org/upload5/murim-s-debt-king/29/2026-11-29/31_part2.webp",
         "https://img.komiku.org/upload5/murim-s-debt-king/29/2026-11-29/32.webp"
-      ],
-      "shinigami_chapter_id": "922b5452-bc37-4da4-9571-bad97f058681"
+      ]
     }
   ]
 }
