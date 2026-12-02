@@ -48,5 +48,6 @@ __pycache__/
 
 # Skills dan notes lokal
 .kiro/skills/
+/docs/
 promtp.txt
 supabase/
