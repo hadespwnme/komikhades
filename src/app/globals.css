@@ -66,10 +66,10 @@ h1, h2, h3, h4 {
 
 /* Gold gradient utility */
 .gold-gradient {
-  background: linear-gradient(135deg, #f97316, #f5c518);
+  background: linear-gradient(135deg, #f5c518 0%, #f97316 100%);
 }
 .gold-gradient-text {
-  background: linear-gradient(135deg, #f97316, #f5c518);
+  background: linear-gradient(135deg, #f5c518 0%, #f97316 100%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
@@ -89,11 +89,26 @@ h1, h2, h3, h4 {
 
 /* Gold gradient button */
 .btn-gold {
-  background: linear-gradient(135deg, #f97316, #f5c518);
-  box-shadow: 0 4px 16px rgba(249,115,22,0.35);
+  background: linear-gradient(135deg, #f5c518 0%, #f97316 100%);
+  box-shadow: 0 4px 16px rgba(245,197,24,0.3);
   color: #0a0a0f;
   font-weight: 600;
   transition: opacity 0.15s ease, transform 0.1s ease;
+}
+
+/* Gold controls for the reader dock */
+.dock-gold {
+  background: #f5c518;
+  border-color: #f5c518;
+  color: #0a0a0f;
+}
+.dock-gold:hover {
+  background: #ffd84d;
+  border-color: #ffd84d;
+}
+.dock-gold:focus-visible {
+  outline: 2px solid #f5c518;
+  outline-offset: 2px;
 }
 .btn-gold:hover {
   opacity: 0.9;

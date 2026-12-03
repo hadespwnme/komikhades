@@ -114,7 +114,7 @@ export default function FloatingDock({
           data-dock
           onClick={(e) => { e.stopPropagation(); router.push(`/comic/${comicSlug}`); }}
           aria-label="Kembali ke daftar chapter"
-          className="flex items-center justify-center w-8 h-8 rounded-full hover:bg-surface2 text-muted hover:text-accent transition-colors flex-shrink-0"
+          className="dock-gold flex items-center justify-center w-8 h-8 rounded-full transition-colors flex-shrink-0"
         >
           {/* Back arrow */}
           <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2} strokeLinecap="round" strokeLinejoin="round">
@@ -138,7 +138,7 @@ export default function FloatingDock({
           data-dock
           onClick={(e) => { e.stopPropagation(); router.push("/"); }}
           aria-label="Kembali ke beranda"
-          className="flex items-center justify-center w-8 h-8 rounded-full hover:bg-surface2 text-muted hover:text-accent transition-colors flex-shrink-0"
+          className="dock-gold flex items-center justify-center w-8 h-8 rounded-full transition-colors flex-shrink-0"
         >
           <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2} strokeLinecap="round" strokeLinejoin="round">
             <path d="M3 9.5L12 3l9 6.5V20a1 1 0 01-1 1H5a1 1 0 01-1-1V9.5z" />
@@ -182,10 +182,10 @@ export default function FloatingDock({
                   key={c.slug}
                   data-dock
                   onClick={(e) => { e.stopPropagation(); router.push(`/comic/${comicSlug}/${c.slug}`); }}
-                  className="w-full text-left px-4 py-2.5 text-sm text-text hover:bg-surface2 hover:text-accent transition-colors flex items-center justify-between group"
+              className="w-full text-left px-4 py-2.5 text-sm text-text hover:bg-[#f5c518]/15 hover:text-[#f5c518] transition-colors flex items-center justify-between group"
                 >
                   <span>Chapter <span className="font-semibold">{c.number}</span></span>
-                  <svg className="w-3.5 h-3.5 text-muted group-hover:text-accent transition-colors" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                  <svg className="w-3.5 h-3.5 text-muted group-hover:text-[#f5c518] transition-colors" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" />
                   </svg>
                 </button>
@@ -211,12 +211,12 @@ export default function FloatingDock({
                   onClick={() => setSpeed(s)}
                   className={`flex-1 py-1.5 rounded-lg text-xs font-semibold transition-colors ${
                     speed === s
-                      ? "text-white"
+                      ? "text-[#0a0a0f]"
                       : "bg-surface2 text-muted hover:text-text border border-border"
                   }`}
                   style={speed === s ? {
-                    background: "linear-gradient(135deg, #f97316, #f5c518)",
-                    boxShadow: "0 2px 8px rgba(249,115,22,0.35)"
+                    background: "#f5c518",
+                    boxShadow: "0 2px 8px rgba(245,197,24,0.35)"
                   } : {}}
                 >
                   {speedLabels[s]}
@@ -241,8 +241,8 @@ export default function FloatingDock({
                 onClick={(e) => { e.stopPropagation(); onInfinityChange(!infinityOn); }}
                 className="relative w-11 h-6 rounded-full transition-all duration-300 flex-shrink-0"
                 style={infinityOn ? {
-                  background: "linear-gradient(135deg, #f97316, #f5c518)",
-                  boxShadow: "0 2px 8px rgba(249,115,22,0.4)"
+                  background: "#f5c518",
+                  boxShadow: "0 2px 8px rgba(245,197,24,0.4)"
                 } : { background: "#2a2a30" }}
               >
                 <span
@@ -354,7 +354,7 @@ export default function FloatingDock({
           data-dock
           onClick={toTop}
           aria-label="Ke atas"
-          className="w-12 h-12 rounded-full bg-surface/95 backdrop-blur-md border border-border flex items-center justify-center text-muted hover:text-text hover:border-accent/40 transition-all active:scale-90 shadow-lg"
+          className="dock-gold w-12 h-12 rounded-full backdrop-blur-md flex items-center justify-center transition-all active:scale-90 shadow-lg"
         >
           <svg className="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
             <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M5 15l7-7 7 7" />
@@ -364,7 +364,7 @@ export default function FloatingDock({
           data-dock
           onClick={toBottom}
           aria-label="Ke bawah"
-          className="w-12 h-12 rounded-full bg-surface/95 backdrop-blur-md border border-border flex items-center justify-center text-muted hover:text-text hover:border-accent/40 transition-all active:scale-90 shadow-lg"
+          className="dock-gold w-12 h-12 rounded-full backdrop-blur-md flex items-center justify-center transition-all active:scale-90 shadow-lg"
         >
           <svg className="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
             <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" />
@@ -406,16 +406,9 @@ function DockBtn({
       } ${
         disabled
           ? "cursor-not-allowed bg-surface/80 border-border"
-          : accent
-          ? "text-white border-transparent"
-          : active
-          ? "bg-surface border-accent/50 text-accent"
-          : "bg-surface/95 border-border text-muted hover:text-text hover:border-accent/40"
+          : `dock-gold ${active ? "ring-2 ring-[#f5c518]/40" : ""}`
       }`}
-      style={accent ? {
-        background: "linear-gradient(135deg, #f97316, #f5c518)",
-        boxShadow: "0 4px 16px rgba(249,115,22,0.4)"
-      } : {}}
+      style={accent ? { boxShadow: "0 4px 16px rgba(245,197,24,0.45)" } : {}}
     >
       {children}
     </button>

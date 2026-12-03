@@ -138,7 +138,7 @@ export default async function ComicPage({ params }: Props) {
                 )}
                 {latestChapter && (
                   <Link href={`/comic/${slug}/${latestChapter.slug}`}
-                    className="min-h-11 flex-1 md:flex-none text-center px-4 py-2 rounded-xl bg-surface2 border border-border text-sm text-muted hover:text-text hover:border-accent/40 transition-all"
+                    className="min-h-11 flex-1 md:flex-none text-center px-4 py-2 rounded-xl btn-gold text-sm"
                     style={{ fontFamily: "'Poppins', sans-serif" }}>
                     Ch. Terbaru
                   </Link>

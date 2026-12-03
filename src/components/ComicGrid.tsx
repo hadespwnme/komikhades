@@ -70,7 +70,7 @@ export default function ComicGrid({ comics }: Props) {
             onClick={() => setTab(t.key)}
             className={`px-4 py-2 rounded-lg text-sm font-medium transition-all ${
               tab === t.key
-                ? "bg-accent text-white shadow-md"
+                ? "btn-gold"
                 : "text-muted hover:text-text"
             }`}
           >
@@ -126,7 +126,7 @@ export default function ComicGrid({ comics }: Props) {
             return (
               <button key={p} onClick={() => goTo(p)}
                 className={`w-9 h-9 rounded-xl text-sm font-medium transition-all ${
-                  p === page ? "bg-accent text-white shadow-lg shadow-accent/20"
+                  p === page ? "btn-gold"
                     : "bg-surface border border-border text-muted hover:text-text hover:border-accent/40"
                 }`}>
                 {p}

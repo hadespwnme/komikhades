@@ -80,7 +80,7 @@ export default function PopularToday({ rankings }: Props) {
       </div>
 
       <div className="mb-4 flex flex-wrap gap-2">
-        {(Object.keys(PERIOD_LABELS) as Period[]).map((option) => <button key={option} type="button" onClick={() => setPeriod(option)} className={`rounded-lg px-3.5 py-2 text-xs font-semibold transition focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent ${period === option ? "bg-accent text-black shadow-[0_2px_12px_rgba(249,115,22,0.3)]" : "bg-surface text-muted hover:text-text"}`}>{PERIOD_LABELS[option]}</button>)}
+        {(Object.keys(PERIOD_LABELS) as Period[]).map((option) => <button key={option} type="button" onClick={() => setPeriod(option)} className={`rounded-lg px-3.5 py-2 text-xs font-semibold transition focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent ${period === option ? "btn-gold" : "bg-surface text-muted hover:text-text"}`}>{PERIOD_LABELS[option]}</button>)}
       </div>
 
       <section
