@@ -8,6 +8,13 @@ import { createClient } from "@/lib/supabase/client";
 import { signOut } from "@/lib/actions";
 import type { User } from "@supabase/supabase-js";
 
+interface SearchSuggestion {
+  slug: string;
+  title: string;
+  thumbnail: string;
+  latest_chapter: string;
+}
+
 export default function Navbar() {
   const pathname = usePathname();
   const router = useRouter();
@@ -15,6 +22,8 @@ export default function Navbar() {
   const [menuOpen, setMenuOpen] = useState(false);
   const [loading, setLoading] = useState(true);
   const [searchQuery, setSearchQuery] = useState("");
+  const [searchResults, setSearchResults] = useState<SearchSuggestion[]>([]);
+  const [searchLoading, setSearchLoading] = useState(false);
 
   const segments = pathname.split("/").filter(Boolean);
   const isReader = segments[0] === "comic" && segments.length === 3;
@@ -31,9 +40,37 @@ export default function Navbar() {
     return () => subscription.unsubscribe();
   }, []);
 
+  useEffect(() => {
+    const query = searchQuery.trim();
+    if (query.length < 3) return;
+
+    const controller = new AbortController();
+    const timer = window.setTimeout(async () => {
+      setSearchLoading(true);
+      try {
+        const response = await fetch(`/api/search?q=${encodeURIComponent(query)}`, {
+          signal: controller.signal,
+        });
+        if (!response.ok) throw new Error("Search failed");
+        const data = await response.json() as { results?: SearchSuggestion[] };
+        setSearchResults(data.results ?? []);
+      } catch {
+        if (!controller.signal.aborted) setSearchResults([]);
+      } finally {
+        if (!controller.signal.aborted) setSearchLoading(false);
+      }
+    }, 180);
+
+    return () => {
+      window.clearTimeout(timer);
+      controller.abort();
+    };
+  }, [searchQuery]);
+
   const handleSearch = (e: React.FormEvent) => {
     e.preventDefault();
     if (searchQuery.trim()) {
+      setSearchResults([]);
       router.push(`/search?q=${encodeURIComponent(searchQuery.trim())}`);
     }
   };
@@ -69,7 +106,18 @@ export default function Navbar() {
               type="text"
               placeholder="Cari komik..."
               value={searchQuery}
-              onChange={(e) => setSearchQuery(e.target.value)}
+              onChange={(e) => {
+                const value = e.target.value;
+                setSearchQuery(value);
+                if (value.trim().length < 3) {
+                  setSearchResults([]);
+                  setSearchLoading(false);
+                }
+              }}
+              role="combobox"
+              aria-autocomplete="list"
+              aria-expanded={searchQuery.trim().length >= 3}
+              aria-controls="search-suggestions"
               className="w-full pl-9 pr-3 py-1.5 rounded-lg bg-surface2 border border-border text-sm text-text placeholder:text-muted focus:outline-none focus:border-accent/50 transition-all"
               style={{ fontFamily: "'Poppins', sans-serif" }}
             />
@@ -78,6 +126,36 @@ export default function Navbar() {
               <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2}
                 d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />
             </svg>
+            {searchQuery.trim().length >= 3 && (
+              <div
+                id="search-suggestions"
+                role="listbox"
+                className="absolute left-0 right-0 top-full z-50 mt-2 overflow-hidden rounded-xl border border-border bg-surface shadow-2xl"
+              >
+                {searchLoading ? (
+                  <p className="px-4 py-3 text-xs text-muted">Mencari...</p>
+                ) : searchResults.length > 0 ? (
+                  searchResults.map((comic) => (
+                    <Link
+                      key={comic.slug}
+                      href={`/comic/${comic.slug}`}
+                      role="option"
+                      onClick={() => setSearchResults([])}
+                      className="flex items-center gap-3 border-b border-border px-3 py-2.5 last:border-0 hover:bg-surface2"
+                    >
+                      {/* eslint-disable-next-line @next/next/no-img-element */}
+                      <img src={comic.thumbnail} alt="" className="h-10 w-7 rounded object-cover" />
+                      <span className="min-w-0 flex-1">
+                        <span className="block truncate text-sm text-text">{comic.title}</span>
+                        <span className="block text-[11px] text-muted">Chapter {comic.latest_chapter}</span>
+                      </span>
+                    </Link>
+                  ))
+                ) : (
+                  <p className="px-4 py-3 text-xs text-muted">Komik tidak ditemukan</p>
+                )}
+              </div>
+            )}
           </form>
         </div>
 
