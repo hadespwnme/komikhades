@@ -3921,5 +3921,28 @@
     "chapter_count": 34,
     "latest_chapter": "34",
     "latest_date": "02/12/2026"
+  },
+  {
+    "slug": "grand-general",
+    "title": "Grand General",
+    "thumbnail": "https://cdn.shinigami.gg/assets/cover/3e073533562d.jpeg",
+    "alt_title": "Captain of the Royal Guard-Daeyeong-bahn | Yi Gwol: The Grand Commander | 대영반 | Daeyeongban | Grand General | 大領班-皇帝の剣- | 老朽无敌",
+    "type": "Manhwa",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Fantasy",
+      "Martial Arts",
+      "Drama",
+      "Historical"
+    ],
+    "author": "Booksam, AARON",
+    "status": 1,
+    "synopsis": "Behenti di sana Jenderal besar The Omniscient Master Penasihat Kaisar dan guru para Penjaga kekaisaran Dia memiliki jalan untuk diikuti meski itu berarti membuang titlenya sebagai yang terkuat dalam sejarah Dia berjalan seperti terpukul angin Tampangnya yang tua dan rambutnya yang putih tidak terlihat lagi Yang terlihat hanyalah pemuda dengan rambut hitam yang menjuntai Namaku Lee Gwol Aku tidak akan terbatas Akan kujelajahi dunia layaknya angin Aroma teh akan membersihkan dunia yang berdarah The Unbending Ruler Kesaksian jalan dari Sang Jenderal Besar Lee Gwol",
+    "source": "shinigami",
+    "shinigami_manga_id": "8e36bdb2-600a-4d71-8236-685dbaf90b23",
+    "chapter_count": 116,
+    "latest_chapter": "115",
+    "latest_date": "25/11/2024"
   }
 ]
