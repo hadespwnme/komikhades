@@ -1,9 +1,10 @@
 "use client";
 
-import { useEffect, useRef, useState } from "react";
+import { useCallback, useEffect, useRef, useState } from "react";
 import { useReadingProgress } from "@/hooks/useReadingProgress";
 import FloatingDock from "@/components/FloatingDock";
-import type { Chapter } from "@/types/comic";
+import type { Chapter, ReadingProgress } from "@/types/comic";
+import { nextSyncDelay, shouldAdvancePosition } from "@/lib/reading-progress-sync";
 
 interface Props {
   comicSlug: string;
@@ -52,40 +53,84 @@ export default function ReaderClient({
   const pageRefs = useRef(new Map<string, HTMLDivElement>());
   const loadMoreRef = useRef<HTMLDivElement>(null);
   const loadingRef = useRef(false);
-  const saveTimer = useRef<ReturnType<typeof setTimeout> | null>(null);
+  const positionRef = useRef(position);
+  const pendingProgressRef = useRef<ReadingProgress | null>(null);
+  const lastSyncedChapterRef = useRef<string | null>(null);
+  const lastCloudSyncAtRef = useRef(0);
+  const cloudSyncTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
 
   const lastLoadedIndex = allChapters.findIndex((item) => item.slug === sections[sections.length - 1]?.slug);
   const nextToLoad = allChapters[lastLoadedIndex + 1];
   const activeIndex = allChapters.findIndex((item) => item.slug === position.chapterSlug);
   const activeNextSlug = allChapters[activeIndex + 1]?.slug ?? nextChapter?.slug;
 
-  // Save progress locally + to Supabase (debounced 2s to avoid spam)
+  const syncProgressToCloud = useCallback((entry: ReadingProgress) => {
+    pendingProgressRef.current = null;
+    lastSyncedChapterRef.current = entry.lastChapter;
+    lastCloudSyncAtRef.current = Date.now();
+    import("@/lib/actions").then(({ upsertHistory }) => {
+      upsertHistory(
+        comicSlug,
+        comicTitle,
+        thumbnail,
+        entry.lastChapter,
+        entry.lastChapterNum,
+        entry.lastPage
+      ).catch(() => {});
+    });
+  }, [comicSlug, comicTitle, thumbnail]);
+
+  const scheduleCloudSync = useCallback((entry: ReadingProgress) => {
+    pendingProgressRef.current = entry;
+    const chapterChanged = lastSyncedChapterRef.current !== entry.lastChapter;
+
+    // Chapter transitions sync immediately; page progress is throttled.
+    if (chapterChanged || !lastCloudSyncAtRef.current) {
+      if (cloudSyncTimerRef.current) clearTimeout(cloudSyncTimerRef.current);
+      cloudSyncTimerRef.current = null;
+      syncProgressToCloud(entry);
+      return;
+    }
+
+    if (!cloudSyncTimerRef.current) {
+      cloudSyncTimerRef.current = setTimeout(() => {
+        cloudSyncTimerRef.current = null;
+        const pending = pendingProgressRef.current;
+        if (pending) syncProgressToCloud(pending);
+      }, nextSyncDelay(lastCloudSyncAtRef.current, Date.now()));
+    }
+  }, [syncProgressToCloud]);
+
+  // Flush the latest progress when the reader is backgrounded or closed.
   useEffect(() => {
-    setChapterProgress(comicSlug, {
+    const flush = () => {
+      if (cloudSyncTimerRef.current) clearTimeout(cloudSyncTimerRef.current);
+      cloudSyncTimerRef.current = null;
+      if (pendingProgressRef.current) syncProgressToCloud(pendingProgressRef.current);
+    };
+    const handleVisibility = () => {
+      if (document.visibilityState === "hidden") flush();
+    };
+    window.addEventListener("pagehide", flush);
+    document.addEventListener("visibilitychange", handleVisibility);
+    return () => {
+      window.removeEventListener("pagehide", flush);
+      document.removeEventListener("visibilitychange", handleVisibility);
+      flush();
+    };
+  }, [syncProgressToCloud]);
+
+  // Save progress locally immediately and sync cloud progress without debounce starvation.
+  useEffect(() => {
+    const entry: ReadingProgress = {
       lastChapter: position.chapterSlug,
       lastChapterNum: position.chapterNumber,
       lastPage: position.page,
       updatedAt: Date.now(),
-    });
-
-    if (saveTimer.current) clearTimeout(saveTimer.current);
-    saveTimer.current = setTimeout(() => {
-      import("@/lib/actions").then(({ upsertHistory }) => {
-        upsertHistory(
-          comicSlug,
-          comicTitle,
-          thumbnail,
-          position.chapterSlug,
-          position.chapterNumber,
-          position.page
-        ).catch(() => {});
-      });
-    }, 2000);
-
-    return () => {
-      if (saveTimer.current) clearTimeout(saveTimer.current);
     };
-  }, [comicSlug, comicTitle, thumbnail, position, setChapterProgress]);
+    setChapterProgress(comicSlug, entry);
+    scheduleCloudSync(entry);
+  }, [comicSlug, position, scheduleCloudSync, setChapterProgress]);
 
   // Track the chapter and page currently visible.
   useEffect(() => {
@@ -95,11 +140,14 @@ export default function ReaderClient({
         entries.forEach((entry) => {
           if (!entry.isIntersecting) return;
           const element = entry.target as HTMLDivElement;
-          setPosition({
+          const nextPosition = {
             chapterSlug: element.dataset.chapterSlug ?? chapter.slug,
             chapterNumber: element.dataset.chapterNumber ?? chapter.number,
             page: Number(element.dataset.page ?? 0),
-          });
+          };
+          if (!shouldAdvancePosition(nextPosition, positionRef.current, allChapters.map((item) => item.slug))) return;
+          positionRef.current = nextPosition;
+          setPosition(nextPosition);
         });
       },
       { threshold: 0.3 }
@@ -161,11 +209,13 @@ export default function ReaderClient({
         window.history.replaceState(window.history.state, "", currentUrl);
       }
       setSections([currentSection]);
-      setPosition({
+      const nextPosition = {
         chapterSlug: currentSection.slug,
         chapterNumber: currentSection.number,
         page: position.page,
-      });
+      };
+      positionRef.current = nextPosition;
+      setPosition(nextPosition);
       setLoadError(false);
     }
   };
