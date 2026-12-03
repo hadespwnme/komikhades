@@ -4,7 +4,11 @@ import { useCallback, useEffect, useRef, useState } from "react";
 import { useReadingProgress } from "@/hooks/useReadingProgress";
 import FloatingDock from "@/components/FloatingDock";
 import type { Chapter, ReadingProgress } from "@/types/comic";
-import { nextSyncDelay, shouldAdvancePosition } from "@/lib/reading-progress-sync";
+import {
+  nextSyncDelay,
+  shouldAdvancePosition,
+  shouldNavigateToNext,
+} from "@/lib/reading-progress-sync";
 
 interface Props {
   comicSlug: string;
@@ -49,7 +53,6 @@ export default function ReaderClient({
   });
   const [infinityOn, setInfinityOn] = useState(false);
   const [loadingNext, setLoadingNext] = useState(false);
-  const [loadError, setLoadError] = useState(false);
   const pageRefs = useRef(new Map<string, HTMLDivElement>());
   const loadMoreRef = useRef<HTMLDivElement>(null);
   const loadingRef = useRef(false);
@@ -64,20 +67,19 @@ export default function ReaderClient({
   const activeIndex = allChapters.findIndex((item) => item.slug === position.chapterSlug);
   const activeNextSlug = allChapters[activeIndex + 1]?.slug ?? nextChapter?.slug;
 
-  const syncProgressToCloud = useCallback((entry: ReadingProgress) => {
+  const syncProgressToCloud = useCallback(async (entry: ReadingProgress) => {
     pendingProgressRef.current = null;
     lastSyncedChapterRef.current = entry.lastChapter;
     lastCloudSyncAtRef.current = Date.now();
-    import("@/lib/actions").then(({ upsertHistory }) => {
-      upsertHistory(
-        comicSlug,
-        comicTitle,
-        thumbnail,
-        entry.lastChapter,
-        entry.lastChapterNum,
-        entry.lastPage
-      ).catch(() => {});
-    });
+    const { upsertHistory } = await import("@/lib/actions");
+    await upsertHistory(
+      comicSlug,
+      comicTitle,
+      thumbnail,
+      entry.lastChapter,
+      entry.lastChapterNum,
+      entry.lastPage
+    ).catch(() => {});
   }, [comicSlug, comicTitle, thumbnail]);
 
   const scheduleCloudSync = useCallback((entry: ReadingProgress) => {
@@ -88,7 +90,7 @@ export default function ReaderClient({
     if (chapterChanged || !lastCloudSyncAtRef.current) {
       if (cloudSyncTimerRef.current) clearTimeout(cloudSyncTimerRef.current);
       cloudSyncTimerRef.current = null;
-      syncProgressToCloud(entry);
+      void syncProgressToCloud(entry);
       return;
     }
 
@@ -96,17 +98,21 @@ export default function ReaderClient({
       cloudSyncTimerRef.current = setTimeout(() => {
         cloudSyncTimerRef.current = null;
         const pending = pendingProgressRef.current;
-        if (pending) syncProgressToCloud(pending);
+        if (pending) void syncProgressToCloud(pending);
       }, nextSyncDelay(lastCloudSyncAtRef.current, Date.now()));
     }
+  }, [syncProgressToCloud]);
+
+  const flushCloudProgress = useCallback(async () => {
+    if (cloudSyncTimerRef.current) clearTimeout(cloudSyncTimerRef.current);
+    cloudSyncTimerRef.current = null;
+    if (pendingProgressRef.current) await syncProgressToCloud(pendingProgressRef.current);
   }, [syncProgressToCloud]);
 
   // Flush the latest progress when the reader is backgrounded or closed.
   useEffect(() => {
     const flush = () => {
-      if (cloudSyncTimerRef.current) clearTimeout(cloudSyncTimerRef.current);
-      cloudSyncTimerRef.current = null;
-      if (pendingProgressRef.current) syncProgressToCloud(pendingProgressRef.current);
+      void flushCloudProgress();
     };
     const handleVisibility = () => {
       if (document.visibilityState === "hidden") flush();
@@ -118,7 +124,7 @@ export default function ReaderClient({
       document.removeEventListener("visibilitychange", handleVisibility);
       flush();
     };
-  }, [syncProgressToCloud]);
+  }, [flushCloudProgress]);
 
   // Save progress locally immediately and sync cloud progress without debounce starvation.
   useEffect(() => {
@@ -169,23 +175,23 @@ export default function ReaderClient({
     if (!nextToLoad || loadingRef.current) return;
     loadingRef.current = true;
     setLoadingNext(true);
-    setLoadError(false);
-    try {
-      const response = await fetch(
-        `/api/comic/${encodeURIComponent(comicSlug)}/${encodeURIComponent(nextToLoad.slug)}/pages`,
-        { cache: "no-store" }
-      );
-      if (!response.ok) throw new Error("Failed to load chapter");
-      const data = (await response.json()) as { pages?: string[] };
-      setSections((current) => [
-        ...current,
-        { slug: nextToLoad.slug, number: nextToLoad.number, pages: data.pages ?? [] },
-      ]);
-    } catch {
-      setLoadError(true);
-    } finally {
-      loadingRef.current = false;
-      setLoadingNext(false);
+
+    if (shouldNavigateToNext(sections.length, Boolean(nextToLoad))) {
+      const current = positionRef.current;
+      const entry: ReadingProgress = {
+        lastChapter: current.chapterSlug,
+        lastChapterNum: current.chapterNumber,
+        lastPage: current.page,
+        updatedAt: Date.now(),
+      };
+      setChapterProgress(comicSlug, entry);
+      pendingProgressRef.current = entry;
+      try {
+        await flushCloudProgress();
+      } finally {
+        window.location.replace(`/comic/${encodeURIComponent(comicSlug)}/${encodeURIComponent(nextToLoad.slug)}`);
+      }
+      return;
     }
   };
 
@@ -194,7 +200,7 @@ export default function ReaderClient({
     if (!infinityOn || !nextToLoad || !loadMoreRef.current) return;
     const observer = new IntersectionObserver(
       () => { void loadNextChapter(); },
-      { rootMargin: "800px 0px" }
+      { rootMargin: "200px 0px" }
     );
     observer.observe(loadMoreRef.current);
     return () => observer.disconnect();
@@ -216,7 +222,6 @@ export default function ReaderClient({
       };
       positionRef.current = nextPosition;
       setPosition(nextPosition);
-      setLoadError(false);
     }
   };
 
@@ -267,11 +272,7 @@ export default function ReaderClient({
 
           {infinityOn && nextToLoad && (
             <div ref={loadMoreRef} className="min-h-16 flex items-center justify-center px-4 pb-24 text-xs text-muted">
-              {loadError ? (
-                <button onClick={() => void loadNextChapter()} className="text-accent hover:underline">
-                  Gagal memuat chapter berikutnya · Coba lagi
-                </button>
-              ) : loadingNext ? (
+              {loadingNext ? (
                 <span>Memuat chapter {nextToLoad.number}...</span>
               ) : null}
             </div>

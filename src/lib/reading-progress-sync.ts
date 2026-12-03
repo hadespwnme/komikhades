@@ -3,6 +3,8 @@ export interface PositionSnapshot {
   page: number;
 }
 
+export const MAX_INFINITY_CHAPTERS = 1;
+
 export function shouldAdvancePosition(
   candidate: PositionSnapshot,
   current: PositionSnapshot,
@@ -17,4 +19,8 @@ export function shouldAdvancePosition(
 export function nextSyncDelay(lastSyncedAt: number, now: number, interval = 3000): number {
   if (!lastSyncedAt) return 0;
   return Math.max(0, interval - (now - lastSyncedAt));
+}
+
+export function shouldNavigateToNext(loadedChapterCount: number, hasNext: boolean): boolean {
+  return hasNext && loadedChapterCount >= MAX_INFINITY_CHAPTERS;
 }
