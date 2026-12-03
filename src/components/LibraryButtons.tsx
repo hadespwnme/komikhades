@@ -64,7 +64,7 @@ export default function LibraryButtons({ comicSlug, comicTitle, thumbnail }: Pro
       <button
         onClick={handleBookmark}
         disabled={pending}
-        className={`flex items-center gap-1.5 px-3 py-2 rounded-xl text-sm font-medium transition-all border ${
+        className={`min-h-11 flex items-center gap-1 px-2.5 py-1.5 rounded-lg text-xs font-medium transition-all border ${
           isBookmarked
             ? "bg-accent/15 border-accent/40 text-accent"
             : "bg-surface2 border-border text-muted hover:text-text hover:border-accent/30"
@@ -80,7 +80,7 @@ export default function LibraryButtons({ comicSlug, comicTitle, thumbnail }: Pro
       <button
         onClick={handleReadlist}
         disabled={pending}
-        className={`flex items-center gap-1.5 px-3 py-2 rounded-xl text-sm font-medium transition-all border ${
+        className={`min-h-11 flex items-center gap-1 px-2.5 py-1.5 rounded-lg text-xs font-medium transition-all border ${
           isReadlisted
             ? "bg-accent/15 border-accent/40 text-accent"
             : "bg-surface2 border-border text-muted hover:text-text hover:border-accent/30"

@@ -48,7 +48,7 @@ export default function ChapterEndCard({
               type="button"
               onClick={onNext}
               disabled={loading}
-              className="btn-gold min-h-11 shrink-0 rounded-xl px-3 text-xs sm:px-4"
+              className="btn-gold min-h-11 shrink-0 rounded-lg px-2.5 text-[11px] sm:px-3"
             >
               {loading ? "Memuat..." : "Selanjutnya"}
             </button>

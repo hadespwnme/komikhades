@@ -24,3 +24,7 @@ export function nextSyncDelay(lastSyncedAt: number, now: number, interval = 3000
 export function shouldNavigateToNext(loadedChapterCount: number, hasNext: boolean): boolean {
   return hasNext && loadedChapterCount >= MAX_INFINITY_CHAPTERS;
 }
+
+export function shouldTriggerInfinity(isIntersecting: boolean, hasUserScrolled: boolean): boolean {
+  return isIntersecting && hasUserScrolled;
+}

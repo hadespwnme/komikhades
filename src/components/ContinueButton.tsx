@@ -61,7 +61,7 @@ export default function ContinueButton({ comicSlug, firstChapterSlug }: Props) {
     return (
       <Link
         href={`/comic/${comicSlug}/${state.chapterSlug}`}
-        className="flex-1 sm:flex-none text-center px-4 py-2 rounded-xl btn-gold text-sm"
+        className="min-h-11 flex-none text-center px-3 py-1.5 rounded-lg btn-gold text-xs"
         style={{ fontFamily: "'Poppins', sans-serif" }}
       >
         Lanjutkan Ch. {state.chapterNum}
@@ -72,7 +72,7 @@ export default function ContinueButton({ comicSlug, firstChapterSlug }: Props) {
   return (
     <Link
       href={`/comic/${comicSlug}/${firstChapterSlug}`}
-      className="flex-1 sm:flex-none text-center px-4 py-2 rounded-xl btn-gold text-sm"
+      className="min-h-11 flex-none text-center px-3 py-1.5 rounded-lg btn-gold text-xs"
       style={{ fontFamily: "'Poppins', sans-serif" }}
     >
       Baca

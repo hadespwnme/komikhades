@@ -44,7 +44,7 @@ export default function LoginPage() {
           <button
             onClick={handleGoogle}
             disabled={loading}
-            className="w-full flex items-center justify-center gap-3 px-4 py-3 rounded-xl bg-white text-gray-800 text-sm font-semibold hover:bg-gray-100 transition-colors disabled:opacity-60 disabled:cursor-not-allowed shadow-md"
+            className="w-full min-h-11 flex items-center justify-center gap-2.5 px-3 py-2 rounded-lg bg-white text-gray-800 text-xs font-semibold hover:bg-gray-100 transition-colors disabled:opacity-60 disabled:cursor-not-allowed shadow-md"
           >
             {loading ? (
               <div className="w-5 h-5 border-2 border-gray-400 border-t-gray-800 rounded-full animate-spin" />

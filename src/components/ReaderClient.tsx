@@ -9,6 +9,7 @@ import {
   nextSyncDelay,
   shouldAdvancePosition,
   shouldNavigateToNext,
+  shouldTriggerInfinity,
 } from "@/lib/reading-progress-sync";
 
 interface Props {
@@ -63,9 +64,11 @@ export default function ReaderClient({
     }
   });
   const [loadingNext, setLoadingNext] = useState(false);
+  const [hasUserScrolled, setHasUserScrolled] = useState(false);
   const pageRefs = useRef(new Map<string, HTMLDivElement>());
   const loadMoreRef = useRef<HTMLDivElement>(null);
   const loadingRef = useRef(false);
+  const hasUserScrolledRef = useRef(false);
   const positionRef = useRef(position);
   const pendingProgressRef = useRef<ReadingProgress | null>(null);
   const lastSyncedChapterRef = useRef<string | null>(null);
@@ -172,6 +175,17 @@ export default function ReaderClient({
     return () => observer.disconnect();
   }, [chapter.number, chapter.slug, sections]);
 
+  // Do not let the initial observer callback advance the chapter before the reader moves.
+  useEffect(() => {
+    const handleScroll = () => {
+      if (window.scrollY <= 80 || hasUserScrolledRef.current) return;
+      hasUserScrolledRef.current = true;
+      setHasUserScrolled(true);
+    };
+    window.addEventListener("scroll", handleScroll, { passive: true });
+    return () => window.removeEventListener("scroll", handleScroll);
+  }, []);
+
   // Keep refresh/resume on the chapter currently visible in infinity mode.
   useEffect(() => {
     if (!infinityOn || position.chapterSlug === chapter.slug) return;
@@ -207,14 +221,17 @@ export default function ReaderClient({
 
   // Load the next chapter before the reader reaches the end.
   useEffect(() => {
-    if (!infinityOn || !nextToLoad || !loadMoreRef.current) return;
+    if (!infinityOn || !hasUserScrolled || !nextToLoad || !loadMoreRef.current) return;
     const observer = new IntersectionObserver(
-      () => { void loadNextChapter(); },
+      (entries) => {
+        if (!entries.some((entry) => shouldTriggerInfinity(entry.isIntersecting, hasUserScrolledRef.current))) return;
+        void loadNextChapter();
+      },
       { rootMargin: "0px" }
     );
     observer.observe(loadMoreRef.current);
     return () => observer.disconnect();
-  }, [infinityOn, nextToLoad?.slug, sections.length]);
+  }, [hasUserScrolled, infinityOn, nextToLoad?.slug, sections.length]);
 
   const handleInfinityChange = (enabled: boolean) => {
     setInfinityOn(enabled);
