@@ -3,6 +3,7 @@
 import { useCallback, useEffect, useRef, useState } from "react";
 import { useReadingProgress } from "@/hooks/useReadingProgress";
 import FloatingDock from "@/components/FloatingDock";
+import ChapterEndCard from "@/components/ChapterEndCard";
 import type { Chapter, ReadingProgress } from "@/types/comic";
 import {
   nextSyncDelay,
@@ -209,7 +210,7 @@ export default function ReaderClient({
     if (!infinityOn || !nextToLoad || !loadMoreRef.current) return;
     const observer = new IntersectionObserver(
       () => { void loadNextChapter(); },
-      { rootMargin: "200px 0px" }
+      { rootMargin: "0px" }
     );
     observer.observe(loadMoreRef.current);
     return () => observer.disconnect();
@@ -284,13 +285,15 @@ export default function ReaderClient({
             </section>
           ))}
 
-          {infinityOn && nextToLoad && (
-            <div ref={loadMoreRef} className="min-h-16 flex items-center justify-center px-4 pb-24 text-xs text-muted">
-              {loadingNext ? (
-                <span>Memuat chapter {nextToLoad.number}...</span>
-              ) : null}
-            </div>
-          )}
+          <ChapterEndCard
+            endRef={loadMoreRef}
+            comicTitle={comicTitle}
+            thumbnail={thumbnail}
+            currentChapter={position.chapterNumber}
+            nextChapter={nextChapter}
+            onNext={() => void loadNextChapter()}
+            loading={loadingNext}
+          />
         </div>
       )}
 

@@ -402,7 +402,7 @@ function DockBtn({
       title={label}
       aria-label={label}
       className={`rounded-full flex items-center justify-center transition-all duration-150 active:scale-90 shadow-lg backdrop-blur-md border ${
-          large ? "w-14 h-14 md:w-16 md:h-16" : "w-12 h-12 md:w-14 md:h-14"
+          large ? "w-12 h-12 md:w-14 md:h-14" : "w-11 h-11 md:w-12 md:h-12"
       } ${
         disabled
           ? "cursor-not-allowed bg-surface/80 border-border"
