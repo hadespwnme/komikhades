@@ -33,6 +33,8 @@ interface ReadingPosition {
   page: number;
 }
 
+const INFINITY_STORAGE_KEY = "komikhades_infinity";
+
 export default function ReaderClient({
   comicSlug,
   comicTitle,
@@ -51,7 +53,14 @@ export default function ReaderClient({
     chapterNumber: chapter.number,
     page: 0,
   });
-  const [infinityOn, setInfinityOn] = useState(false);
+  const [infinityOn, setInfinityOn] = useState(() => {
+    if (typeof window === "undefined") return false;
+    try {
+      return localStorage.getItem(INFINITY_STORAGE_KEY) === "true";
+    } catch {
+      return false;
+    }
+  });
   const [loadingNext, setLoadingNext] = useState(false);
   const pageRefs = useRef(new Map<string, HTMLDivElement>());
   const loadMoreRef = useRef<HTMLDivElement>(null);
@@ -208,6 +217,11 @@ export default function ReaderClient({
 
   const handleInfinityChange = (enabled: boolean) => {
     setInfinityOn(enabled);
+    try {
+      localStorage.setItem(INFINITY_STORAGE_KEY, String(enabled));
+    } catch {
+      // Ignore storage errors; the current session still follows the toggle.
+    }
     if (!enabled) {
       const currentSection = sections.find((section) => section.slug === position.chapterSlug) ?? initialSection;
       const currentUrl = `/comic/${encodeURIComponent(comicSlug)}/${encodeURIComponent(currentSection.slug)}`;
