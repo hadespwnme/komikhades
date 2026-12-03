@@ -1,106 +1,1008 @@
 {
   "slug": "regressing-as-the-reincarnated-bastard-of-the-sword-clan",
   "title": "Regressing As The Reincarnated Bastard Of The Sword Clan",
-  "thumbnail": "https://cdn.shinigami.gg/thumbnail/cover/banner_1795921497141_czy4nu.jpg",
-  "alt_title": "회귀검가의 서자가 사는 법 | Hoegwigeomgaui Seojaga Saneun Beop | The Bastard of Swordborne | Regressing as the Bastard of the Sword Clan | ラグナール~回帰の剣士~ | 회귀검가의 서자가 사는 법 / ラグナール~回帰の剣士~ / ラグナール~回帰の剣士~ | Como vive un bastardo en su regresión | El bastardo regresado del clan de la espada | How to Survive as the Bastard of the Regression Sword Clan | La regresión del bastardo reencarnado del clan de la espada | Ragnar : L’héritier de la lame | Ragnar: Erbe des Schwertclans | Regresando como el bastardo reencarnado del clan de la espada | Regressed Life of the Sword Clan's Ignoble Reincarnator | Regressing as the Reincarnated Bastard of the Sword Clan | The Bastard of the Sword Clan Lives Again | 重生之剑术世家庶子的逆袭 | Regressed life of the Sword Clan's Ignoble Reincarnator S2",
+  "thumbnail": "https://thumbnail.komiku.org/uploads/manga/regressing-as-the-reincarnated-bastard-of-the-sword-clan/manga_thumbnail-A2-Regressing-As-The-Reincarnated-Bastard-Of-The-Sword-Clan.jpg?w=1200",
+  "alt_title": "Menurun Kembali Sebagai Anak Haram Klan Pedang",
   "type": "Manhwa",
   "genres": [
     "Action",
     "Adventure",
+    "Comedy",
+    "Drama",
     "Fantasy",
-    "Drama"
+    "Supernatural"
   ],
-  "author": "Next Level Studio, Bread squirrel, Bread-Eating Squirrel",
-  "status": 1,
-  "synopsis": "The Great Northern Wall The Dragon Knights The Lords of the Winter Mountains The Descendants of the Primordial Dragon Itu adalah berbagai julukan yang dimiliki oleh Grand Ducal Clan Ragnar yang membanggakan sejarah ribuan tahun Theo Ragnar meneguhkan tekadnya untuk mengincar tahta klan itu Rantai terkutuk ini tidak bisa lepas begitu saja Rantai ini harus dihancurkan dengan kekuatanku sendiri",
-  "source": "shinigami",
-  "shinigami_manga_id": "906b7e73-e438-44b7-9f77-ba6bb0188d88",
+  "author": "Hwang Ui-ryun",
+  "status": "Ongoing",
+  "synopsis": "Cerita berputar pada tokoh utama yang bereinkarnasi sebagai anak tidak sah dari klan pedang yang terkenal. Mewarisi ingatan masa lalunya yang penuh penyesalan, ia bertekad mengubah nasib keluarganya yang selalu dipandang sebelah mata oleh masyarakat. Dengan semangat baru dan kemampuan yang luar biasa, ia mulai menapaki jalan untuk mendapatkan pengakuan dan kekuatan sejati.\r\n\r\nSelama perjalanan, ia menghadapi berbagai konflik internal dan eksternal, termasuk persaingan antar klan dan pengkhianatan dalam keluarganya. Namun, tekad serta dukungan dari teman-teman setia menjadi kunci untuk mengatasi rintangan tersebut dan menemukan jati diri sesungguhnya dalam dunia yang keras dan penuh intrik ini.",
+  "source": "komiku",
   "chapters": [
     {
-      "slug": "regressing-as-the-reincarnated-bastard-of-the-sword-clan-chapter-1",
-      "number": "1",
-      "date": "28/11/2024",
+      "slug": "regressing-as-the-reincarnated-bastard-of-the-sword-clan-chapter-01",
+      "number": "01",
+      "date": "08/01/2025",
       "chapter_id": 0,
-      "page_count": 0,
-      "pages": [],
-      "shinigami_chapter_id": "73f1e738-a649-4f18-b040-dcc636f57d7b"
+      "page_count": 118,
+      "pages": [
+        "https://img.komiku.org/uploads2/2879691-1.jpg",
+        "https://img.komiku.org/uploads2/2879691-2_part1.jpg",
+        "https://img.komiku.org/uploads2/2879691-2_part2.jpg",
+        "https://img.komiku.org/uploads2/2879691-2_part3.jpg",
+        "https://img.komiku.org/uploads2/2879691-2_part4.jpg",
+        "https://img.komiku.org/uploads2/2879691-3_part1.jpg",
+        "https://img.komiku.org/uploads2/2879691-3_part2.jpg",
+        "https://img.komiku.org/uploads2/2879691-3_part3.jpg",
+        "https://img.komiku.org/uploads2/2879691-3_part4.jpg",
+        "https://img.komiku.org/uploads2/2879691-4_part1.jpg",
+        "https://img.komiku.org/uploads2/2879691-4_part2.jpg",
+        "https://img.komiku.org/uploads2/2879691-4_part3.jpg",
+        "https://img.komiku.org/uploads2/2879691-5_part1.jpg",
+        "https://img.komiku.org/uploads2/2879691-5_part2.jpg",
+        "https://img.komiku.org/uploads2/2879691-5_part3.jpg",
+        "https://img.komiku.org/uploads2/2879691-5_part4.jpg",
+        "https://img.komiku.org/uploads2/2879691-6_part1.jpg",
+        "https://img.komiku.org/uploads2/2879691-6_part2.jpg",
+        "https://img.komiku.org/uploads2/2879691-6_part3.jpg",
+        "https://img.komiku.org/uploads2/2879691-6_part4.jpg",
+        "https://img.komiku.org/uploads2/2879691-7_part1.jpg",
+        "https://img.komiku.org/uploads2/2879691-7_part2.jpg",
+        "https://img.komiku.org/uploads2/2879691-7_part3.jpg",
+        "https://img.komiku.org/uploads2/2879691-7_part4.jpg",
+        "https://img.komiku.org/uploads2/2879691-8_part1.jpg",
+        "https://img.komiku.org/uploads2/2879691-8_part2.jpg",
+        "https://img.komiku.org/uploads2/2879691-8_part3.jpg",
+        "https://img.komiku.org/uploads2/2879691-8_part4.jpg",
+        "https://img.komiku.org/uploads2/2879691-9_part1.jpg",
+        "https://img.komiku.org/uploads2/2879691-9_part2.jpg",
+        "https://img.komiku.org/uploads2/2879691-9_part3.jpg",
+        "https://img.komiku.org/uploads2/2879691-9_part4.jpg",
+        "https://img.komiku.org/uploads2/2879691-10_part1.jpg",
+        "https://img.komiku.org/uploads2/2879691-10_part2.jpg",
+        "https://img.komiku.org/uploads2/2879691-10_part3.jpg",
+        "https://img.komiku.org/uploads2/2879691-11_part1.jpg",
+        "https://img.komiku.org/uploads2/2879691-11_part2.jpg",
+        "https://img.komiku.org/uploads2/2879691-11_part3.jpg",
+        "https://img.komiku.org/uploads2/2879691-12_part1.jpg",
+        "https://img.komiku.org/uploads2/2879691-12_part2.jpg",
+        "https://img.komiku.org/uploads2/2879691-12_part3.jpg",
+        "https://img.komiku.org/uploads2/2879691-12_part4.jpg",
+        "https://img.komiku.org/uploads2/2879691-13_part1.jpg",
+        "https://img.komiku.org/uploads2/2879691-13_part2.jpg",
+        "https://img.komiku.org/uploads2/2879691-13_part3.jpg",
+        "https://img.komiku.org/uploads2/2879691-13_part4.jpg",
+        "https://img.komiku.org/uploads2/2879691-14_part1.jpg",
+        "https://img.komiku.org/uploads2/2879691-14_part2.jpg",
+        "https://img.komiku.org/uploads2/2879691-14_part3.jpg",
+        "https://img.komiku.org/uploads2/2879691-14_part4.jpg",
+        "https://img.komiku.org/uploads2/2879691-15_part1.jpg",
+        "https://img.komiku.org/uploads2/2879691-15_part2.jpg",
+        "https://img.komiku.org/uploads2/2879691-15_part3.jpg",
+        "https://img.komiku.org/uploads2/2879691-15_part4.jpg",
+        "https://img.komiku.org/uploads2/2879691-16_part1.jpg",
+        "https://img.komiku.org/uploads2/2879691-16_part2.jpg",
+        "https://img.komiku.org/uploads2/2879691-16_part3.jpg",
+        "https://img.komiku.org/uploads2/2879691-16_part4.jpg",
+        "https://img.komiku.org/uploads2/2879691-17_part1.jpg",
+        "https://img.komiku.org/uploads2/2879691-17_part2.jpg",
+        "https://img.komiku.org/uploads2/2879691-17_part3.jpg",
+        "https://img.komiku.org/uploads2/2879691-17_part4.jpg",
+        "https://img.komiku.org/uploads2/2879691-18_part1.jpg",
+        "https://img.komiku.org/uploads2/2879691-18_part2.jpg",
+        "https://img.komiku.org/uploads2/2879691-18_part3.jpg",
+        "https://img.komiku.org/uploads2/2879691-18_part4.jpg",
+        "https://img.komiku.org/uploads2/2879691-19_part1.jpg",
+        "https://img.komiku.org/uploads2/2879691-19_part2.jpg",
+        "https://img.komiku.org/uploads2/2879691-19_part3.jpg",
+        "https://img.komiku.org/uploads2/2879691-19_part4.jpg",
+        "https://img.komiku.org/uploads2/2879691-20_part1.jpg",
+        "https://img.komiku.org/uploads2/2879691-20_part2.jpg",
+        "https://img.komiku.org/uploads2/2879691-20_part3.jpg",
+        "https://img.komiku.org/uploads2/2879691-20_part4.jpg",
+        "https://img.komiku.org/uploads2/2879691-21_part1.jpg",
+        "https://img.komiku.org/uploads2/2879691-21_part2.jpg",
+        "https://img.komiku.org/uploads2/2879691-21_part3.jpg",
+        "https://img.komiku.org/uploads2/2879691-21_part4.jpg",
+        "https://img.komiku.org/uploads2/2879691-22_part1.jpg",
+        "https://img.komiku.org/uploads2/2879691-22_part2.jpg",
+        "https://img.komiku.org/uploads2/2879691-22_part3.jpg",
+        "https://img.komiku.org/uploads2/2879691-22_part4.jpg",
+        "https://img.komiku.org/uploads2/2879691-23_part1.jpg",
+        "https://img.komiku.org/uploads2/2879691-23_part2.jpg",
+        "https://img.komiku.org/uploads2/2879691-23_part3.jpg",
+        "https://img.komiku.org/uploads2/2879691-23_part4.jpg",
+        "https://img.komiku.org/uploads2/2879691-24_part1.jpg",
+        "https://img.komiku.org/uploads2/2879691-24_part2.jpg",
+        "https://img.komiku.org/uploads2/2879691-24_part3.jpg",
+        "https://img.komiku.org/uploads2/2879691-24_part4.jpg",
+        "https://img.komiku.org/uploads2/2879691-25_part1.jpg",
+        "https://img.komiku.org/uploads2/2879691-25_part2.jpg",
+        "https://img.komiku.org/uploads2/2879691-25_part3.jpg",
+        "https://img.komiku.org/uploads2/2879691-25_part4.jpg",
+        "https://img.komiku.org/uploads2/2879691-26_part1.jpg",
+        "https://img.komiku.org/uploads2/2879691-26_part2.jpg",
+        "https://img.komiku.org/uploads2/2879691-26_part3.jpg",
+        "https://img.komiku.org/uploads2/2879691-26_part4.jpg",
+        "https://img.komiku.org/uploads2/2879691-27_part1.jpg",
+        "https://img.komiku.org/uploads2/2879691-27_part2.jpg",
+        "https://img.komiku.org/uploads2/2879691-27_part3.jpg",
+        "https://img.komiku.org/uploads2/2879691-27_part4.jpg",
+        "https://img.komiku.org/uploads2/2879691-28_part1.jpg",
+        "https://img.komiku.org/uploads2/2879691-28_part2.jpg",
+        "https://img.komiku.org/uploads2/2879691-28_part3.jpg",
+        "https://img.komiku.org/uploads2/2879691-28_part4.jpg",
+        "https://img.komiku.org/uploads2/2879691-29_part1.jpg",
+        "https://img.komiku.org/uploads2/2879691-29_part2.jpg",
+        "https://img.komiku.org/uploads2/2879691-29_part3.jpg",
+        "https://img.komiku.org/uploads2/2879691-29_part4.jpg",
+        "https://img.komiku.org/uploads2/2879691-30_part1.jpg",
+        "https://img.komiku.org/uploads2/2879691-30_part2.jpg",
+        "https://img.komiku.org/uploads2/2879691-31_part1.jpg",
+        "https://img.komiku.org/uploads2/2879691-31_part2.jpg",
+        "https://img.komiku.org/uploads2/2879691-32_part1.jpg",
+        "https://img.komiku.org/uploads2/2879691-32_part2.jpg",
+        "https://img.komiku.org/uploads2/2879691-32_part3.jpg",
+        "https://img.komiku.org/uploads2/2879691-33.jpg"
+      ]
     },
     {
-      "slug": "regressing-as-the-reincarnated-bastard-of-the-sword-clan-chapter-2",
-      "number": "2",
-      "date": "28/11/2024",
+      "slug": "regressing-as-the-reincarnated-bastard-of-the-sword-clan-chapter-02",
+      "number": "02",
+      "date": "08/01/2025",
       "chapter_id": 0,
-      "page_count": 0,
-      "pages": [],
-      "shinigami_chapter_id": "aa51b9dc-902d-4544-8792-695e026c5fbe"
+      "page_count": 108,
+      "pages": [
+        "https://img.komiku.org/uploads2/2879690-1.jpg",
+        "https://img.komiku.org/uploads2/2879690-2_part1.jpg",
+        "https://img.komiku.org/uploads2/2879690-2_part2.jpg",
+        "https://img.komiku.org/uploads2/2879690-2_part3.jpg",
+        "https://img.komiku.org/uploads2/2879690-2_part4.jpg",
+        "https://img.komiku.org/uploads2/2879690-3_part1.jpg",
+        "https://img.komiku.org/uploads2/2879690-3_part2.jpg",
+        "https://img.komiku.org/uploads2/2879690-3_part3.jpg",
+        "https://img.komiku.org/uploads2/2879690-3_part4.jpg",
+        "https://img.komiku.org/uploads2/2879690-4_part1.jpg",
+        "https://img.komiku.org/uploads2/2879690-4_part2.jpg",
+        "https://img.komiku.org/uploads2/2879690-4_part3.jpg",
+        "https://img.komiku.org/uploads2/2879690-4_part4.jpg",
+        "https://img.komiku.org/uploads2/2879690-5_part1.jpg",
+        "https://img.komiku.org/uploads2/2879690-5_part2.jpg",
+        "https://img.komiku.org/uploads2/2879690-5_part3.jpg",
+        "https://img.komiku.org/uploads2/2879690-5_part4.jpg",
+        "https://img.komiku.org/uploads2/2879690-6_part1.jpg",
+        "https://img.komiku.org/uploads2/2879690-6_part2.jpg",
+        "https://img.komiku.org/uploads2/2879690-6_part3.jpg",
+        "https://img.komiku.org/uploads2/2879690-6_part4.jpg",
+        "https://img.komiku.org/uploads2/2879690-7_part1.jpg",
+        "https://img.komiku.org/uploads2/2879690-7_part2.jpg",
+        "https://img.komiku.org/uploads2/2879690-7_part3.jpg",
+        "https://img.komiku.org/uploads2/2879690-7_part4.jpg",
+        "https://img.komiku.org/uploads2/2879690-8_part1.jpg",
+        "https://img.komiku.org/uploads2/2879690-8_part2.jpg",
+        "https://img.komiku.org/uploads2/2879690-8_part3.jpg",
+        "https://img.komiku.org/uploads2/2879690-8_part4.jpg",
+        "https://img.komiku.org/uploads2/2879690-9_part1.jpg",
+        "https://img.komiku.org/uploads2/2879690-9_part2.jpg",
+        "https://img.komiku.org/uploads2/2879690-9_part3.jpg",
+        "https://img.komiku.org/uploads2/2879690-9_part4.jpg",
+        "https://img.komiku.org/uploads2/2879690-10_part1.jpg",
+        "https://img.komiku.org/uploads2/2879690-10_part2.jpg",
+        "https://img.komiku.org/uploads2/2879690-10_part3.jpg",
+        "https://img.komiku.org/uploads2/2879690-10_part4.jpg",
+        "https://img.komiku.org/uploads2/2879690-11_part1.jpg",
+        "https://img.komiku.org/uploads2/2879690-11_part2.jpg",
+        "https://img.komiku.org/uploads2/2879690-11_part3.jpg",
+        "https://img.komiku.org/uploads2/2879690-11_part4.jpg",
+        "https://img.komiku.org/uploads2/2879690-12_part1.jpg",
+        "https://img.komiku.org/uploads2/2879690-12_part2.jpg",
+        "https://img.komiku.org/uploads2/2879690-12_part3.jpg",
+        "https://img.komiku.org/uploads2/2879690-12_part4.jpg",
+        "https://img.komiku.org/uploads2/2879690-13_part1.jpg",
+        "https://img.komiku.org/uploads2/2879690-13_part2.jpg",
+        "https://img.komiku.org/uploads2/2879690-13_part3.jpg",
+        "https://img.komiku.org/uploads2/2879690-13_part4.jpg",
+        "https://img.komiku.org/uploads2/2879690-14_part1.jpg",
+        "https://img.komiku.org/uploads2/2879690-14_part2.jpg",
+        "https://img.komiku.org/uploads2/2879690-14_part3.jpg",
+        "https://img.komiku.org/uploads2/2879690-14_part4.jpg",
+        "https://img.komiku.org/uploads2/2879690-15_part1.jpg",
+        "https://img.komiku.org/uploads2/2879690-15_part2.jpg",
+        "https://img.komiku.org/uploads2/2879690-15_part3.jpg",
+        "https://img.komiku.org/uploads2/2879690-15_part4.jpg",
+        "https://img.komiku.org/uploads2/2879690-16_part1.jpg",
+        "https://img.komiku.org/uploads2/2879690-16_part2.jpg",
+        "https://img.komiku.org/uploads2/2879690-16_part3.jpg",
+        "https://img.komiku.org/uploads2/2879690-16_part4.jpg",
+        "https://img.komiku.org/uploads2/2879690-17_part1.jpg",
+        "https://img.komiku.org/uploads2/2879690-17_part2.jpg",
+        "https://img.komiku.org/uploads2/2879690-17_part3.jpg",
+        "https://img.komiku.org/uploads2/2879690-17_part4.jpg",
+        "https://img.komiku.org/uploads2/2879690-18_part1.jpg",
+        "https://img.komiku.org/uploads2/2879690-18_part2.jpg",
+        "https://img.komiku.org/uploads2/2879690-18_part3.jpg",
+        "https://img.komiku.org/uploads2/2879690-18_part4.jpg",
+        "https://img.komiku.org/uploads2/2879690-19_part1.jpg",
+        "https://img.komiku.org/uploads2/2879690-19_part2.jpg",
+        "https://img.komiku.org/uploads2/2879690-19_part3.jpg",
+        "https://img.komiku.org/uploads2/2879690-19_part4.jpg",
+        "https://img.komiku.org/uploads2/2879690-20_part1.jpg",
+        "https://img.komiku.org/uploads2/2879690-20_part2.jpg",
+        "https://img.komiku.org/uploads2/2879690-20_part3.jpg",
+        "https://img.komiku.org/uploads2/2879690-20_part4.jpg",
+        "https://img.komiku.org/uploads2/2879690-21_part1.jpg",
+        "https://img.komiku.org/uploads2/2879690-21_part2.jpg",
+        "https://img.komiku.org/uploads2/2879690-21_part3.jpg",
+        "https://img.komiku.org/uploads2/2879690-21_part4.jpg",
+        "https://img.komiku.org/uploads2/2879690-22_part1.jpg",
+        "https://img.komiku.org/uploads2/2879690-22_part2.jpg",
+        "https://img.komiku.org/uploads2/2879690-22_part3.jpg",
+        "https://img.komiku.org/uploads2/2879690-22_part4.jpg",
+        "https://img.komiku.org/uploads2/2879690-23_part1.jpg",
+        "https://img.komiku.org/uploads2/2879690-23_part2.jpg",
+        "https://img.komiku.org/uploads2/2879690-23_part3.jpg",
+        "https://img.komiku.org/uploads2/2879690-23_part4.jpg",
+        "https://img.komiku.org/uploads2/2879690-24_part1.jpg",
+        "https://img.komiku.org/uploads2/2879690-24_part2.jpg",
+        "https://img.komiku.org/uploads2/2879690-24_part3.jpg",
+        "https://img.komiku.org/uploads2/2879690-24_part4.jpg",
+        "https://img.komiku.org/uploads2/2879690-25_part1.jpg",
+        "https://img.komiku.org/uploads2/2879690-25_part2.jpg",
+        "https://img.komiku.org/uploads2/2879690-25_part3.jpg",
+        "https://img.komiku.org/uploads2/2879690-25_part4.jpg",
+        "https://img.komiku.org/uploads2/2879690-26_part1.jpg",
+        "https://img.komiku.org/uploads2/2879690-26_part2.jpg",
+        "https://img.komiku.org/uploads2/2879690-26_part3.jpg",
+        "https://img.komiku.org/uploads2/2879690-26_part4.jpg",
+        "https://img.komiku.org/uploads2/2879690-27.jpg",
+        "https://img.komiku.org/uploads2/2879690-28_part1.jpg",
+        "https://img.komiku.org/uploads2/2879690-28_part2.jpg",
+        "https://img.komiku.org/uploads2/2879690-29_part1.jpg",
+        "https://img.komiku.org/uploads2/2879690-29_part2.jpg",
+        "https://img.komiku.org/uploads2/2879690-29_part3.jpg",
+        "https://img.komiku.org/uploads2/2879690-30.jpg"
+      ]
     },
     {
-      "slug": "regressing-as-the-reincarnated-bastard-of-the-sword-clan-chapter-3",
-      "number": "3",
-      "date": "28/11/2024",
+      "slug": "regressing-as-the-reincarnated-bastard-of-the-sword-clan-chapter-03",
+      "number": "03",
+      "date": "08/01/2025",
       "chapter_id": 0,
-      "page_count": 0,
-      "pages": [],
-      "shinigami_chapter_id": "b661d325-f49d-4cbe-82c3-f81d981e2e04"
+      "page_count": 101,
+      "pages": [
+        "https://img.komiku.org/uploads2/2879689-1.jpg",
+        "https://img.komiku.org/uploads2/2879689-2_part1.jpg",
+        "https://img.komiku.org/uploads2/2879689-2_part2.jpg",
+        "https://img.komiku.org/uploads2/2879689-2_part3.jpg",
+        "https://img.komiku.org/uploads2/2879689-2_part4.jpg",
+        "https://img.komiku.org/uploads2/2879689-3_part1.jpg",
+        "https://img.komiku.org/uploads2/2879689-3_part2.jpg",
+        "https://img.komiku.org/uploads2/2879689-3_part3.jpg",
+        "https://img.komiku.org/uploads2/2879689-3_part4.jpg",
+        "https://img.komiku.org/uploads2/2879689-4_part1.jpg",
+        "https://img.komiku.org/uploads2/2879689-4_part2.jpg",
+        "https://img.komiku.org/uploads2/2879689-4_part3.jpg",
+        "https://img.komiku.org/uploads2/2879689-4_part4.jpg",
+        "https://img.komiku.org/uploads2/2879689-5_part1.jpg",
+        "https://img.komiku.org/uploads2/2879689-5_part2.jpg",
+        "https://img.komiku.org/uploads2/2879689-5_part3.jpg",
+        "https://img.komiku.org/uploads2/2879689-5_part4.jpg",
+        "https://img.komiku.org/uploads2/2879689-6_part1.jpg",
+        "https://img.komiku.org/uploads2/2879689-6_part2.jpg",
+        "https://img.komiku.org/uploads2/2879689-6_part3.jpg",
+        "https://img.komiku.org/uploads2/2879689-6_part4.jpg",
+        "https://img.komiku.org/uploads2/2879689-7_part1.jpg",
+        "https://img.komiku.org/uploads2/2879689-7_part2.jpg",
+        "https://img.komiku.org/uploads2/2879689-7_part3.jpg",
+        "https://img.komiku.org/uploads2/2879689-7_part4.jpg",
+        "https://img.komiku.org/uploads2/2879689-8_part1.jpg",
+        "https://img.komiku.org/uploads2/2879689-8_part2.jpg",
+        "https://img.komiku.org/uploads2/2879689-8_part3.jpg",
+        "https://img.komiku.org/uploads2/2879689-8_part4.jpg",
+        "https://img.komiku.org/uploads2/2879689-9_part1.jpg",
+        "https://img.komiku.org/uploads2/2879689-9_part2.jpg",
+        "https://img.komiku.org/uploads2/2879689-9_part3.jpg",
+        "https://img.komiku.org/uploads2/2879689-9_part4.jpg",
+        "https://img.komiku.org/uploads2/2879689-10_part1.jpg",
+        "https://img.komiku.org/uploads2/2879689-10_part2.jpg",
+        "https://img.komiku.org/uploads2/2879689-10_part3.jpg",
+        "https://img.komiku.org/uploads2/2879689-10_part4.jpg",
+        "https://img.komiku.org/uploads2/2879689-11_part1.jpg",
+        "https://img.komiku.org/uploads2/2879689-11_part2.jpg",
+        "https://img.komiku.org/uploads2/2879689-11_part3.jpg",
+        "https://img.komiku.org/uploads2/2879689-11_part4.jpg",
+        "https://img.komiku.org/uploads2/2879689-12_part1.jpg",
+        "https://img.komiku.org/uploads2/2879689-12_part2.jpg",
+        "https://img.komiku.org/uploads2/2879689-12_part3.jpg",
+        "https://img.komiku.org/uploads2/2879689-12_part4.jpg",
+        "https://img.komiku.org/uploads2/2879689-13_part1.jpg",
+        "https://img.komiku.org/uploads2/2879689-13_part2.jpg",
+        "https://img.komiku.org/uploads2/2879689-13_part3.jpg",
+        "https://img.komiku.org/uploads2/2879689-13_part4.jpg",
+        "https://img.komiku.org/uploads2/2879689-14_part1.jpg",
+        "https://img.komiku.org/uploads2/2879689-14_part2.jpg",
+        "https://img.komiku.org/uploads2/2879689-14_part3.jpg",
+        "https://img.komiku.org/uploads2/2879689-14_part4.jpg",
+        "https://img.komiku.org/uploads2/2879689-15_part1.jpg",
+        "https://img.komiku.org/uploads2/2879689-15_part2.jpg",
+        "https://img.komiku.org/uploads2/2879689-15_part3.jpg",
+        "https://img.komiku.org/uploads2/2879689-15_part4.jpg",
+        "https://img.komiku.org/uploads2/2879689-16_part1.jpg",
+        "https://img.komiku.org/uploads2/2879689-16_part2.jpg",
+        "https://img.komiku.org/uploads2/2879689-16_part3.jpg",
+        "https://img.komiku.org/uploads2/2879689-16_part4.jpg",
+        "https://img.komiku.org/uploads2/2879689-17_part1.jpg",
+        "https://img.komiku.org/uploads2/2879689-17_part2.jpg",
+        "https://img.komiku.org/uploads2/2879689-17_part3.jpg",
+        "https://img.komiku.org/uploads2/2879689-17_part4.jpg",
+        "https://img.komiku.org/uploads2/2879689-18_part1.jpg",
+        "https://img.komiku.org/uploads2/2879689-18_part2.jpg",
+        "https://img.komiku.org/uploads2/2879689-18_part3.jpg",
+        "https://img.komiku.org/uploads2/2879689-19_part1.jpg",
+        "https://img.komiku.org/uploads2/2879689-19_part2.jpg",
+        "https://img.komiku.org/uploads2/2879689-19_part3.jpg",
+        "https://img.komiku.org/uploads2/2879689-19_part4.jpg",
+        "https://img.komiku.org/uploads2/2879689-20_part1.jpg",
+        "https://img.komiku.org/uploads2/2879689-20_part2.jpg",
+        "https://img.komiku.org/uploads2/2879689-20_part3.jpg",
+        "https://img.komiku.org/uploads2/2879689-20_part4.jpg",
+        "https://img.komiku.org/uploads2/2879689-21_part1.jpg",
+        "https://img.komiku.org/uploads2/2879689-21_part2.jpg",
+        "https://img.komiku.org/uploads2/2879689-21_part3.jpg",
+        "https://img.komiku.org/uploads2/2879689-21_part4.jpg",
+        "https://img.komiku.org/uploads2/2879689-22_part1.jpg",
+        "https://img.komiku.org/uploads2/2879689-22_part2.jpg",
+        "https://img.komiku.org/uploads2/2879689-22_part3.jpg",
+        "https://img.komiku.org/uploads2/2879689-22_part4.jpg",
+        "https://img.komiku.org/uploads2/2879689-23_part1.jpg",
+        "https://img.komiku.org/uploads2/2879689-23_part2.jpg",
+        "https://img.komiku.org/uploads2/2879689-23_part3.jpg",
+        "https://img.komiku.org/uploads2/2879689-23_part4.jpg",
+        "https://img.komiku.org/uploads2/2879689-24_part1.jpg",
+        "https://img.komiku.org/uploads2/2879689-24_part2.jpg",
+        "https://img.komiku.org/uploads2/2879689-24_part3.jpg",
+        "https://img.komiku.org/uploads2/2879689-24_part4.jpg",
+        "https://img.komiku.org/uploads2/2879689-25_part1.jpg",
+        "https://img.komiku.org/uploads2/2879689-25_part2.jpg",
+        "https://img.komiku.org/uploads2/2879689-25_part3.jpg",
+        "https://img.komiku.org/uploads2/2879689-26_part1.jpg",
+        "https://img.komiku.org/uploads2/2879689-26_part2.jpg",
+        "https://img.komiku.org/uploads2/2879689-27_part1.jpg",
+        "https://img.komiku.org/uploads2/2879689-27_part2.jpg",
+        "https://img.komiku.org/uploads2/2879689-27_part3.jpg",
+        "https://img.komiku.org/uploads2/2879689-28.jpg"
+      ]
     },
     {
-      "slug": "regressing-as-the-reincarnated-bastard-of-the-sword-clan-chapter-4",
-      "number": "4",
-      "date": "28/11/2024",
+      "slug": "regressing-as-the-reincarnated-bastard-of-the-sword-clan-chapter-04",
+      "number": "04",
+      "date": "08/01/2025",
       "chapter_id": 0,
-      "page_count": 0,
-      "pages": [],
-      "shinigami_chapter_id": "56bd4f5a-f77f-4cc4-ae0b-cf03ab110e98"
+      "page_count": 112,
+      "pages": [
+        "https://img.komiku.org/uploads2/2879688-1.jpg",
+        "https://img.komiku.org/uploads2/2879688-2_part1.jpg",
+        "https://img.komiku.org/uploads2/2879688-2_part2.jpg",
+        "https://img.komiku.org/uploads2/2879688-2_part3.jpg",
+        "https://img.komiku.org/uploads2/2879688-2_part4.jpg",
+        "https://img.komiku.org/uploads2/2879688-3_part1.jpg",
+        "https://img.komiku.org/uploads2/2879688-3_part2.jpg",
+        "https://img.komiku.org/uploads2/2879688-3_part3.jpg",
+        "https://img.komiku.org/uploads2/2879688-3_part4.jpg",
+        "https://img.komiku.org/uploads2/2879688-4_part1.jpg",
+        "https://img.komiku.org/uploads2/2879688-4_part2.jpg",
+        "https://img.komiku.org/uploads2/2879688-4_part3.jpg",
+        "https://img.komiku.org/uploads2/2879688-4_part4.jpg",
+        "https://img.komiku.org/uploads2/2879688-5_part1.jpg",
+        "https://img.komiku.org/uploads2/2879688-5_part2.jpg",
+        "https://img.komiku.org/uploads2/2879688-5_part3.jpg",
+        "https://img.komiku.org/uploads2/2879688-5_part4.jpg",
+        "https://img.komiku.org/uploads2/2879688-6_part1.jpg",
+        "https://img.komiku.org/uploads2/2879688-6_part2.jpg",
+        "https://img.komiku.org/uploads2/2879688-6_part3.jpg",
+        "https://img.komiku.org/uploads2/2879688-7_part1.jpg",
+        "https://img.komiku.org/uploads2/2879688-7_part2.jpg",
+        "https://img.komiku.org/uploads2/2879688-7_part3.jpg",
+        "https://img.komiku.org/uploads2/2879688-7_part4.jpg",
+        "https://img.komiku.org/uploads2/2879688-8_part1.jpg",
+        "https://img.komiku.org/uploads2/2879688-8_part2.jpg",
+        "https://img.komiku.org/uploads2/2879688-8_part3.jpg",
+        "https://img.komiku.org/uploads2/2879688-8_part4.jpg",
+        "https://img.komiku.org/uploads2/2879688-9_part1.jpg",
+        "https://img.komiku.org/uploads2/2879688-9_part2.jpg",
+        "https://img.komiku.org/uploads2/2879688-9_part3.jpg",
+        "https://img.komiku.org/uploads2/2879688-9_part4.jpg",
+        "https://img.komiku.org/uploads2/2879688-10_part1.jpg",
+        "https://img.komiku.org/uploads2/2879688-10_part2.jpg",
+        "https://img.komiku.org/uploads2/2879688-10_part3.jpg",
+        "https://img.komiku.org/uploads2/2879688-10_part4.jpg",
+        "https://img.komiku.org/uploads2/2879688-11_part1.jpg",
+        "https://img.komiku.org/uploads2/2879688-11_part2.jpg",
+        "https://img.komiku.org/uploads2/2879688-11_part3.jpg",
+        "https://img.komiku.org/uploads2/2879688-11_part4.jpg",
+        "https://img.komiku.org/uploads2/2879688-12_part1.jpg",
+        "https://img.komiku.org/uploads2/2879688-12_part2.jpg",
+        "https://img.komiku.org/uploads2/2879688-12_part3.jpg",
+        "https://img.komiku.org/uploads2/2879688-12_part4.jpg",
+        "https://img.komiku.org/uploads2/2879688-13_part1.jpg",
+        "https://img.komiku.org/uploads2/2879688-13_part2.jpg",
+        "https://img.komiku.org/uploads2/2879688-13_part3.jpg",
+        "https://img.komiku.org/uploads2/2879688-13_part4.jpg",
+        "https://img.komiku.org/uploads2/2879688-14_part1.jpg",
+        "https://img.komiku.org/uploads2/2879688-14_part2.jpg",
+        "https://img.komiku.org/uploads2/2879688-14_part3.jpg",
+        "https://img.komiku.org/uploads2/2879688-14_part4.jpg",
+        "https://img.komiku.org/uploads2/2879688-15_part1.jpg",
+        "https://img.komiku.org/uploads2/2879688-15_part2.jpg",
+        "https://img.komiku.org/uploads2/2879688-15_part3.jpg",
+        "https://img.komiku.org/uploads2/2879688-15_part4.jpg",
+        "https://img.komiku.org/uploads2/2879688-16_part1.jpg",
+        "https://img.komiku.org/uploads2/2879688-16_part2.jpg",
+        "https://img.komiku.org/uploads2/2879688-16_part3.jpg",
+        "https://img.komiku.org/uploads2/2879688-16_part4.jpg",
+        "https://img.komiku.org/uploads2/2879688-17_part1.jpg",
+        "https://img.komiku.org/uploads2/2879688-17_part2.jpg",
+        "https://img.komiku.org/uploads2/2879688-17_part3.jpg",
+        "https://img.komiku.org/uploads2/2879688-17_part4.jpg",
+        "https://img.komiku.org/uploads2/2879688-18_part1.jpg",
+        "https://img.komiku.org/uploads2/2879688-18_part2.jpg",
+        "https://img.komiku.org/uploads2/2879688-18_part3.jpg",
+        "https://img.komiku.org/uploads2/2879688-18_part4.jpg",
+        "https://img.komiku.org/uploads2/2879688-19_part1.jpg",
+        "https://img.komiku.org/uploads2/2879688-19_part2.jpg",
+        "https://img.komiku.org/uploads2/2879688-19_part3.jpg",
+        "https://img.komiku.org/uploads2/2879688-19_part4.jpg",
+        "https://img.komiku.org/uploads2/2879688-20_part1.jpg",
+        "https://img.komiku.org/uploads2/2879688-20_part2.jpg",
+        "https://img.komiku.org/uploads2/2879688-20_part3.jpg",
+        "https://img.komiku.org/uploads2/2879688-20_part4.jpg",
+        "https://img.komiku.org/uploads2/2879688-21_part1.jpg",
+        "https://img.komiku.org/uploads2/2879688-21_part2.jpg",
+        "https://img.komiku.org/uploads2/2879688-21_part3.jpg",
+        "https://img.komiku.org/uploads2/2879688-21_part4.jpg",
+        "https://img.komiku.org/uploads2/2879688-22_part1.jpg",
+        "https://img.komiku.org/uploads2/2879688-22_part2.jpg",
+        "https://img.komiku.org/uploads2/2879688-22_part3.jpg",
+        "https://img.komiku.org/uploads2/2879688-22_part4.jpg",
+        "https://img.komiku.org/uploads2/2879688-23_part1.jpg",
+        "https://img.komiku.org/uploads2/2879688-23_part2.jpg",
+        "https://img.komiku.org/uploads2/2879688-23_part3.jpg",
+        "https://img.komiku.org/uploads2/2879688-23_part4.jpg",
+        "https://img.komiku.org/uploads2/2879688-24_part1.jpg",
+        "https://img.komiku.org/uploads2/2879688-24_part2.jpg",
+        "https://img.komiku.org/uploads2/2879688-24_part3.jpg",
+        "https://img.komiku.org/uploads2/2879688-24_part4.jpg",
+        "https://img.komiku.org/uploads2/2879688-25_part1.jpg",
+        "https://img.komiku.org/uploads2/2879688-25_part2.jpg",
+        "https://img.komiku.org/uploads2/2879688-25_part3.jpg",
+        "https://img.komiku.org/uploads2/2879688-25_part4.jpg",
+        "https://img.komiku.org/uploads2/2879688-26_part1.jpg",
+        "https://img.komiku.org/uploads2/2879688-26_part2.jpg",
+        "https://img.komiku.org/uploads2/2879688-26_part3.jpg",
+        "https://img.komiku.org/uploads2/2879688-26_part4.jpg",
+        "https://img.komiku.org/uploads2/2879688-27_part1.jpg",
+        "https://img.komiku.org/uploads2/2879688-27_part2.jpg",
+        "https://img.komiku.org/uploads2/2879688-27_part3.jpg",
+        "https://img.komiku.org/uploads2/2879688-27_part4.jpg",
+        "https://img.komiku.org/uploads2/2879688-28_part1.jpg",
+        "https://img.komiku.org/uploads2/2879688-28_part2.jpg",
+        "https://img.komiku.org/uploads2/2879688-29_part1.jpg",
+        "https://img.komiku.org/uploads2/2879688-29_part2.jpg",
+        "https://img.komiku.org/uploads2/2879688-30_part1.jpg",
+        "https://img.komiku.org/uploads2/2879688-30_part2.jpg",
+        "https://img.komiku.org/uploads2/2879688-30_part3.jpg",
+        "https://img.komiku.org/uploads2/2879688-31.jpg"
+      ]
     },
     {
-      "slug": "regressing-as-the-reincarnated-bastard-of-the-sword-clan-chapter-5",
-      "number": "5",
-      "date": "28/11/2024",
+      "slug": "regressing-as-the-reincarnated-bastard-of-the-sword-clan-chapter-05",
+      "number": "05",
+      "date": "08/01/2025",
       "chapter_id": 0,
-      "page_count": 0,
-      "pages": [],
-      "shinigami_chapter_id": "db30e07c-09bb-4390-aa90-e46ee18ba377"
+      "page_count": 86,
+      "pages": [
+        "https://img.komiku.org/uploads2/2879687-1.jpg",
+        "https://img.komiku.org/uploads2/2879687-2_part1.jpg",
+        "https://img.komiku.org/uploads2/2879687-2_part2.jpg",
+        "https://img.komiku.org/uploads2/2879687-2_part3.jpg",
+        "https://img.komiku.org/uploads2/2879687-2_part4.jpg",
+        "https://img.komiku.org/uploads2/2879687-2_part5.jpg",
+        "https://img.komiku.org/uploads2/2879687-3_part1.jpg",
+        "https://img.komiku.org/uploads2/2879687-3_part2.jpg",
+        "https://img.komiku.org/uploads2/2879687-3_part3.jpg",
+        "https://img.komiku.org/uploads2/2879687-3_part4.jpg",
+        "https://img.komiku.org/uploads2/2879687-4_part1.jpg",
+        "https://img.komiku.org/uploads2/2879687-4_part2.jpg",
+        "https://img.komiku.org/uploads2/2879687-4_part3.jpg",
+        "https://img.komiku.org/uploads2/2879687-4_part4.jpg",
+        "https://img.komiku.org/uploads2/2879687-5_part1.jpg",
+        "https://img.komiku.org/uploads2/2879687-5_part2.jpg",
+        "https://img.komiku.org/uploads2/2879687-5_part3.jpg",
+        "https://img.komiku.org/uploads2/2879687-5_part4.jpg",
+        "https://img.komiku.org/uploads2/2879687-6_part1.jpg",
+        "https://img.komiku.org/uploads2/2879687-6_part2.jpg",
+        "https://img.komiku.org/uploads2/2879687-6_part3.jpg",
+        "https://img.komiku.org/uploads2/2879687-6_part4.jpg",
+        "https://img.komiku.org/uploads2/2879687-7_part1.jpg",
+        "https://img.komiku.org/uploads2/2879687-7_part2.jpg",
+        "https://img.komiku.org/uploads2/2879687-7_part3.jpg",
+        "https://img.komiku.org/uploads2/2879687-7_part4.jpg",
+        "https://img.komiku.org/uploads2/2879687-8_part1.jpg",
+        "https://img.komiku.org/uploads2/2879687-8_part2.jpg",
+        "https://img.komiku.org/uploads2/2879687-8_part3.jpg",
+        "https://img.komiku.org/uploads2/2879687-8_part4.jpg",
+        "https://img.komiku.org/uploads2/2879687-9_part1.jpg",
+        "https://img.komiku.org/uploads2/2879687-9_part2.jpg",
+        "https://img.komiku.org/uploads2/2879687-9_part3.jpg",
+        "https://img.komiku.org/uploads2/2879687-9_part4.jpg",
+        "https://img.komiku.org/uploads2/2879687-10_part1.jpg",
+        "https://img.komiku.org/uploads2/2879687-10_part2.jpg",
+        "https://img.komiku.org/uploads2/2879687-10_part3.jpg",
+        "https://img.komiku.org/uploads2/2879687-10_part4.jpg",
+        "https://img.komiku.org/uploads2/2879687-11_part1.jpg",
+        "https://img.komiku.org/uploads2/2879687-11_part2.jpg",
+        "https://img.komiku.org/uploads2/2879687-11_part3.jpg",
+        "https://img.komiku.org/uploads2/2879687-11_part4.jpg",
+        "https://img.komiku.org/uploads2/2879687-12_part1.jpg",
+        "https://img.komiku.org/uploads2/2879687-12_part2.jpg",
+        "https://img.komiku.org/uploads2/2879687-12_part3.jpg",
+        "https://img.komiku.org/uploads2/2879687-12_part4.jpg",
+        "https://img.komiku.org/uploads2/2879687-13_part1.jpg",
+        "https://img.komiku.org/uploads2/2879687-13_part2.jpg",
+        "https://img.komiku.org/uploads2/2879687-13_part3.jpg",
+        "https://img.komiku.org/uploads2/2879687-13_part4.jpg",
+        "https://img.komiku.org/uploads2/2879687-14_part1.jpg",
+        "https://img.komiku.org/uploads2/2879687-14_part2.jpg",
+        "https://img.komiku.org/uploads2/2879687-14_part3.jpg",
+        "https://img.komiku.org/uploads2/2879687-14_part4.jpg",
+        "https://img.komiku.org/uploads2/2879687-15_part1.jpg",
+        "https://img.komiku.org/uploads2/2879687-15_part2.jpg",
+        "https://img.komiku.org/uploads2/2879687-15_part3.jpg",
+        "https://img.komiku.org/uploads2/2879687-15_part4.jpg",
+        "https://img.komiku.org/uploads2/2879687-16_part1.jpg",
+        "https://img.komiku.org/uploads2/2879687-16_part2.jpg",
+        "https://img.komiku.org/uploads2/2879687-16_part3.jpg",
+        "https://img.komiku.org/uploads2/2879687-16_part4.jpg",
+        "https://img.komiku.org/uploads2/2879687-17_part1.jpg",
+        "https://img.komiku.org/uploads2/2879687-17_part2.jpg",
+        "https://img.komiku.org/uploads2/2879687-17_part3.jpg",
+        "https://img.komiku.org/uploads2/2879687-17_part4.jpg",
+        "https://img.komiku.org/uploads2/2879687-18_part1.jpg",
+        "https://img.komiku.org/uploads2/2879687-18_part2.jpg",
+        "https://img.komiku.org/uploads2/2879687-18_part3.jpg",
+        "https://img.komiku.org/uploads2/2879687-18_part4.jpg",
+        "https://img.komiku.org/uploads2/2879687-19_part1.jpg",
+        "https://img.komiku.org/uploads2/2879687-19_part2.jpg",
+        "https://img.komiku.org/uploads2/2879687-19_part3.jpg",
+        "https://img.komiku.org/uploads2/2879687-19_part4.jpg",
+        "https://img.komiku.org/uploads2/2879687-20_part1.jpg",
+        "https://img.komiku.org/uploads2/2879687-20_part2.jpg",
+        "https://img.komiku.org/uploads2/2879687-20_part3.jpg",
+        "https://img.komiku.org/uploads2/2879687-20_part4.jpg",
+        "https://img.komiku.org/uploads2/2879687-21_part1.jpg",
+        "https://img.komiku.org/uploads2/2879687-21_part2.jpg",
+        "https://img.komiku.org/uploads2/2879687-22_part1.jpg",
+        "https://img.komiku.org/uploads2/2879687-22_part2.jpg",
+        "https://img.komiku.org/uploads2/2879687-23_part1.jpg",
+        "https://img.komiku.org/uploads2/2879687-23_part2.jpg",
+        "https://img.komiku.org/uploads2/2879687-23_part3.jpg",
+        "https://img.komiku.org/uploads2/2879687-24.jpg"
+      ]
     },
     {
-      "slug": "regressing-as-the-reincarnated-bastard-of-the-sword-clan-chapter-6",
-      "number": "6",
-      "date": "28/11/2024",
+      "slug": "regressing-as-the-reincarnated-bastard-of-the-sword-clan-chapter-06",
+      "number": "06",
+      "date": "08/01/2025",
       "chapter_id": 0,
-      "page_count": 0,
-      "pages": [],
-      "shinigami_chapter_id": "b2914ed0-358b-42c2-9baf-05e07517a397"
+      "page_count": 107,
+      "pages": [
+        "https://img.komiku.org/uploads2/2879686-1.jpg",
+        "https://img.komiku.org/uploads2/2879686-2_part1.jpg",
+        "https://img.komiku.org/uploads2/2879686-2_part2.jpg",
+        "https://img.komiku.org/uploads2/2879686-2_part3.jpg",
+        "https://img.komiku.org/uploads2/2879686-2_part4.jpg",
+        "https://img.komiku.org/uploads2/2879686-3_part1.jpg",
+        "https://img.komiku.org/uploads2/2879686-3_part2.jpg",
+        "https://img.komiku.org/uploads2/2879686-3_part3.jpg",
+        "https://img.komiku.org/uploads2/2879686-3_part4.jpg",
+        "https://img.komiku.org/uploads2/2879686-4_part1.jpg",
+        "https://img.komiku.org/uploads2/2879686-4_part2.jpg",
+        "https://img.komiku.org/uploads2/2879686-4_part3.jpg",
+        "https://img.komiku.org/uploads2/2879686-4_part4.jpg",
+        "https://img.komiku.org/uploads2/2879686-5_part1.jpg",
+        "https://img.komiku.org/uploads2/2879686-5_part2.jpg",
+        "https://img.komiku.org/uploads2/2879686-5_part3.jpg",
+        "https://img.komiku.org/uploads2/2879686-5_part4.jpg",
+        "https://img.komiku.org/uploads2/2879686-6_part1.jpg",
+        "https://img.komiku.org/uploads2/2879686-6_part2.jpg",
+        "https://img.komiku.org/uploads2/2879686-6_part3.jpg",
+        "https://img.komiku.org/uploads2/2879686-6_part4.jpg",
+        "https://img.komiku.org/uploads2/2879686-7_part1.jpg",
+        "https://img.komiku.org/uploads2/2879686-7_part2.jpg",
+        "https://img.komiku.org/uploads2/2879686-7_part3.jpg",
+        "https://img.komiku.org/uploads2/2879686-7_part4.jpg",
+        "https://img.komiku.org/uploads2/2879686-8_part1.jpg",
+        "https://img.komiku.org/uploads2/2879686-8_part2.jpg",
+        "https://img.komiku.org/uploads2/2879686-8_part3.jpg",
+        "https://img.komiku.org/uploads2/2879686-8_part4.jpg",
+        "https://img.komiku.org/uploads2/2879686-9_part1.jpg",
+        "https://img.komiku.org/uploads2/2879686-9_part2.jpg",
+        "https://img.komiku.org/uploads2/2879686-9_part3.jpg",
+        "https://img.komiku.org/uploads2/2879686-9_part4.jpg",
+        "https://img.komiku.org/uploads2/2879686-10_part1.jpg",
+        "https://img.komiku.org/uploads2/2879686-10_part2.jpg",
+        "https://img.komiku.org/uploads2/2879686-10_part3.jpg",
+        "https://img.komiku.org/uploads2/2879686-10_part4.jpg",
+        "https://img.komiku.org/uploads2/2879686-11_part1.jpg",
+        "https://img.komiku.org/uploads2/2879686-11_part2.jpg",
+        "https://img.komiku.org/uploads2/2879686-11_part3.jpg",
+        "https://img.komiku.org/uploads2/2879686-11_part4.jpg",
+        "https://img.komiku.org/uploads2/2879686-12_part1.jpg",
+        "https://img.komiku.org/uploads2/2879686-12_part2.jpg",
+        "https://img.komiku.org/uploads2/2879686-12_part3.jpg",
+        "https://img.komiku.org/uploads2/2879686-12_part4.jpg",
+        "https://img.komiku.org/uploads2/2879686-13_part1.jpg",
+        "https://img.komiku.org/uploads2/2879686-13_part2.jpg",
+        "https://img.komiku.org/uploads2/2879686-13_part3.jpg",
+        "https://img.komiku.org/uploads2/2879686-13_part4.jpg",
+        "https://img.komiku.org/uploads2/2879686-14_part1.jpg",
+        "https://img.komiku.org/uploads2/2879686-14_part2.jpg",
+        "https://img.komiku.org/uploads2/2879686-14_part3.jpg",
+        "https://img.komiku.org/uploads2/2879686-14_part4.jpg",
+        "https://img.komiku.org/uploads2/2879686-15_part1.jpg",
+        "https://img.komiku.org/uploads2/2879686-15_part2.jpg",
+        "https://img.komiku.org/uploads2/2879686-15_part3.jpg",
+        "https://img.komiku.org/uploads2/2879686-15_part4.jpg",
+        "https://img.komiku.org/uploads2/2879686-16_part1.jpg",
+        "https://img.komiku.org/uploads2/2879686-16_part2.jpg",
+        "https://img.komiku.org/uploads2/2879686-16_part3.jpg",
+        "https://img.komiku.org/uploads2/2879686-16_part4.jpg",
+        "https://img.komiku.org/uploads2/2879686-17_part1.jpg",
+        "https://img.komiku.org/uploads2/2879686-17_part2.jpg",
+        "https://img.komiku.org/uploads2/2879686-17_part3.jpg",
+        "https://img.komiku.org/uploads2/2879686-17_part4.jpg",
+        "https://img.komiku.org/uploads2/2879686-18_part1.jpg",
+        "https://img.komiku.org/uploads2/2879686-18_part2.jpg",
+        "https://img.komiku.org/uploads2/2879686-18_part3.jpg",
+        "https://img.komiku.org/uploads2/2879686-18_part4.jpg",
+        "https://img.komiku.org/uploads2/2879686-19_part1.jpg",
+        "https://img.komiku.org/uploads2/2879686-19_part2.jpg",
+        "https://img.komiku.org/uploads2/2879686-19_part3.jpg",
+        "https://img.komiku.org/uploads2/2879686-19_part4.jpg",
+        "https://img.komiku.org/uploads2/2879686-20_part1.jpg",
+        "https://img.komiku.org/uploads2/2879686-20_part2.jpg",
+        "https://img.komiku.org/uploads2/2879686-20_part3.jpg",
+        "https://img.komiku.org/uploads2/2879686-20_part4.jpg",
+        "https://img.komiku.org/uploads2/2879686-21_part1.jpg",
+        "https://img.komiku.org/uploads2/2879686-21_part2.jpg",
+        "https://img.komiku.org/uploads2/2879686-21_part3.jpg",
+        "https://img.komiku.org/uploads2/2879686-21_part4.jpg",
+        "https://img.komiku.org/uploads2/2879686-22_part1.jpg",
+        "https://img.komiku.org/uploads2/2879686-22_part2.jpg",
+        "https://img.komiku.org/uploads2/2879686-22_part3.jpg",
+        "https://img.komiku.org/uploads2/2879686-22_part4.jpg",
+        "https://img.komiku.org/uploads2/2879686-23_part1.jpg",
+        "https://img.komiku.org/uploads2/2879686-23_part2.jpg",
+        "https://img.komiku.org/uploads2/2879686-23_part3.jpg",
+        "https://img.komiku.org/uploads2/2879686-23_part4.jpg",
+        "https://img.komiku.org/uploads2/2879686-24_part1.jpg",
+        "https://img.komiku.org/uploads2/2879686-24_part2.jpg",
+        "https://img.komiku.org/uploads2/2879686-24_part3.jpg",
+        "https://img.komiku.org/uploads2/2879686-24_part4.jpg",
+        "https://img.komiku.org/uploads2/2879686-25_part1.jpg",
+        "https://img.komiku.org/uploads2/2879686-25_part2.jpg",
+        "https://img.komiku.org/uploads2/2879686-25_part3.jpg",
+        "https://img.komiku.org/uploads2/2879686-25_part4.jpg",
+        "https://img.komiku.org/uploads2/2879686-26_part1.jpg",
+        "https://img.komiku.org/uploads2/2879686-26_part2.jpg",
+        "https://img.komiku.org/uploads2/2879686-26_part3.jpg",
+        "https://img.komiku.org/uploads2/2879686-26_part4.jpg",
+        "https://img.komiku.org/uploads2/2879686-27_part1.jpg",
+        "https://img.komiku.org/uploads2/2879686-27_part2.jpg",
+        "https://img.komiku.org/uploads2/2879686-28_part1.jpg",
+        "https://img.komiku.org/uploads2/2879686-28_part2.jpg",
+        "https://img.komiku.org/uploads2/2879686-28_part3.jpg",
+        "https://img.komiku.org/uploads2/2879686-29.jpg"
+      ]
     },
     {
-      "slug": "regressing-as-the-reincarnated-bastard-of-the-sword-clan-chapter-7",
-      "number": "7",
-      "date": "28/11/2024",
+      "slug": "regressing-as-the-reincarnated-bastard-of-the-sword-clan-chapter-07",
+      "number": "07",
+      "date": "08/01/2025",
       "chapter_id": 0,
-      "page_count": 0,
-      "pages": [],
-      "shinigami_chapter_id": "efc4f425-81ec-4b26-80f9-4eb246f6e3bb"
+      "page_count": 87,
+      "pages": [
+        "https://img.komiku.org/uploads2/2879685-1.jpg",
+        "https://img.komiku.org/uploads2/2879685-2_part1.jpg",
+        "https://img.komiku.org/uploads2/2879685-2_part2.jpg",
+        "https://img.komiku.org/uploads2/2879685-2_part3.jpg",
+        "https://img.komiku.org/uploads2/2879685-2_part4.jpg",
+        "https://img.komiku.org/uploads2/2879685-3_part1.jpg",
+        "https://img.komiku.org/uploads2/2879685-3_part2.jpg",
+        "https://img.komiku.org/uploads2/2879685-3_part3.jpg",
+        "https://img.komiku.org/uploads2/2879685-3_part4.jpg",
+        "https://img.komiku.org/uploads2/2879685-4_part1.jpg",
+        "https://img.komiku.org/uploads2/2879685-4_part2.jpg",
+        "https://img.komiku.org/uploads2/2879685-4_part3.jpg",
+        "https://img.komiku.org/uploads2/2879685-4_part4.jpg",
+        "https://img.komiku.org/uploads2/2879685-5_part1.jpg",
+        "https://img.komiku.org/uploads2/2879685-5_part2.jpg",
+        "https://img.komiku.org/uploads2/2879685-5_part3.jpg",
+        "https://img.komiku.org/uploads2/2879685-5_part4.jpg",
+        "https://img.komiku.org/uploads2/2879685-6_part1.jpg",
+        "https://img.komiku.org/uploads2/2879685-6_part2.jpg",
+        "https://img.komiku.org/uploads2/2879685-6_part3.jpg",
+        "https://img.komiku.org/uploads2/2879685-6_part4.jpg",
+        "https://img.komiku.org/uploads2/2879685-7_part1.jpg",
+        "https://img.komiku.org/uploads2/2879685-7_part2.jpg",
+        "https://img.komiku.org/uploads2/2879685-7_part3.jpg",
+        "https://img.komiku.org/uploads2/2879685-7_part4.jpg",
+        "https://img.komiku.org/uploads2/2879685-8_part1.jpg",
+        "https://img.komiku.org/uploads2/2879685-8_part2.jpg",
+        "https://img.komiku.org/uploads2/2879685-8_part3.jpg",
+        "https://img.komiku.org/uploads2/2879685-8_part4.jpg",
+        "https://img.komiku.org/uploads2/2879685-9_part1.jpg",
+        "https://img.komiku.org/uploads2/2879685-9_part2.jpg",
+        "https://img.komiku.org/uploads2/2879685-9_part3.jpg",
+        "https://img.komiku.org/uploads2/2879685-9_part4.jpg",
+        "https://img.komiku.org/uploads2/2879685-10_part1.jpg",
+        "https://img.komiku.org/uploads2/2879685-10_part2.jpg",
+        "https://img.komiku.org/uploads2/2879685-10_part3.jpg",
+        "https://img.komiku.org/uploads2/2879685-10_part4.jpg",
+        "https://img.komiku.org/uploads2/2879685-11_part1.jpg",
+        "https://img.komiku.org/uploads2/2879685-11_part2.jpg",
+        "https://img.komiku.org/uploads2/2879685-11_part3.jpg",
+        "https://img.komiku.org/uploads2/2879685-11_part4.jpg",
+        "https://img.komiku.org/uploads2/2879685-12_part1.jpg",
+        "https://img.komiku.org/uploads2/2879685-12_part2.jpg",
+        "https://img.komiku.org/uploads2/2879685-12_part3.jpg",
+        "https://img.komiku.org/uploads2/2879685-12_part4.jpg",
+        "https://img.komiku.org/uploads2/2879685-13_part1.jpg",
+        "https://img.komiku.org/uploads2/2879685-13_part2.jpg",
+        "https://img.komiku.org/uploads2/2879685-13_part3.jpg",
+        "https://img.komiku.org/uploads2/2879685-13_part4.jpg",
+        "https://img.komiku.org/uploads2/2879685-14_part1.jpg",
+        "https://img.komiku.org/uploads2/2879685-14_part2.jpg",
+        "https://img.komiku.org/uploads2/2879685-14_part3.jpg",
+        "https://img.komiku.org/uploads2/2879685-14_part4.jpg",
+        "https://img.komiku.org/uploads2/2879685-15_part1.jpg",
+        "https://img.komiku.org/uploads2/2879685-15_part2.jpg",
+        "https://img.komiku.org/uploads2/2879685-15_part3.jpg",
+        "https://img.komiku.org/uploads2/2879685-15_part4.jpg",
+        "https://img.komiku.org/uploads2/2879685-16_part1.jpg",
+        "https://img.komiku.org/uploads2/2879685-16_part2.jpg",
+        "https://img.komiku.org/uploads2/2879685-16_part3.jpg",
+        "https://img.komiku.org/uploads2/2879685-16_part4.jpg",
+        "https://img.komiku.org/uploads2/2879685-17_part1.jpg",
+        "https://img.komiku.org/uploads2/2879685-17_part2.jpg",
+        "https://img.komiku.org/uploads2/2879685-17_part3.jpg",
+        "https://img.komiku.org/uploads2/2879685-17_part4.jpg",
+        "https://img.komiku.org/uploads2/2879685-18_part1.jpg",
+        "https://img.komiku.org/uploads2/2879685-18_part2.jpg",
+        "https://img.komiku.org/uploads2/2879685-18_part3.jpg",
+        "https://img.komiku.org/uploads2/2879685-18_part4.jpg",
+        "https://img.komiku.org/uploads2/2879685-19_part1.jpg",
+        "https://img.komiku.org/uploads2/2879685-19_part2.jpg",
+        "https://img.komiku.org/uploads2/2879685-19_part3.jpg",
+        "https://img.komiku.org/uploads2/2879685-19_part4.jpg",
+        "https://img.komiku.org/uploads2/2879685-20_part1.jpg",
+        "https://img.komiku.org/uploads2/2879685-20_part2.jpg",
+        "https://img.komiku.org/uploads2/2879685-20_part3.jpg",
+        "https://img.komiku.org/uploads2/2879685-20_part4.jpg",
+        "https://img.komiku.org/uploads2/2879685-21_part1.jpg",
+        "https://img.komiku.org/uploads2/2879685-21_part2.jpg",
+        "https://img.komiku.org/uploads2/2879685-21_part3.jpg",
+        "https://img.komiku.org/uploads2/2879685-21_part4.jpg",
+        "https://img.komiku.org/uploads2/2879685-22_part1.jpg",
+        "https://img.komiku.org/uploads2/2879685-22_part2.jpg",
+        "https://img.komiku.org/uploads2/2879685-23_part1.jpg",
+        "https://img.komiku.org/uploads2/2879685-23_part2.jpg",
+        "https://img.komiku.org/uploads2/2879685-23_part3.jpg",
+        "https://img.komiku.org/uploads2/2879685-24.jpg"
+      ]
     },
     {
-      "slug": "regressing-as-the-reincarnated-bastard-of-the-sword-clan-chapter-8",
-      "number": "8",
-      "date": "28/11/2024",
+      "slug": "regressing-as-the-reincarnated-bastard-of-the-sword-clan-chapter-08",
+      "number": "08",
+      "date": "08/01/2025",
       "chapter_id": 0,
-      "page_count": 0,
-      "pages": [],
-      "shinigami_chapter_id": "0075c401-eec0-4ade-bd1d-1454ca031343"
+      "page_count": 88,
+      "pages": [
+        "https://img.komiku.org/uploads2/2879684-1.jpg",
+        "https://img.komiku.org/uploads2/2879684-2_part1.jpg",
+        "https://img.komiku.org/uploads2/2879684-2_part2.jpg",
+        "https://img.komiku.org/uploads2/2879684-2_part3.jpg",
+        "https://img.komiku.org/uploads2/2879684-2_part4.jpg",
+        "https://img.komiku.org/uploads2/2879684-3_part1.jpg",
+        "https://img.komiku.org/uploads2/2879684-3_part2.jpg",
+        "https://img.komiku.org/uploads2/2879684-3_part3.jpg",
+        "https://img.komiku.org/uploads2/2879684-3_part4.jpg",
+        "https://img.komiku.org/uploads2/2879684-4_part1.jpg",
+        "https://img.komiku.org/uploads2/2879684-4_part2.jpg",
+        "https://img.komiku.org/uploads2/2879684-4_part3.jpg",
+        "https://img.komiku.org/uploads2/2879684-4_part4.jpg",
+        "https://img.komiku.org/uploads2/2879684-5_part1.jpg",
+        "https://img.komiku.org/uploads2/2879684-5_part2.jpg",
+        "https://img.komiku.org/uploads2/2879684-5_part3.jpg",
+        "https://img.komiku.org/uploads2/2879684-5_part4.jpg",
+        "https://img.komiku.org/uploads2/2879684-6_part1.jpg",
+        "https://img.komiku.org/uploads2/2879684-6_part2.jpg",
+        "https://img.komiku.org/uploads2/2879684-6_part3.jpg",
+        "https://img.komiku.org/uploads2/2879684-6_part4.jpg",
+        "https://img.komiku.org/uploads2/2879684-7_part1.jpg",
+        "https://img.komiku.org/uploads2/2879684-7_part2.jpg",
+        "https://img.komiku.org/uploads2/2879684-7_part3.jpg",
+        "https://img.komiku.org/uploads2/2879684-7_part4.jpg",
+        "https://img.komiku.org/uploads2/2879684-8_part1.jpg",
+        "https://img.komiku.org/uploads2/2879684-8_part2.jpg",
+        "https://img.komiku.org/uploads2/2879684-8_part3.jpg",
+        "https://img.komiku.org/uploads2/2879684-8_part4.jpg",
+        "https://img.komiku.org/uploads2/2879684-9_part1.jpg",
+        "https://img.komiku.org/uploads2/2879684-9_part2.jpg",
+        "https://img.komiku.org/uploads2/2879684-9_part3.jpg",
+        "https://img.komiku.org/uploads2/2879684-9_part4.jpg",
+        "https://img.komiku.org/uploads2/2879684-10_part1.jpg",
+        "https://img.komiku.org/uploads2/2879684-10_part2.jpg",
+        "https://img.komiku.org/uploads2/2879684-10_part3.jpg",
+        "https://img.komiku.org/uploads2/2879684-10_part4.jpg",
+        "https://img.komiku.org/uploads2/2879684-11_part1.jpg",
+        "https://img.komiku.org/uploads2/2879684-11_part2.jpg",
+        "https://img.komiku.org/uploads2/2879684-11_part3.jpg",
+        "https://img.komiku.org/uploads2/2879684-11_part4.jpg",
+        "https://img.komiku.org/uploads2/2879684-12_part1.jpg",
+        "https://img.komiku.org/uploads2/2879684-12_part2.jpg",
+        "https://img.komiku.org/uploads2/2879684-12_part3.jpg",
+        "https://img.komiku.org/uploads2/2879684-12_part4.jpg",
+        "https://img.komiku.org/uploads2/2879684-13_part1.jpg",
+        "https://img.komiku.org/uploads2/2879684-13_part2.jpg",
+        "https://img.komiku.org/uploads2/2879684-13_part3.jpg",
+        "https://img.komiku.org/uploads2/2879684-13_part4.jpg",
+        "https://img.komiku.org/uploads2/2879684-14_part1.jpg",
+        "https://img.komiku.org/uploads2/2879684-14_part2.jpg",
+        "https://img.komiku.org/uploads2/2879684-14_part3.jpg",
+        "https://img.komiku.org/uploads2/2879684-14_part4.jpg",
+        "https://img.komiku.org/uploads2/2879684-15_part1.jpg",
+        "https://img.komiku.org/uploads2/2879684-15_part2.jpg",
+        "https://img.komiku.org/uploads2/2879684-15_part3.jpg",
+        "https://img.komiku.org/uploads2/2879684-15_part4.jpg",
+        "https://img.komiku.org/uploads2/2879684-16_part1.jpg",
+        "https://img.komiku.org/uploads2/2879684-16_part2.jpg",
+        "https://img.komiku.org/uploads2/2879684-16_part3.jpg",
+        "https://img.komiku.org/uploads2/2879684-16_part4.jpg",
+        "https://img.komiku.org/uploads2/2879684-17_part1.jpg",
+        "https://img.komiku.org/uploads2/2879684-17_part2.jpg",
+        "https://img.komiku.org/uploads2/2879684-17_part3.jpg",
+        "https://img.komiku.org/uploads2/2879684-17_part4.jpg",
+        "https://img.komiku.org/uploads2/2879684-18_part1.jpg",
+        "https://img.komiku.org/uploads2/2879684-18_part2.jpg",
+        "https://img.komiku.org/uploads2/2879684-18_part3.jpg",
+        "https://img.komiku.org/uploads2/2879684-18_part4.jpg",
+        "https://img.komiku.org/uploads2/2879684-19_part1.jpg",
+        "https://img.komiku.org/uploads2/2879684-19_part2.jpg",
+        "https://img.komiku.org/uploads2/2879684-19_part3.jpg",
+        "https://img.komiku.org/uploads2/2879684-19_part4.jpg",
+        "https://img.komiku.org/uploads2/2879684-20_part1.jpg",
+        "https://img.komiku.org/uploads2/2879684-20_part2.jpg",
+        "https://img.komiku.org/uploads2/2879684-20_part3.jpg",
+        "https://img.komiku.org/uploads2/2879684-20_part4.jpg",
+        "https://img.komiku.org/uploads2/2879684-21_part1.jpg",
+        "https://img.komiku.org/uploads2/2879684-21_part2.jpg",
+        "https://img.komiku.org/uploads2/2879684-21_part3.jpg",
+        "https://img.komiku.org/uploads2/2879684-21_part4.jpg",
+        "https://img.komiku.org/uploads2/2879684-22.jpg",
+        "https://img.komiku.org/uploads2/2879684-23_part1.jpg",
+        "https://img.komiku.org/uploads2/2879684-23_part2.jpg",
+        "https://img.komiku.org/uploads2/2879684-24_part1.jpg",
+        "https://img.komiku.org/uploads2/2879684-24_part2.jpg",
+        "https://img.komiku.org/uploads2/2879684-24_part3.jpg",
+        "https://img.komiku.org/uploads2/2879684-25.jpg"
+      ]
     },
     {
-      "slug": "regressing-as-the-reincarnated-bastard-of-the-sword-clan-chapter-9",
-      "number": "9",
-      "date": "28/11/2024",
+      "slug": "regressing-as-the-reincarnated-bastard-of-the-sword-clan-chapter-09",
+      "number": "09",
+      "date": "08/01/2025",
       "chapter_id": 0,
-      "page_count": 0,
-      "pages": [],
-      "shinigami_chapter_id": "2178bc3d-cf54-4a44-9883-4b5b83309e2c"
+      "page_count": 94,
+      "pages": [
+        "https://img.komiku.org/uploads2/2879683-1.jpg",
+        "https://img.komiku.org/uploads2/2879683-2_part1.jpg",
+        "https://img.komiku.org/uploads2/2879683-2_part2.jpg",
+        "https://img.komiku.org/uploads2/2879683-2_part3.jpg",
+        "https://img.komiku.org/uploads2/2879683-2_part4.jpg",
+        "https://img.komiku.org/uploads2/2879683-3_part1.jpg",
+        "https://img.komiku.org/uploads2/2879683-3_part2.jpg",
+        "https://img.komiku.org/uploads2/2879683-3_part3.jpg",
+        "https://img.komiku.org/uploads2/2879683-3_part4.jpg",
+        "https://img.komiku.org/uploads2/2879683-4_part1.jpg",
+        "https://img.komiku.org/uploads2/2879683-4_part2.jpg",
+        "https://img.komiku.org/uploads2/2879683-4_part3.jpg",
+        "https://img.komiku.org/uploads2/2879683-4_part4.jpg",
+        "https://img.komiku.org/uploads2/2879683-5_part1.jpg",
+        "https://img.komiku.org/uploads2/2879683-5_part2.jpg",
+        "https://img.komiku.org/uploads2/2879683-5_part3.jpg",
+        "https://img.komiku.org/uploads2/2879683-5_part4.jpg",
+        "https://img.komiku.org/uploads2/2879683-6_part1.jpg",
+        "https://img.komiku.org/uploads2/2879683-6_part2.jpg",
+        "https://img.komiku.org/uploads2/2879683-6_part3.jpg",
+        "https://img.komiku.org/uploads2/2879683-6_part4.jpg",
+        "https://img.komiku.org/uploads2/2879683-7_part1.jpg",
+        "https://img.komiku.org/uploads2/2879683-7_part2.jpg",
+        "https://img.komiku.org/uploads2/2879683-7_part3.jpg",
+        "https://img.komiku.org/uploads2/2879683-7_part4.jpg",
+        "https://img.komiku.org/uploads2/2879683-8_part1.jpg",
+        "https://img.komiku.org/uploads2/2879683-8_part2.jpg",
+        "https://img.komiku.org/uploads2/2879683-8_part3.jpg",
+        "https://img.komiku.org/uploads2/2879683-8_part4.jpg",
+        "https://img.komiku.org/uploads2/2879683-9_part1.jpg",
+        "https://img.komiku.org/uploads2/2879683-9_part2.jpg",
+        "https://img.komiku.org/uploads2/2879683-9_part3.jpg",
+        "https://img.komiku.org/uploads2/2879683-9_part4.jpg",
+        "https://img.komiku.org/uploads2/2879683-10_part1.jpg",
+        "https://img.komiku.org/uploads2/2879683-10_part2.jpg",
+        "https://img.komiku.org/uploads2/2879683-10_part3.jpg",
+        "https://img.komiku.org/uploads2/2879683-10_part4.jpg",
+        "https://img.komiku.org/uploads2/2879683-11_part1.jpg",
+        "https://img.komiku.org/uploads2/2879683-11_part2.jpg",
+        "https://img.komiku.org/uploads2/2879683-11_part3.jpg",
+        "https://img.komiku.org/uploads2/2879683-11_part4.jpg",
+        "https://img.komiku.org/uploads2/2879683-12_part1.jpg",
+        "https://img.komiku.org/uploads2/2879683-12_part2.jpg",
+        "https://img.komiku.org/uploads2/2879683-12_part3.jpg",
+        "https://img.komiku.org/uploads2/2879683-12_part4.jpg",
+        "https://img.komiku.org/uploads2/2879683-13_part1.jpg",
+        "https://img.komiku.org/uploads2/2879683-13_part2.jpg",
+        "https://img.komiku.org/uploads2/2879683-13_part3.jpg",
+        "https://img.komiku.org/uploads2/2879683-13_part4.jpg",
+        "https://img.komiku.org/uploads2/2879683-14_part1.jpg",
+        "https://img.komiku.org/uploads2/2879683-14_part2.jpg",
+        "https://img.komiku.org/uploads2/2879683-14_part3.jpg",
+        "https://img.komiku.org/uploads2/2879683-15_part1.jpg",
+        "https://img.komiku.org/uploads2/2879683-15_part2.jpg",
+        "https://img.komiku.org/uploads2/2879683-15_part3.jpg",
+        "https://img.komiku.org/uploads2/2879683-15_part4.jpg",
+        "https://img.komiku.org/uploads2/2879683-16_part1.jpg",
+        "https://img.komiku.org/uploads2/2879683-16_part2.jpg",
+        "https://img.komiku.org/uploads2/2879683-16_part3.jpg",
+        "https://img.komiku.org/uploads2/2879683-16_part4.jpg",
+        "https://img.komiku.org/uploads2/2879683-17_part1.jpg",
+        "https://img.komiku.org/uploads2/2879683-17_part2.jpg",
+        "https://img.komiku.org/uploads2/2879683-17_part3.jpg",
+        "https://img.komiku.org/uploads2/2879683-17_part4.jpg",
+        "https://img.komiku.org/uploads2/2879683-18_part1.jpg",
+        "https://img.komiku.org/uploads2/2879683-18_part2.jpg",
+        "https://img.komiku.org/uploads2/2879683-18_part3.jpg",
+        "https://img.komiku.org/uploads2/2879683-18_part4.jpg",
+        "https://img.komiku.org/uploads2/2879683-19_part1.jpg",
+        "https://img.komiku.org/uploads2/2879683-19_part2.jpg",
+        "https://img.komiku.org/uploads2/2879683-19_part3.jpg",
+        "https://img.komiku.org/uploads2/2879683-19_part4.jpg",
+        "https://img.komiku.org/uploads2/2879683-20_part1.jpg",
+        "https://img.komiku.org/uploads2/2879683-20_part2.jpg",
+        "https://img.komiku.org/uploads2/2879683-20_part3.jpg",
+        "https://img.komiku.org/uploads2/2879683-20_part4.jpg",
+        "https://img.komiku.org/uploads2/2879683-21_part1.jpg",
+        "https://img.komiku.org/uploads2/2879683-21_part2.jpg",
+        "https://img.komiku.org/uploads2/2879683-21_part3.jpg",
+        "https://img.komiku.org/uploads2/2879683-21_part4.jpg",
+        "https://img.komiku.org/uploads2/2879683-22_part1.jpg",
+        "https://img.komiku.org/uploads2/2879683-22_part2.jpg",
+        "https://img.komiku.org/uploads2/2879683-22_part3.jpg",
+        "https://img.komiku.org/uploads2/2879683-22_part4.jpg",
+        "https://img.komiku.org/uploads2/2879683-23_part1.jpg",
+        "https://img.komiku.org/uploads2/2879683-23_part2.jpg",
+        "https://img.komiku.org/uploads2/2879683-23_part3.jpg",
+        "https://img.komiku.org/uploads2/2879683-23_part4.jpg",
+        "https://img.komiku.org/uploads2/2879683-24_part1.jpg",
+        "https://img.komiku.org/uploads2/2879683-24_part2.jpg",
+        "https://img.komiku.org/uploads2/2879683-25_part1.jpg",
+        "https://img.komiku.org/uploads2/2879683-25_part2.jpg",
+        "https://img.komiku.org/uploads2/2879683-25_part3.jpg",
+        "https://img.komiku.org/uploads2/2879683-26.jpg"
+      ]
     },
     {
       "slug": "regressing-as-the-reincarnated-bastard-of-the-sword-clan-chapter-10",
       "number": "10",
-      "date": "28/11/2024",
+      "date": "08/01/2025",
       "chapter_id": 0,
       "page_count": 81,
       "pages": [
@@ -185,13 +1087,12 @@
         "https://img.komiku.org/uploads2/2879682-19_part2.jpg",
         "https://img.komiku.org/uploads2/2879682-19_part3.jpg",
         "https://img.komiku.org/uploads2/2879682-20.jpg"
-      ],
-      "shinigami_chapter_id": "8ff9aa21-89eb-4d68-bc10-faed30ccc53a"
+      ]
     },
     {
       "slug": "regressing-as-the-reincarnated-bastard-of-the-sword-clan-chapter-11",
       "number": "11",
-      "date": "28/11/2024",
+      "date": "08/01/2025",
       "chapter_id": 0,
       "page_count": 81,
       "pages": [
@@ -276,13 +1177,12 @@
         "https://img.komiku.org/uploads2/2879681-19_part2.jpg",
         "https://img.komiku.org/uploads2/2879681-19_part3.jpg",
         "https://img.komiku.org/uploads2/2879681-20.jpg"
-      ],
-      "shinigami_chapter_id": "d250c443-55a5-4cd9-acad-cebed86c367f"
+      ]
     },
     {
       "slug": "regressing-as-the-reincarnated-bastard-of-the-sword-clan-chapter-12",
       "number": "12",
-      "date": "23/11/2024",
+      "date": "08/01/2025",
       "chapter_id": 0,
       "page_count": 80,
       "pages": [
@@ -366,13 +1266,12 @@
         "https://img.komiku.org/uploads2/2879680-19_part2.jpg",
         "https://img.komiku.org/uploads2/2879680-19_part3.jpg",
         "https://img.komiku.org/uploads2/2879680-20.jpg"
-      ],
-      "shinigami_chapter_id": "cecb73a0-b298-4a45-b3b1-da857f08ba9c"
+      ]
     },
     {
       "slug": "regressing-as-the-reincarnated-bastard-of-the-sword-clan-chapter-13",
       "number": "13",
-      "date": "23/11/2024",
+      "date": "08/01/2025",
       "chapter_id": 0,
       "page_count": 86,
       "pages": [
@@ -462,13 +1361,12 @@
         "https://img.komiku.org/uploads2/2879679-21_part2.jpg",
         "https://img.komiku.org/uploads2/2879679-21_part3.jpg",
         "https://img.komiku.org/uploads2/2879679-22.jpg"
-      ],
-      "shinigami_chapter_id": "d18f3aa5-c1e6-481b-965e-e89f6a9a11b2"
+      ]
     },
     {
       "slug": "regressing-as-the-reincarnated-bastard-of-the-sword-clan-chapter-14",
       "number": "14",
-      "date": "23/11/2024",
+      "date": "08/01/2025",
       "chapter_id": 0,
       "page_count": 97,
       "pages": [
@@ -569,13 +1467,12 @@
         "https://img.komiku.org/uploads2/2879678-23_part2.jpg",
         "https://img.komiku.org/uploads2/2879678-23_part3.jpg",
         "https://img.komiku.org/uploads2/2879678-24.jpg"
-      ],
-      "shinigami_chapter_id": "6c26c2a7-fcb9-445a-a963-1443bbc63c6c"
+      ]
     },
     {
       "slug": "regressing-as-the-reincarnated-bastard-of-the-sword-clan-chapter-15",
       "number": "15",
-      "date": "23/11/2024",
+      "date": "08/01/2025",
       "chapter_id": 0,
       "page_count": 95,
       "pages": [
@@ -674,13 +1571,12 @@
         "https://img.komiku.org/uploads2/2879677-22_part2.jpg",
         "https://img.komiku.org/uploads2/2879677-22_part3.jpg",
         "https://img.komiku.org/uploads2/2879677-23.jpg"
-      ],
-      "shinigami_chapter_id": "f14380e4-7ef3-4d13-861d-c23407dc0c0d"
+      ]
     },
     {
       "slug": "regressing-as-the-reincarnated-bastard-of-the-sword-clan-chapter-16",
       "number": "16",
-      "date": "23/11/2024",
+      "date": "08/01/2025",
       "chapter_id": 0,
       "page_count": 114,
       "pages": [
@@ -798,13 +1694,12 @@
         "https://img.komiku.org/uploads2/2879676-26_part2.jpg",
         "https://img.komiku.org/uploads2/2879676-26_part3.jpg",
         "https://img.komiku.org/uploads2/2879676-27.jpg"
-      ],
-      "shinigami_chapter_id": "852e2235-88e6-46c7-a917-a60cd433a501"
+      ]
     },
     {
       "slug": "regressing-as-the-reincarnated-bastard-of-the-sword-clan-chapter-17",
       "number": "17",
-      "date": "23/11/2024",
+      "date": "08/01/2025",
       "chapter_id": 0,
       "page_count": 79,
       "pages": [
@@ -887,13 +1782,12 @@
         "https://img.komiku.org/uploads2/2879675-19_part2.jpg",
         "https://img.komiku.org/uploads2/2879675-19_part3.jpg",
         "https://img.komiku.org/uploads2/2879675-20.jpg"
-      ],
-      "shinigami_chapter_id": "da105814-3972-425e-9b64-03f3516e5d10"
+      ]
     },
     {
       "slug": "regressing-as-the-reincarnated-bastard-of-the-sword-clan-chapter-18",
       "number": "18",
-      "date": "23/11/2024",
+      "date": "08/01/2025",
       "chapter_id": 0,
       "page_count": 93,
       "pages": [
@@ -990,13 +1884,12 @@
         "https://img.komiku.org/uploads2/2879674-22_part2.jpg",
         "https://img.komiku.org/uploads2/2879674-22_part3.jpg",
         "https://img.komiku.org/uploads2/2879674-23.jpg"
-      ],
-      "shinigami_chapter_id": "4dccf9c7-b328-4548-9aac-3f0fb2f6f511"
+      ]
     },
     {
       "slug": "regressing-as-the-reincarnated-bastard-of-the-sword-clan-chapter-19",
       "number": "19",
-      "date": "23/11/2024",
+      "date": "08/01/2025",
       "chapter_id": 0,
       "page_count": 85,
       "pages": [
@@ -1085,13 +1978,12 @@
         "https://img.komiku.org/uploads2/2879673-20_part2.jpg",
         "https://img.komiku.org/uploads2/2879673-20_part3.jpg",
         "https://img.komiku.org/uploads2/2879673-21.jpg"
-      ],
-      "shinigami_chapter_id": "c5acaf87-dc6e-4af8-807b-27db086af6a2"
+      ]
     },
     {
       "slug": "regressing-as-the-reincarnated-bastard-of-the-sword-clan-chapter-20",
       "number": "20",
-      "date": "23/11/2024",
+      "date": "08/01/2025",
       "chapter_id": 0,
       "page_count": 86,
       "pages": [
@@ -1181,13 +2073,12 @@
         "https://img.komiku.org/uploads2/2879672-21_part2.jpg",
         "https://img.komiku.org/uploads2/2879672-21_part3.jpg",
         "https://img.komiku.org/uploads2/2879672-22.jpg"
-      ],
-      "shinigami_chapter_id": "20619422-fc3e-4cb4-9827-fcf3c3ba58ff"
+      ]
     },
     {
       "slug": "regressing-as-the-reincarnated-bastard-of-the-sword-clan-chapter-21",
       "number": "21",
-      "date": "23/11/2024",
+      "date": "08/01/2025",
       "chapter_id": 0,
       "page_count": 86,
       "pages": [
@@ -1277,13 +2168,12 @@
         "https://img.komiku.org/uploads2/2879671-23_part1.jpg",
         "https://img.komiku.org/uploads2/2879671-23_part2.jpg",
         "https://img.komiku.org/uploads2/2879671-23_part3.jpg"
-      ],
-      "shinigami_chapter_id": "b68d1895-fae9-4d7f-9831-882532cc0a2d"
+      ]
     },
     {
       "slug": "regressing-as-the-reincarnated-bastard-of-the-sword-clan-chapter-22",
       "number": "22",
-      "date": "23/11/2024",
+      "date": "08/01/2025",
       "chapter_id": 0,
       "page_count": 83,
       "pages": [
@@ -1370,13 +2260,12 @@
         "https://img.komiku.org/uploads2/2879670-22_part2.jpg",
         "https://img.komiku.org/uploads2/2879670-22_part3.jpg",
         "https://img.komiku.org/uploads2/2879670-22_part4.jpg"
-      ],
-      "shinigami_chapter_id": "90007c98-a1c8-4bac-88be-701aa9cc0c73"
+      ]
     },
     {
       "slug": "regressing-as-the-reincarnated-bastard-of-the-sword-clan-chapter-23",
       "number": "23",
-      "date": "23/11/2024",
+      "date": "08/01/2025",
       "chapter_id": 0,
       "page_count": 79,
       "pages": [
@@ -1459,13 +2348,12 @@
         "https://img.komiku.org/uploads2/2879669-22_part1.jpg",
         "https://img.komiku.org/uploads2/2879669-22_part2.jpg",
         "https://img.komiku.org/uploads2/2879669-22_part3.jpg"
-      ],
-      "shinigami_chapter_id": "96cd48b1-3eb4-4fe8-bb9a-98d353814b01"
+      ]
     },
     {
       "slug": "regressing-as-the-reincarnated-bastard-of-the-sword-clan-chapter-24",
       "number": "24",
-      "date": "28/11/2024",
+      "date": "08/01/2025",
       "chapter_id": 0,
       "page_count": 97,
       "pages": [
@@ -1566,13 +2454,12 @@
         "https://img.komiku.org/uploads2/2879668-25_part4.jpg",
         "https://img.komiku.org/uploads2/2879668-26_part1.jpg",
         "https://img.komiku.org/uploads2/2879668-26_part2.jpg"
-      ],
-      "shinigami_chapter_id": "efbb841d-7ebc-40aa-9a77-7df89ad6b537"
+      ]
     },
     {
       "slug": "regressing-as-the-reincarnated-bastard-of-the-sword-clan-chapter-25",
       "number": "25",
-      "date": "23/11/2024",
+      "date": "30/04/2025",
       "chapter_id": 0,
       "page_count": 61,
       "pages": [
@@ -1637,13 +2524,12 @@
         "https://img.komiku.org/uploads2/2879667-16_part2.jpg",
         "https://img.komiku.org/uploads2/2879667-16_part3.jpg",
         "https://img.komiku.org/uploads2/2879667-16_part4.jpg"
-      ],
-      "shinigami_chapter_id": "50d02cc9-e9c2-4b15-b6e2-0ed6b39de426"
+      ]
     },
     {
       "slug": "regressing-as-the-reincarnated-bastard-of-the-sword-clan-chapter-26",
       "number": "26",
-      "date": "23/11/2024",
+      "date": "08/01/2025",
       "chapter_id": 0,
       "page_count": 69,
       "pages": [
@@ -1716,13 +2602,12 @@
         "https://img.komiku.org/uploads2/2879666-18_part1.jpg",
         "https://img.komiku.org/uploads2/2879666-18_part2.jpg",
         "https://img.komiku.org/uploads2/2879666-18_part3.jpg"
-      ],
-      "shinigami_chapter_id": "e6dc4a19-c906-4cc7-9aea-a0f0b44a1d84"
+      ]
     },
     {
       "slug": "regressing-as-the-reincarnated-bastard-of-the-sword-clan-chapter-27",
       "number": "27",
-      "date": "28/11/2024",
+      "date": "08/01/2025",
       "chapter_id": 0,
       "page_count": 74,
       "pages": [
@@ -1800,13 +2685,12 @@
         "https://img.komiku.org/uploads2/2879665-19_part3.jpg",
         "https://img.komiku.org/uploads2/2879665-19_part4.jpg",
         "https://img.komiku.org/uploads2/2879665-19_part5.jpg"
-      ],
-      "shinigami_chapter_id": "f74cbbcb-0744-48ca-b2a7-edf59fd27342"
+      ]
     },
     {
       "slug": "regressing-as-the-reincarnated-bastard-of-the-sword-clan-chapter-28",
       "number": "28",
-      "date": "26/12/2024",
+      "date": "08/01/2025",
       "chapter_id": 0,
       "page_count": 88,
       "pages": [
@@ -1898,13 +2782,12 @@
         "https://img.komiku.org/uploads2/2879664-23_part2.jpg",
         "https://img.komiku.org/uploads2/2879664-23_part3.jpg",
         "https://img.komiku.org/uploads2/2879664-23_part4.jpg"
-      ],
-      "shinigami_chapter_id": "f533a5fd-6f17-4f62-bace-e121c4ba592c"
+      ]
     },
     {
       "slug": "regressing-as-the-reincarnated-bastard-of-the-sword-clan-chapter-29",
       "number": "29",
-      "date": "26/12/2024",
+      "date": "08/01/2025",
       "chapter_id": 0,
       "page_count": 111,
       "pages": [
@@ -2019,13 +2902,12 @@
         "https://img.komiku.org/uploads2/2879663-20_part4.jpg",
         "https://img.komiku.org/uploads2/2879663-20_part5.jpg",
         "https://img.komiku.org/uploads2/2879663-20_part6.jpg"
-      ],
-      "shinigami_chapter_id": "405ae485-3177-466d-92ac-bb3bea6a788e"
+      ]
     },
     {
       "slug": "regressing-as-the-reincarnated-bastard-of-the-sword-clan-chapter-30",
       "number": "30",
-      "date": "26/12/2024",
+      "date": "08/01/2025",
       "chapter_id": 0,
       "page_count": 48,
       "pages": [
@@ -2077,13 +2959,12 @@
         "https://img.komiku.org/uploads2/2879662-10_part2.jpg",
         "https://img.komiku.org/uploads2/2879662-11_part1.jpg",
         "https://img.komiku.org/uploads2/2879662-11_part2.jpg"
-      ],
-      "shinigami_chapter_id": "a7fe8f58-4628-4ed5-91f0-77bf141e3cba"
+      ]
     },
     {
       "slug": "regressing-as-the-reincarnated-bastard-of-the-sword-clan-chapter-31",
       "number": "31",
-      "date": "26/12/2024",
+      "date": "08/01/2025",
       "chapter_id": 0,
       "page_count": 73,
       "pages": [
@@ -2160,13 +3041,12 @@
         "https://img.komiku.org/uploads2/2879661-20_part3.jpg",
         "https://img.komiku.org/uploads2/2879661-20_part4.jpg",
         "https://img.komiku.org/uploads2/2879661-21.jpg"
-      ],
-      "shinigami_chapter_id": "88757a41-5614-4569-9087-4aee2634d99b"
+      ]
     },
     {
       "slug": "regressing-as-the-reincarnated-bastard-of-the-sword-clan-chapter-32",
       "number": "32",
-      "date": "02/01/2025",
+      "date": "08/01/2025",
       "chapter_id": 0,
       "page_count": 71,
       "pages": [
@@ -2241,8 +3121,7 @@
         "https://img.komiku.org/uploads2/2879660-19_part1.jpg",
         "https://img.komiku.org/uploads2/2879660-19_part2.jpg",
         "https://img.komiku.org/uploads2/2879660-19_part3.jpg"
-      ],
-      "shinigami_chapter_id": "960416f6-1de5-47b8-83ce-1956932f9acb"
+      ]
     },
     {
       "slug": "regressing-as-the-reincarnated-bastard-of-the-sword-clan-chapter-33",
@@ -2331,8 +3210,7 @@
         "https://img.komiku.org/uploads2/2879659-21_part1.jpg",
         "https://img.komiku.org/uploads2/2879659-21_part2.jpg",
         "https://img.komiku.org/uploads2/2879659-21_part3.jpg"
-      ],
-      "shinigami_chapter_id": "5e1c969d-7283-49f5-acad-32e29308c917"
+      ]
     },
     {
       "slug": "regressing-as-the-reincarnated-bastard-of-the-sword-clan-chapter-34",
@@ -2407,13 +3285,12 @@
         "https://img.komiku.org/uploads2/2881813-17_part2.jpg",
         "https://img.komiku.org/uploads2/2881813-17_part3.jpg",
         "https://img.komiku.org/uploads2/2881813-18.jpg"
-      ],
-      "shinigami_chapter_id": "239ed14d-7052-4165-8122-d7a2814c28dd"
+      ]
     },
     {
       "slug": "regressing-as-the-reincarnated-bastard-of-the-sword-clan-chapter-35",
       "number": "35",
-      "date": "21/01/2025",
+      "date": "22/01/2025",
       "chapter_id": 0,
       "page_count": 106,
       "pages": [
@@ -2523,13 +3400,12 @@
         "https://img.komiku.org/uploads2/2884649-28_part1.jpg",
         "https://img.komiku.org/uploads2/2884649-28_part2.jpg",
         "https://img.komiku.org/uploads2/2884649-29.jpg"
-      ],
-      "shinigami_chapter_id": "2ffd530a-9ba7-452f-94b7-20329e3296af"
+      ]
     },
     {
       "slug": "regressing-as-the-reincarnated-bastard-of-the-sword-clan-chapter-36",
       "number": "36",
-      "date": "28/01/2025",
+      "date": "29/01/2025",
       "chapter_id": 0,
       "page_count": 91,
       "pages": [
@@ -2624,8 +3500,7 @@
         "https://img.komiku.org/uploads2/2886938-20_part5.jpg",
         "https://img.komiku.org/uploads2/2886938-21.jpg",
         "https://img.komiku.org/uploads2/2886938-22.jpg"
-      ],
-      "shinigami_chapter_id": "24b64dae-0e09-4f0a-893a-be40cc3bf538"
+      ]
     },
     {
       "slug": "regressing-as-the-reincarnated-bastard-of-the-sword-clan-chapter-37",
@@ -2702,8 +3577,7 @@
         "https://img.komiku.org/uploads2/2888231-17_part4.jpg",
         "https://img.komiku.org/uploads2/2888231-17_part5.jpg",
         "https://img.komiku.org/uploads2/2888231-18.jpg"
-      ],
-      "shinigami_chapter_id": "fb064de7-de61-4a0e-b485-d14e3692197b"
+      ]
     },
     {
       "slug": "regressing-as-the-reincarnated-bastard-of-the-sword-clan-chapter-38",
@@ -2795,8 +3669,7 @@
         "https://img.komiku.org/uploads2/2890249-22_part3.jpg",
         "https://img.komiku.org/uploads2/2890249-22_part4.jpg",
         "https://img.komiku.org/uploads2/2890249-23.jpg"
-      ],
-      "shinigami_chapter_id": "998ac03b-cb22-463b-a878-dab7269672cc"
+      ]
     },
     {
       "slug": "regressing-as-the-reincarnated-bastard-of-the-sword-clan-chapter-39",
@@ -2903,13 +3776,12 @@
         "https://img.komiku.org/uploads2/2891763-26_part2.jpg",
         "https://img.komiku.org/uploads2/2891763-26_part3.jpg",
         "https://img.komiku.org/uploads2/2891763-26_part4.jpg"
-      ],
-      "shinigami_chapter_id": "9f544eab-0659-4302-8097-7b2c1c4b5ae6"
+      ]
     },
     {
       "slug": "regressing-as-the-reincarnated-bastard-of-the-sword-clan-chapter-40",
       "number": "40",
-      "date": "26/02/2025",
+      "date": "30/04/2025",
       "chapter_id": 0,
       "page_count": 71,
       "pages": [
@@ -2984,13 +3856,12 @@
         "https://img.komiku.org/uploads2/2893800-18_part2.jpg",
         "https://img.komiku.org/uploads2/2893800-18_part3.jpg",
         "https://img.komiku.org/uploads2/2893800-18_part4.jpg"
-      ],
-      "shinigami_chapter_id": "3f09b5b1-6cb2-4581-9d62-2f527e613780"
+      ]
     },
     {
       "slug": "regressing-as-the-reincarnated-bastard-of-the-sword-clan-chapter-41",
       "number": "41",
-      "date": "05/03/2025",
+      "date": "12/03/2025",
       "chapter_id": 0,
       "page_count": 91,
       "pages": [
@@ -3085,13 +3956,12 @@
         "https://img.komiku.org/uploads3/2897811-23_part3.jpg",
         "https://img.komiku.org/uploads3/2897811-23_part4.jpg",
         "https://img.komiku.org/uploads3/2897811-24.jpg"
-      ],
-      "shinigami_chapter_id": "debfb94c-bedc-4d45-9470-99c05672ad61"
+      ]
     },
     {
       "slug": "regressing-as-the-reincarnated-bastard-of-the-sword-clan-chapter-42",
       "number": "42",
-      "date": "11/03/2025",
+      "date": "12/03/2025",
       "chapter_id": 0,
       "page_count": 90,
       "pages": [
@@ -3185,13 +4055,12 @@
         "https://img.komiku.org/uploads3/2897810-23_part2.jpg",
         "https://img.komiku.org/uploads3/2897810-23_part3.jpg",
         "https://img.komiku.org/uploads3/2897810-24.jpg"
-      ],
-      "shinigami_chapter_id": "83e40d15-4e3a-4aad-9611-162c7eea06fd"
+      ]
     },
     {
       "slug": "regressing-as-the-reincarnated-bastard-of-the-sword-clan-chapter-43",
       "number": "43",
-      "date": "18/03/2025",
+      "date": "19/03/2025",
       "chapter_id": 0,
       "page_count": 83,
       "pages": [
@@ -3278,13 +4147,12 @@
         "https://img.komiku.org/uploads3/2906102-21_part3.jpg",
         "https://img.komiku.org/uploads3/2906102-21_part4.jpg",
         "https://img.komiku.org/uploads3/2906102-22.jpg"
-      ],
-      "shinigami_chapter_id": "b740b62e-23bb-4f46-bbc5-1a773675088f"
+      ]
     },
     {
       "slug": "regressing-as-the-reincarnated-bastard-of-the-sword-clan-chapter-44",
       "number": "44",
-      "date": "25/03/2025",
+      "date": "26/03/2025",
       "chapter_id": 0,
       "page_count": 92,
       "pages": [
@@ -3380,8 +4248,7 @@
         "https://img.komiku.org/uploads4/2912968-24_part2.jpg",
         "https://img.komiku.org/uploads4/2912968-24_part3.jpg",
         "https://img.komiku.org/uploads4/2912968-25.jpg"
-      ],
-      "shinigami_chapter_id": "2ba8d4cd-03f8-40b8-939c-c0ac8c21b7c2"
+      ]
     },
     {
       "slug": "regressing-as-the-reincarnated-bastard-of-the-sword-clan-chapter-45",
@@ -3491,8 +4358,7 @@
         "https://img.komiku.org/uploads4/2916445-26_part1.jpeg",
         "https://img.komiku.org/uploads4/2916445-26_part2.jpeg",
         "https://img.komiku.org/uploads4/2916445-26_part3.jpeg"
-      ],
-      "shinigami_chapter_id": "ad189a64-c31c-492c-89c2-f7155bb2d4d8"
+      ]
     },
     {
       "slug": "regressing-as-the-reincarnated-bastard-of-the-sword-clan-chapter-46",
@@ -3576,8 +4442,7 @@
         "https://img.komiku.org/uploads4/2919324-19_part2.jpg",
         "https://img.komiku.org/uploads4/2919324-19_part3.jpg",
         "https://img.komiku.org/uploads4/2919324-19_part4.jpg"
-      ],
-      "shinigami_chapter_id": "94801b48-7031-4b18-aa75-122ad1cddf66"
+      ]
     },
     {
       "slug": "regressing-as-the-reincarnated-bastard-of-the-sword-clan-chapter-47",
@@ -3668,13 +4533,12 @@
         "https://img.komiku.org/uploads4/2923497-22_part2.jpg",
         "https://img.komiku.org/uploads4/2923497-22_part3.jpg",
         "https://img.komiku.org/uploads4/2923497-22_part4.jpg"
-      ],
-      "shinigami_chapter_id": "4ba65d88-1d41-481d-bf0c-1ecf80135264"
+      ]
     },
     {
       "slug": "regressing-as-the-reincarnated-bastard-of-the-sword-clan-chapter-48",
       "number": "48",
-      "date": "23/04/2025",
+      "date": "13/05/2025",
       "chapter_id": 0,
       "page_count": 100,
       "pages": [
@@ -3778,13 +4642,12 @@
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/48/2025-05-13/26_part2.jpg",
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/48/2025-05-13/26_part3.jpg",
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/48/2025-05-13/26_part4.jpg"
-      ],
-      "shinigami_chapter_id": "b9a4d8ff-b433-4e47-8843-fee0ed991b02"
+      ]
     },
     {
       "slug": "regressing-as-the-reincarnated-bastard-of-the-sword-clan-chapter-49",
       "number": "49",
-      "date": "30/04/2025",
+      "date": "13/05/2025",
       "chapter_id": 0,
       "page_count": 81,
       "pages": [
@@ -3869,13 +4732,12 @@
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/49/2025-05-13/20_part4.jpg",
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/49/2025-05-13/21_part1.jpg",
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/49/2025-05-13/21_part2.jpg"
-      ],
-      "shinigami_chapter_id": "7989c2e6-5f00-4cc7-9ace-ca800710b0cc"
+      ]
     },
     {
       "slug": "regressing-as-the-reincarnated-bastard-of-the-sword-clan-chapter-50",
       "number": "50",
-      "date": "07/05/2025",
+      "date": "13/05/2025",
       "chapter_id": 0,
       "page_count": 86,
       "pages": [
@@ -3965,13 +4827,12 @@
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/50/2025-05-13/21_part4.jpg",
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/50/2025-05-13/22_part1.jpg",
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/50/2025-05-13/22_part2.jpg"
-      ],
-      "shinigami_chapter_id": "227c2ed5-45e8-429a-9df5-bcda04a3f3ad"
+      ]
     },
     {
       "slug": "regressing-as-the-reincarnated-bastard-of-the-sword-clan-chapter-51",
       "number": "51",
-      "date": "14/05/2025",
+      "date": "08/10/2025",
       "chapter_id": 0,
       "page_count": 96,
       "pages": [
@@ -4071,13 +4932,12 @@
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/51 Fix/2025-10-08/25_part3.webp",
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/51 Fix/2025-10-08/25_part4.webp",
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/51 Fix/2025-10-08/26.webp"
-      ],
-      "shinigami_chapter_id": "5b49a891-a7d0-422f-954a-10dedf534a16"
+      ]
     },
     {
       "slug": "regressing-as-the-reincarnated-bastard-of-the-sword-clan-chapter-52",
       "number": "52",
-      "date": "20/05/2025",
+      "date": "21/05/2025",
       "chapter_id": 0,
       "page_count": 84,
       "pages": [
@@ -4165,8 +5025,7 @@
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/52/2025-05-20/22_part1.jpg",
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/52/2025-05-20/22_part2.jpg",
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/52/2025-05-20/23.jpg"
-      ],
-      "shinigami_chapter_id": "ff053b86-8b8b-4b4a-9dd3-97ab77de02dd"
+      ]
     },
     {
       "slug": "regressing-as-the-reincarnated-bastard-of-the-sword-clan-chapter-53",
@@ -4241,13 +5100,12 @@
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/53/2025-05-27/17_part4.jpg",
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/53/2025-05-27/18.jpg",
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/53/2025-05-27/19.jpg"
-      ],
-      "shinigami_chapter_id": "f6332a5f-0028-41a8-b9d5-9f5224e17092"
+      ]
     },
     {
       "slug": "regressing-as-the-reincarnated-bastard-of-the-sword-clan-chapter-54",
       "number": "54",
-      "date": "03/06/2025",
+      "date": "04/06/2025",
       "chapter_id": 0,
       "page_count": 79,
       "pages": [
@@ -4330,13 +5188,12 @@
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/54/2025-06-03/20_part4.jpg",
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/54/2025-06-03/21.jpg",
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/54/2025-06-03/22.jpg"
-      ],
-      "shinigami_chapter_id": "0376c7ab-9cb1-4acd-88e1-76cb29e67a82"
+      ]
     },
     {
       "slug": "regressing-as-the-reincarnated-bastard-of-the-sword-clan-chapter-55",
       "number": "55",
-      "date": "10/06/2025",
+      "date": "11/06/2025",
       "chapter_id": 0,
       "page_count": 87,
       "pages": [
@@ -4427,13 +5284,12 @@
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/55/2025-06-10/22_part4.jpg",
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/55/2025-06-10/23.jpg",
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/55/2025-06-10/24.jpg"
-      ],
-      "shinigami_chapter_id": "261afdde-bd28-417d-aefc-2635d7ef5f9c"
+      ]
     },
     {
       "slug": "regressing-as-the-reincarnated-bastard-of-the-sword-clan-chapter-56",
       "number": "56",
-      "date": "17/06/2025",
+      "date": "18/06/2025",
       "chapter_id": 0,
       "page_count": 101,
       "pages": [
@@ -4538,8 +5394,7 @@
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/56/2025-06-17/27_part3.jpg",
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/56/2025-06-17/27_part4.jpg",
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/56/2025-06-17/28.jpg"
-      ],
-      "shinigami_chapter_id": "f653ee48-244d-4db0-ba6f-eec7401065ed"
+      ]
     },
     {
       "slug": "regressing-as-the-reincarnated-bastard-of-the-sword-clan-chapter-57",
@@ -4639,13 +5494,12 @@
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/57/2025-06-24/24_part3.jpg",
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/57/2025-06-24/24_part4.jpg",
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/57/2025-06-24/25.jpg"
-      ],
-      "shinigami_chapter_id": "e36943e3-dd3c-4173-8d8e-3dcaf3f71b44"
+      ]
     },
     {
       "slug": "regressing-as-the-reincarnated-bastard-of-the-sword-clan-chapter-58",
       "number": "58",
-      "date": "01/07/2025",
+      "date": "02/07/2025",
       "chapter_id": 0,
       "page_count": 104,
       "pages": [
@@ -4753,13 +5607,12 @@
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/58/2025-07-01/27_part4.jpg",
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/58/2025-07-01/27_part5.jpg",
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/58/2025-07-01/28.jpg"
-      ],
-      "shinigami_chapter_id": "50998b97-0571-4d3d-82c4-207d269e22e4"
+      ]
     },
     {
       "slug": "regressing-as-the-reincarnated-bastard-of-the-sword-clan-chapter-59",
       "number": "59",
-      "date": "08/07/2025",
+      "date": "09/07/2025",
       "chapter_id": 0,
       "page_count": 143,
       "pages": [
@@ -4906,8 +5759,7 @@
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/59/2025-07-08/37_part1.jpg",
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/59/2025-07-08/37_part2.jpg",
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/59/2025-07-08/38.jpg"
-      ],
-      "shinigami_chapter_id": "6f93ea9e-a44a-476c-b30a-868f94e414ea"
+      ]
     },
     {
       "slug": "regressing-as-the-reincarnated-bastard-of-the-sword-clan-chapter-60",
@@ -5014,13 +5866,12 @@
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/60/2025-09-23/25_part4.webp",
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/60/2025-09-23/25_part5.webp",
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/60/2025-09-23/26.webp"
-      ],
-      "shinigami_chapter_id": "7125b7fe-fb98-4d80-b81a-824af99a1f7e"
+      ]
     },
     {
       "slug": "regressing-as-the-reincarnated-bastard-of-the-sword-clan-chapter-61",
       "number": "61",
-      "date": "23/09/2025",
+      "date": "24/09/2025",
       "chapter_id": 0,
       "page_count": 96,
       "pages": [
@@ -5120,13 +5971,12 @@
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/61/2025-09-23/25_part3.webp",
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/61/2025-09-23/25_part4.webp",
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/61/2025-09-23/26.webp"
-      ],
-      "shinigami_chapter_id": "8630545f-8d10-43bb-8e2f-4f0c0ba44d96"
+      ]
     },
     {
       "slug": "regressing-as-the-reincarnated-bastard-of-the-sword-clan-chapter-62",
       "number": "62",
-      "date": "23/09/2025",
+      "date": "24/09/2025",
       "chapter_id": 0,
       "page_count": 100,
       "pages": [
@@ -5230,13 +6080,12 @@
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/62/2025-09-23/26_part3.webp",
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/62/2025-09-23/26_part4.webp",
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/62/2025-09-23/27.webp"
-      ],
-      "shinigami_chapter_id": "af9ae0f6-cc13-4b10-aeea-b95c8c2a7206"
+      ]
     },
     {
       "slug": "regressing-as-the-reincarnated-bastard-of-the-sword-clan-chapter-63",
       "number": "63",
-      "date": "30/09/2025",
+      "date": "01/10/2025",
       "chapter_id": 0,
       "page_count": 98,
       "pages": [
@@ -5338,8 +6187,7 @@
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/63/2025-10-01/25_part2.webp",
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/63/2025-10-01/25_part3.webp",
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/63/2025-10-01/26.webp"
-      ],
-      "shinigami_chapter_id": "71e82204-85c7-4794-8d09-0325745da78b"
+      ]
     },
     {
       "slug": "regressing-as-the-reincarnated-bastard-of-the-sword-clan-chapter-64",
@@ -5445,13 +6293,12 @@
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/64/2025-10-08/25_part3.webp",
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/64/2025-10-08/25_part4.webp",
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/64/2025-10-08/26.webp"
-      ],
-      "shinigami_chapter_id": "68fb0b7e-c4b3-42ac-b248-fc3f9088e218"
+      ]
     },
     {
       "slug": "regressing-as-the-reincarnated-bastard-of-the-sword-clan-chapter-65",
       "number": "65",
-      "date": "14/10/2025",
+      "date": "15/10/2025",
       "chapter_id": 0,
       "page_count": 81,
       "pages": [
@@ -5536,13 +6383,12 @@
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/65/2025-10-15/21_part4.webp",
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/65/2025-10-15/22.webp",
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/65/2025-10-15/23.webp"
-      ],
-      "shinigami_chapter_id": "2b3ef7cf-6bab-4a88-b98b-a25f73d4c83c"
+      ]
     },
     {
       "slug": "regressing-as-the-reincarnated-bastard-of-the-sword-clan-chapter-66",
       "number": "66",
-      "date": "21/10/2025",
+      "date": "22/10/2025",
       "chapter_id": 0,
       "page_count": 89,
       "pages": [
@@ -5635,8 +6481,7 @@
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/66/2025-10-22/24_part1.webp",
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/66/2025-10-22/24_part2.webp",
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/66/2025-10-22/25.webp"
-      ],
-      "shinigami_chapter_id": "fcb1977a-eefd-4f4a-b619-553bd2070be5"
+      ]
     },
     {
       "slug": "regressing-as-the-reincarnated-bastard-of-the-sword-clan-chapter-67",
@@ -5731,13 +6576,12 @@
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/67/2025-10-29/23_part3.webp",
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/67/2025-10-29/23_part4.webp",
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/67/2025-10-29/23_part5.webp"
-      ],
-      "shinigami_chapter_id": "b1788d92-1923-4c39-aed5-8e9f16c5e226"
+      ]
     },
     {
       "slug": "regressing-as-the-reincarnated-bastard-of-the-sword-clan-chapter-68",
       "number": "68",
-      "date": "04/11/2025",
+      "date": "05/11/2025",
       "chapter_id": 0,
       "page_count": 104,
       "pages": [
@@ -5845,13 +6689,12 @@
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/68/2025-11-04/27_part3.webp",
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/68/2025-11-04/27_part4.webp",
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/68/2025-11-04/28.webp"
-      ],
-      "shinigami_chapter_id": "129bc6ef-f48d-45d0-bcfd-cfc3111d3ada"
+      ]
     },
     {
       "slug": "regressing-as-the-reincarnated-bastard-of-the-sword-clan-chapter-69",
       "number": "69",
-      "date": "12/11/2025",
+      "date": "13/11/2025",
       "chapter_id": 0,
       "page_count": 108,
       "pages": [
@@ -5963,8 +6806,7 @@
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/69/2025-11-12/28_part2.webp",
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/69/2025-11-12/28_part3.webp",
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/69/2025-11-12/29.webp"
-      ],
-      "shinigami_chapter_id": "edce04b9-087a-4658-8155-aa4870830af8"
+      ]
     },
     {
       "slug": "regressing-as-the-reincarnated-bastard-of-the-sword-clan-chapter-70",
@@ -6065,13 +6907,12 @@
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/70/2025-11-19/24_part2.webp",
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/70/2025-11-19/24_part3.webp",
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/70/2025-11-19/25.webp"
-      ],
-      "shinigami_chapter_id": "a345ac90-7cda-4310-adc1-235d7a21e77c"
+      ]
     },
     {
       "slug": "regressing-as-the-reincarnated-bastard-of-the-sword-clan-chapter-71",
       "number": "71",
-      "date": "25/11/2025",
+      "date": "26/11/2025",
       "chapter_id": 0,
       "page_count": 76,
       "pages": [
@@ -6151,13 +6992,12 @@
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/71/2025-11-25/20_part2.webp",
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/71/2025-11-25/20_part3.webp",
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/71/2025-11-25/21.webp"
-      ],
-      "shinigami_chapter_id": "4168db85-885b-4a40-9590-175d812e04d5"
+      ]
     },
     {
       "slug": "regressing-as-the-reincarnated-bastard-of-the-sword-clan-chapter-72",
       "number": "72",
-      "date": "03/12/2025",
+      "date": "04/12/2025",
       "chapter_id": 0,
       "page_count": 106,
       "pages": [
@@ -6267,8 +7107,7 @@
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/72/2025-12-03/27_part3.webp",
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/72/2025-12-03/27_part4.webp",
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/72/2025-12-03/28.webp"
-      ],
-      "shinigami_chapter_id": "4bdb578e-2730-4c99-88af-2cb8c0eb8f01"
+      ]
     },
     {
       "slug": "regressing-as-the-reincarnated-bastard-of-the-sword-clan-chapter-73",
@@ -6377,13 +7216,12 @@
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/73/2025-12-10/56_part1.webp",
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/73/2025-12-10/56_part2.webp",
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/73/2025-12-10/57.webp"
-      ],
-      "shinigami_chapter_id": "0888fa31-3b29-451f-be7b-6aad3018d59a"
+      ]
     },
     {
       "slug": "regressing-as-the-reincarnated-bastard-of-the-sword-clan-chapter-74",
       "number": "74",
-      "date": "16/12/2025",
+      "date": "17/12/2025",
       "chapter_id": 0,
       "page_count": 96,
       "pages": [
@@ -6483,13 +7321,12 @@
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/74/2025-12-16/25_part3.webp",
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/74/2025-12-16/25_part4.webp",
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/74/2025-12-16/26.webp"
-      ],
-      "shinigami_chapter_id": "ce937287-f3aa-4c9e-96f7-00cb75246053"
+      ]
     },
     {
       "slug": "regressing-as-the-reincarnated-bastard-of-the-sword-clan-chapter-75",
       "number": "75",
-      "date": "24/12/2025",
+      "date": "25/12/2025",
       "chapter_id": 0,
       "page_count": 89,
       "pages": [
@@ -6582,8 +7419,7 @@
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/75/2025-12-24/23_part3.webp",
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/75/2025-12-24/23_part4.webp",
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/75/2025-12-24/24.webp"
-      ],
-      "shinigami_chapter_id": "f2ddbe56-aa72-4a60-93b5-fd3433c0eabe"
+      ]
     },
     {
       "slug": "regressing-as-the-reincarnated-bastard-of-the-sword-clan-chapter-76",
@@ -6664,8 +7500,7 @@
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/76/2025-12-31/19_part2.webp",
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/76/2025-12-31/19_part3.webp",
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/76/2025-12-31/20.webp"
-      ],
-      "shinigami_chapter_id": "31f07ce8-b4ff-47b9-9c55-b4e82fbd875d"
+      ]
     },
     {
       "slug": "regressing-as-the-reincarnated-bastard-of-the-sword-clan-chapter-77",
@@ -6769,8 +7604,7 @@
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/77/2026-01-07/24_part4.webp",
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/77/2026-01-07/25.webp",
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/77/2026-01-07/26.webp"
-      ],
-      "shinigami_chapter_id": "174ab741-c0b6-4d1f-b662-3b7b5a38bbf0"
+      ]
     },
     {
       "slug": "regressing-as-the-reincarnated-bastard-of-the-sword-clan-chapter-78",
@@ -6854,8 +7688,7 @@
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/78/2026-01-14/19_part4.webp",
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/78/2026-01-14/20.webp",
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/78/2026-01-14/21.webp"
-      ],
-      "shinigami_chapter_id": "1db12a58-df51-4788-a2a3-80d40d87129a"
+      ]
     },
     {
       "slug": "regressing-as-the-reincarnated-bastard-of-the-sword-clan-chapter-79",
@@ -6943,13 +7776,12 @@
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/79/2026-01-22/20_part4.webp",
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/79/2026-01-22/20_part5.webp",
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/79/2026-01-22/21.webp"
-      ],
-      "shinigami_chapter_id": "f9caca3c-fe09-406f-a0e1-f145deb149b2"
+      ]
     },
     {
       "slug": "regressing-as-the-reincarnated-bastard-of-the-sword-clan-chapter-80",
       "number": "80",
-      "date": "28/01/2026",
+      "date": "29/01/2026",
       "chapter_id": 0,
       "page_count": 77,
       "pages": [
@@ -7030,13 +7862,12 @@
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/80/2026-01-28/20_part2.webp",
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/80/2026-01-28/20_part3.webp",
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/80/2026-01-28/21.webp"
-      ],
-      "shinigami_chapter_id": "a489a95f-c9be-4c27-b87c-9df66adfb0a4"
+      ]
     },
     {
       "slug": "regressing-as-the-reincarnated-bastard-of-the-sword-clan-chapter-81",
       "number": "81",
-      "date": "05/02/2026",
+      "date": "06/02/2026",
       "chapter_id": 0,
       "page_count": 89,
       "pages": [
@@ -7129,8 +7960,7 @@
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/81/2026-02-05/23_part2.webp",
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/81/2026-02-05/23_part3.webp",
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/81/2026-02-05/24.webp"
-      ],
-      "shinigami_chapter_id": "633281ec-c1ce-4fc4-9d42-ae0e4d1a069c"
+      ]
     },
     {
       "slug": "regressing-as-the-reincarnated-bastard-of-the-sword-clan-chapter-82",
@@ -7241,13 +8071,12 @@
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/82/2026-02-12/51_part2.webp",
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/82/2026-02-12/52.webp",
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/82/2026-02-12/53.webp"
-      ],
-      "shinigami_chapter_id": "a7565a59-9676-4450-86e1-6920246d6d65"
+      ]
     },
     {
       "slug": "regressing-as-the-reincarnated-bastard-of-the-sword-clan-chapter-83",
       "number": "83",
-      "date": "18/02/2026",
+      "date": "19/02/2026",
       "chapter_id": 0,
       "page_count": 80,
       "pages": [
@@ -7331,13 +8160,12 @@
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/83/2026-02-18/21_part3.webp",
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/83/2026-02-18/21_part4.webp",
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/83/2026-02-18/22.webp"
-      ],
-      "shinigami_chapter_id": "a5bf0298-7df0-4642-97be-3946fe3c01f5"
+      ]
     },
     {
       "slug": "regressing-as-the-reincarnated-bastard-of-the-sword-clan-chapter-84",
       "number": "84",
-      "date": "24/02/2026",
+      "date": "25/02/2026",
       "chapter_id": 0,
       "page_count": 83,
       "pages": [
@@ -7424,8 +8252,7 @@
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/84/2026-02-24/21_part4.webp",
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/84/2026-02-24/21_part5.webp",
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/84/2026-02-24/22.webp"
-      ],
-      "shinigami_chapter_id": "ef935d48-f7b0-4789-bcd0-6da500111893"
+      ]
     },
     {
       "slug": "regressing-as-the-reincarnated-bastard-of-the-sword-clan-chapter-85",
@@ -7527,8 +8354,7 @@
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/85/2026-03-04/24_part3.webp",
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/85/2026-03-04/24_part4.webp",
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/85/2026-03-04/25.webp"
-      ],
-      "shinigami_chapter_id": "bfc5c6ea-46d4-476f-9190-bd163ba63e2a"
+      ]
     },
     {
       "slug": "regressing-as-the-reincarnated-bastard-of-the-sword-clan-chapter-86",
@@ -7613,13 +8439,12 @@
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/86/2026-03-11/20_part2.webp",
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/86/2026-03-11/20_part3.webp",
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/86/2026-03-11/20_part4.webp"
-      ],
-      "shinigami_chapter_id": "b6c8097c-ca32-4d6e-837c-a2ed67bd3b6a"
+      ]
     },
     {
       "slug": "regressing-as-the-reincarnated-bastard-of-the-sword-clan-chapter-87",
       "number": "87",
-      "date": "18/03/2026",
+      "date": "19/03/2026",
       "chapter_id": 0,
       "page_count": 90,
       "pages": [
@@ -7713,13 +8538,12 @@
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/87/2026-03-18/24_part2.webp",
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/87/2026-03-18/24_part3.webp",
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/87/2026-03-18/25.webp"
-      ],
-      "shinigami_chapter_id": "84c0538f-ca5e-4020-bb34-55b2f8f23869"
+      ]
     },
     {
       "slug": "regressing-as-the-reincarnated-bastard-of-the-sword-clan-chapter-88",
       "number": "88",
-      "date": "25/03/2026",
+      "date": "26/03/2026",
       "chapter_id": 0,
       "page_count": 94,
       "pages": [
@@ -7817,13 +8641,12 @@
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/88/2026-03-25/25_part2.webp",
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/88/2026-03-25/25_part3.webp",
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/88/2026-03-25/26.webp"
-      ],
-      "shinigami_chapter_id": "923ec64e-652e-4e81-908f-a1f50bd9d03b"
+      ]
     },
     {
       "slug": "regressing-as-the-reincarnated-bastard-of-the-sword-clan-chapter-89",
       "number": "89",
-      "date": "01/04/2026",
+      "date": "02/04/2026",
       "chapter_id": 0,
       "page_count": 89,
       "pages": [
@@ -7916,13 +8739,12 @@
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/89/2026-04-01/23_part2.webp",
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/89/2026-04-01/23_part3.webp",
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/89/2026-04-01/24.webp"
-      ],
-      "shinigami_chapter_id": "d73fe11f-aa41-403d-82f4-e8a4bdaacddc"
+      ]
     },
     {
       "slug": "regressing-as-the-reincarnated-bastard-of-the-sword-clan-chapter-90",
       "number": "90",
-      "date": "08/04/2026",
+      "date": "09/04/2026",
       "chapter_id": 0,
       "page_count": 92,
       "pages": [
@@ -8018,8 +8840,7 @@
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/90/2026-04-08/24_part2.webp",
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/90/2026-04-08/24_part3.webp",
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/90/2026-04-08/25.webp"
-      ],
-      "shinigami_chapter_id": "9ed21143-7096-4f9f-8dcf-b2c2ce864c81"
+      ]
     },
     {
       "slug": "regressing-as-the-reincarnated-bastard-of-the-sword-clan-chapter-91",
@@ -8116,8 +8937,7 @@
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/91/2026-04-15/23_part1.webp",
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/91/2026-04-15/23_part2.webp",
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/91/2026-04-15/24.webp"
-      ],
-      "shinigami_chapter_id": "8b919c62-8ad7-43a6-88d7-1456452c6630"
+      ]
     },
     {
       "slug": "regressing-as-the-reincarnated-bastard-of-the-sword-clan-chapter-92",
@@ -8206,8 +9026,7 @@
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/92/2026-04-22/21_part3.webp",
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/92/2026-04-22/21_part4.webp",
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/92/2026-04-22/22.webp"
-      ],
-      "shinigami_chapter_id": "cc26bf3d-7841-4b67-a380-3627703997bc"
+      ]
     },
     {
       "slug": "regressing-as-the-reincarnated-bastard-of-the-sword-clan-chapter-93",
@@ -8305,8 +9124,7 @@
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/93/2026-04-29/23_part3.webp",
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/93/2026-04-29/23_part4.webp",
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/93/2026-04-29/24.webp"
-      ],
-      "shinigami_chapter_id": "fe999bf2-8275-42b6-8e42-cf0ae35dc53c"
+      ]
     },
     {
       "slug": "regressing-as-the-reincarnated-bastard-of-the-sword-clan-chapter-94",
@@ -8409,13 +9227,12 @@
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/94/2026-05-06/24_part4.webp",
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/94/2026-05-06/24_part5.webp",
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/94/2026-05-06/25.webp"
-      ],
-      "shinigami_chapter_id": "b7aa1edb-3db0-4371-94b9-7d4623d32960"
+      ]
     },
     {
       "slug": "regressing-as-the-reincarnated-bastard-of-the-sword-clan-chapter-95",
       "number": "95",
-      "date": "13/05/2026",
+      "date": "14/05/2026",
       "chapter_id": 0,
       "page_count": 92,
       "pages": [
@@ -8511,13 +9328,12 @@
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/95/2026-05-13/24_part1.webp",
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/95/2026-05-13/24_part2.webp",
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/95/2026-05-13/25.webp"
-      ],
-      "shinigami_chapter_id": "6f78f1be-18ac-4c86-9da8-219c77bedb23"
+      ]
     },
     {
       "slug": "regressing-as-the-reincarnated-bastard-of-the-sword-clan-chapter-96",
       "number": "96",
-      "date": "20/05/2026",
+      "date": "21/05/2026",
       "chapter_id": 0,
       "page_count": 98,
       "pages": [
@@ -8619,13 +9435,12 @@
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/96/2026-05-20/25_part3.webp",
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/96/2026-05-20/25_part4.webp",
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/96/2026-05-20/26.webp"
-      ],
-      "shinigami_chapter_id": "e68fa781-d538-45aa-9ba9-c8e2eadfb977"
+      ]
     },
     {
       "slug": "regressing-as-the-reincarnated-bastard-of-the-sword-clan-chapter-97",
       "number": "97",
-      "date": "27/05/2026",
+      "date": "28/05/2026",
       "chapter_id": 0,
       "page_count": 92,
       "pages": [
@@ -8721,8 +9536,7 @@
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/97/2026-05-27/24_part2.webp",
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/97/2026-05-27/24_part3.webp",
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/97/2026-05-27/25.webp"
-      ],
-      "shinigami_chapter_id": "b683c938-7ea0-4fa9-bd9d-a2646d60b9a6"
+      ]
     },
     {
       "slug": "regressing-as-the-reincarnated-bastard-of-the-sword-clan-chapter-98",
@@ -8825,8 +9639,7 @@
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/98/2026-06-03/24_part2.webp",
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/98/2026-06-03/24_part3.webp",
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/98/2026-06-03/25.webp"
-      ],
-      "shinigami_chapter_id": "dd6d45a6-7ee6-4f39-bd32-32b18b2c91d7"
+      ]
     },
     {
       "slug": "regressing-as-the-reincarnated-bastard-of-the-sword-clan-chapter-99",
@@ -8916,13 +9729,12 @@
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/99/2026-06-10/21_part2.webp",
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/99/2026-06-10/21_part3.webp",
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/99/2026-06-10/22.webp"
-      ],
-      "shinigami_chapter_id": "e399ee2f-af76-454a-ad7c-e31a9694efc8"
+      ]
     },
     {
       "slug": "regressing-as-the-reincarnated-bastard-of-the-sword-clan-chapter-100",
       "number": "100",
-      "date": "17/06/2026",
+      "date": "18/06/2026",
       "chapter_id": 0,
       "page_count": 109,
       "pages": [
@@ -9035,8 +9847,7 @@
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/100/2026-06-17/29_part2.webp",
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/100/2026-06-17/29_part3.webp",
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/100/2026-06-17/30.webp"
-      ],
-      "shinigami_chapter_id": "27389379-f1e1-4e03-902c-bd4eae1191b4"
+      ]
     },
     {
       "slug": "regressing-as-the-reincarnated-bastard-of-the-sword-clan-chapter-101",
@@ -9143,8 +9954,7 @@
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/101/2026-07-01/27_part2.webp",
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/101/2026-07-01/27_part3.webp",
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/101/2026-07-01/28.webp"
-      ],
-      "shinigami_chapter_id": "054698a6-01f8-4fcf-bd7c-30ced6a4e016"
+      ]
     },
     {
       "slug": "regressing-as-the-reincarnated-bastard-of-the-sword-clan-chapter-102",
@@ -9250,8 +10060,7 @@
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/102/2026-07-08/25_part2.webp",
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/102/2026-07-08/25_part3.webp",
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/102/2026-07-08/26.webp"
-      ],
-      "shinigami_chapter_id": "472ff67d-5de5-4f4d-8ef7-16cff0b83df1"
+      ]
     },
     {
       "slug": "regressing-as-the-reincarnated-bastard-of-the-sword-clan-chapter-103",
@@ -9323,13 +10132,12 @@
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/103/2026-07-15/17_part2.webp",
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/103/2026-07-15/17_part3.webp",
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/103/2026-07-15/18.webp"
-      ],
-      "shinigami_chapter_id": "f704e3de-67af-4c8a-9834-4b5f2140256f"
+      ]
     },
     {
       "slug": "regressing-as-the-reincarnated-bastard-of-the-sword-clan-chapter-104",
       "number": "104",
-      "date": "22/07/2026",
+      "date": "23/07/2026",
       "chapter_id": 0,
       "page_count": 77,
       "pages": [
@@ -9410,13 +10218,12 @@
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/104/2026-07-22/20_part2.webp",
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/104/2026-07-22/20_part3.webp",
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/104/2026-07-22/21.webp"
-      ],
-      "shinigami_chapter_id": "d4aa6d8b-dd88-4abb-8dd6-2217298b3219"
+      ]
     },
     {
       "slug": "regressing-as-the-reincarnated-bastard-of-the-sword-clan-chapter-105",
       "number": "105",
-      "date": "29/07/2026",
+      "date": "30/07/2026",
       "chapter_id": 0,
       "page_count": 83,
       "pages": [
@@ -9503,8 +10310,7 @@
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/105/2026-07-29/22_part2.webp",
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/105/2026-07-29/22_part3.webp",
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/105/2026-07-29/23.webp"
-      ],
-      "shinigami_chapter_id": "762daff5-3593-46c8-afd8-3f559e0a6c65"
+      ]
     },
     {
       "slug": "regressing-as-the-reincarnated-bastard-of-the-sword-clan-chapter-106",
@@ -9593,8 +10399,7 @@
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/106/2026-08-05/21_part2.webp",
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/106/2026-08-05/21_part3.webp",
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/106/2026-08-05/22.webp"
-      ],
-      "shinigami_chapter_id": "3c8642fc-4f66-41f9-b31e-b792c0ee66ba"
+      ]
     },
     {
       "slug": "regressing-as-the-reincarnated-bastard-of-the-sword-clan-chapter-107",
@@ -9699,8 +10504,7 @@
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/107/2026-08-11/25_part2.webp",
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/107/2026-08-11/25_part3.webp",
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/107/2026-08-11/26.webp"
-      ],
-      "shinigami_chapter_id": "20a77431-96c9-428f-92fe-c9cee5036483"
+      ]
     },
     {
       "slug": "regressing-as-the-reincarnated-bastard-of-the-sword-clan-chapter-108",
@@ -9801,8 +10605,7 @@
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/108/2026-08-18/23_part2.webp",
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/108/2026-08-18/23_part3.webp",
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/108/2026-08-18/24.webp"
-      ],
-      "shinigami_chapter_id": "36e945a5-d3a5-49e9-be19-83463d8586b6"
+      ]
     },
     {
       "slug": "regressing-as-the-reincarnated-bastard-of-the-sword-clan-chapter-109",
@@ -9915,8 +10718,7 @@
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/109/2026-08-25/27_part2.webp",
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/109/2026-08-25/27_part3.webp",
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/109/2026-08-25/28.webp"
-      ],
-      "shinigami_chapter_id": "93edb657-3c95-4130-8d45-91cb285e7977"
+      ]
     },
     {
       "slug": "regressing-as-the-reincarnated-bastard-of-the-sword-clan-chapter-110",
@@ -10024,8 +10826,7 @@
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/110/2026-09-01/26_part2.webp",
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/110/2026-09-01/26_part3.webp",
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/110/2026-09-01/27.webp"
-      ],
-      "shinigami_chapter_id": "ae295e42-6e87-44bf-bf6b-b5e8a4d988c4"
+      ]
     },
     {
       "slug": "regressing-as-the-reincarnated-bastard-of-the-sword-clan-chapter-111",
@@ -10140,8 +10941,7 @@
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/111/2026-09-08/28_part2.webp",
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/111/2026-09-08/28_part3.webp",
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/111/2026-09-08/29.webp"
-      ],
-      "shinigami_chapter_id": "09b96fd1-dd79-4abf-a860-d5a4abf97496"
+      ]
     },
     {
       "slug": "regressing-as-the-reincarnated-bastard-of-the-sword-clan-chapter-112",
@@ -10261,8 +11061,7 @@
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/112/2026-09-15/29_part2.webp",
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/112/2026-09-15/29_part3.webp",
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/112/2026-09-15/30.webp"
-      ],
-      "shinigami_chapter_id": "6b649a81-0c8e-4d2b-b7aa-3f9db2a77b8a"
+      ]
     },
     {
       "slug": "regressing-as-the-reincarnated-bastard-of-the-sword-clan-chapter-113",
@@ -10385,8 +11184,7 @@
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/113/2026-09-22/29_part2.webp",
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/113/2026-09-22/29_part3.webp",
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/113/2026-09-22/30.webp"
-      ],
-      "shinigami_chapter_id": "6058f6ca-6e90-4489-bcc7-0939a04919a7"
+      ]
     },
     {
       "slug": "regressing-as-the-reincarnated-bastard-of-the-sword-clan-chapter-114",
@@ -10483,8 +11281,7 @@
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/114/2026-09-29/22_part3.webp",
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/114/2026-09-29/23.webp",
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/114/2026-09-29/24.webp"
-      ],
-      "shinigami_chapter_id": "7cc44810-ff5a-4b1d-9f5d-616377ebf5f4"
+      ]
     },
     {
       "slug": "regressing-as-the-reincarnated-bastard-of-the-sword-clan-chapter-115",
@@ -10581,8 +11378,7 @@
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/115/2026-10-06/23_part4.webp",
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/115/2026-10-06/24.webp",
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/115/2026-10-06/25.webp"
-      ],
-      "shinigami_chapter_id": "050ce40f-6e44-42a4-8142-e99c4d4f3ae4"
+      ]
     },
     {
       "slug": "regressing-as-the-reincarnated-bastard-of-the-sword-clan-chapter-116",
@@ -10689,8 +11485,7 @@
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/116/2026-10-13/26_part2.webp",
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/116/2026-10-13/27.webp",
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/116/2026-10-13/28.webp"
-      ],
-      "shinigami_chapter_id": "f687e284-1f0f-4c32-b36d-48bd005bff56"
+      ]
     },
     {
       "slug": "regressing-as-the-reincarnated-bastard-of-the-sword-clan-chapter-117",
@@ -10802,8 +11597,7 @@
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/117/2026-10-20/29_part2.webp",
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/117/2026-10-20/30.webp",
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/117/2026-10-20/31.webp"
-      ],
-      "shinigami_chapter_id": "60af06e1-3302-4951-99a8-ebe6ce5a2ed0"
+      ]
     },
     {
       "slug": "regressing-as-the-reincarnated-bastard-of-the-sword-clan-chapter-118",
@@ -10923,8 +11717,7 @@
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/118/2026-10-27/28_part5.webp",
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/118/2026-10-27/29.webp",
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/118/2026-10-27/30.webp"
-      ],
-      "shinigami_chapter_id": "de429998-d82b-4d3d-a96b-8c19fa2283a8"
+      ]
     },
     {
       "slug": "regressing-as-the-reincarnated-bastard-of-the-sword-clan-chapter-119",
@@ -11042,8 +11835,7 @@
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/119/2026-11-03/30.webp",
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/119/2026-11-03/31.webp",
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/119/2026-11-03/32.webp"
-      ],
-      "shinigami_chapter_id": "9d9c19b0-f7d7-47b4-998d-5da3024a6af1"
+      ]
     },
     {
       "slug": "regressing-as-the-reincarnated-bastard-of-the-sword-clan-chapter-120",
@@ -11151,8 +11943,7 @@
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/120/2026-11-10/27_e8d55765_part3.webp",
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/120/2026-11-10/28_15ad1975.webp",
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/120/2026-11-10/29_9e892bc3.webp"
-      ],
-      "shinigami_chapter_id": "a7c91795-063a-432e-86d0-aa53d2c9bb76"
+      ]
     },
     {
       "slug": "regressing-as-the-reincarnated-bastard-of-the-sword-clan-chapter-121",
@@ -11267,8 +12058,7 @@
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/121/2026-11-17/27_part3.webp",
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/121/2026-11-17/27_part4.webp",
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/121/2026-11-17/27_part5.webp"
-      ],
-      "shinigami_chapter_id": "7c5c7dff-a69d-42a3-90d0-32bb3520899d"
+      ]
     },
     {
       "slug": "regressing-as-the-reincarnated-bastard-of-the-sword-clan-chapter-122",
@@ -11373,13 +12163,12 @@
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/122/2026-11-24/25_part3.webp",
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/122/2026-11-24/25_part4.webp",
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/122/2026-11-24/26.webp"
-      ],
-      "shinigami_chapter_id": "72df7d53-d806-4638-9eec-e738b6d8bf5e"
+      ]
     },
     {
       "slug": "regressing-as-the-reincarnated-bastard-of-the-sword-clan-chapter-123",
       "number": "123",
-      "date": "01/12/2026",
+      "date": "02/12/2026",
       "chapter_id": 0,
       "page_count": 102,
       "pages": [
@@ -11485,8 +12274,7 @@
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/123/2026-12-01/26_part4.webp",
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/123/2026-12-01/27.webp",
         "https://img.komiku.org/upload5/regressing-as-the-reincarnated-bast/123/2026-12-01/28.webp"
-      ],
-      "shinigami_chapter_id": "e22e99e4-4944-4d65-8efd-f2dd8e706ffb"
+      ]
     }
   ]
 }
