@@ -1,25 +1,26 @@
 {
   "slug": "the-shepherd-wizard",
   "title": "The Shepherd Wizard",
-  "thumbnail": "https://cdn.shinigami.gg/thumbnail/cover/banner_1795925470872_mx70ur.jpg",
-  "alt_title": "양치기 마법사 | The Shepherd Wizard | Der Schäfer ist ein Magier | El pastor hechicero | O arquimago do vale | Đại Ma Pháp Sư Chăn Cừu | 牧羊巫师 | 牧羊魔法師",
+  "thumbnail": "https://thumbnail.komiku.org/img/upload/the_shepherd_wizard/img_699d1127e87a81.24916203.jpg?w=1200",
+  "alt_title": "Penyihir Gembala",
   "type": "Manhwa",
   "genres": [
     "Action",
     "Adventure",
+    "Drama",
     "Fantasy",
-    "Supernatural"
+    "Magic",
+    "Shounen"
   ],
-  "author": "bakMansa, Park Mansa, Kim Kkulppal",
-  "status": 1,
-  "synopsis": "Dari studio yang mengerjakan \\<Lookism>, \\<Chronicles Of The Lazy Sovereign  \\>, \\<Castle> dan masih banyak lagi!  Dan artist yang mengerjakan \\<The Priest Of Corruption>  Turan, seorang penggembala biasa dari Bukit Hisaril  Ia yang selama ini hidup dengan menyembunyikan bakatnya sebagai penyihir agung, akhirnya melangkah keluar ke dunia.",
-  "source": "shinigami",
-  "shinigami_manga_id": "b8a63a95-49da-40df-9003-5cf50c4604f5",
+  "author": "John Doe",
+  "status": "Ongoing",
+  "synopsis": "Di dunia di mana sihir dan teknologi bersatu, seorang gembala biasa menemukan sebuah tongkat sihir kuno yang mengubah hidupnya. Dengan bantuan kekuatan baru ini, ia berusaha melindungi desanya dari berbagai ancaman yang datang dari makhluk magis serta manusia yang serakah. Namun, perjalanan ini juga memaksanya untuk menghadapi masa lalunya yang penuh misteri dan rahasia keluarga yang tersembunyi.\r\n\r\nPerlahan, sang gembala belajar menguasai sihir dengan cara yang unik, memadukan kemampuan magis dengan keterampilan tradisionalnya. Selama perjalanannya, dia bertemu dengan sekutu dan musuh yang membantunya memahami pentingnya keberanian, persahabatan, dan tanggung jawab. Kisah ini menyoroti perjuangan untuk menjaga keseimbangan antara kekuatan dan kemanusiaan di tengah dunia yang berubah cepat.",
+  "source": "komiku",
   "chapters": [
     {
       "slug": "the-shepherd-wizard-chapter-1",
       "number": "1",
-      "date": "23/02/2026",
+      "date": "24/02/2026",
       "chapter_id": 0,
       "page_count": 98,
       "pages": [
@@ -121,13 +122,12 @@
         "https://img.komiku.org/upload5/the-shepherd-wizard/1/2026-02-24/25_part3.webp",
         "https://img.komiku.org/upload5/the-shepherd-wizard/1/2026-02-24/25_part4.webp",
         "https://img.komiku.org/upload5/the-shepherd-wizard/1/2026-02-24/26.webp"
-      ],
-      "shinigami_chapter_id": "3ea96592-d36f-4821-be29-a51add41c9f4"
+      ]
     },
     {
       "slug": "the-shepherd-wizard-chapter-2",
       "number": "2",
-      "date": "23/02/2026",
+      "date": "24/02/2026",
       "chapter_id": 0,
       "page_count": 96,
       "pages": [
@@ -227,13 +227,12 @@
         "https://img.komiku.org/upload5/the-shepherd-wizard/2/2026-02-24/25_part1.webp",
         "https://img.komiku.org/upload5/the-shepherd-wizard/2/2026-02-24/25_part2.webp",
         "https://img.komiku.org/upload5/the-shepherd-wizard/2/2026-02-24/26.webp"
-      ],
-      "shinigami_chapter_id": "39feab67-6758-4902-81ee-50f7b0ad31ce"
+      ]
     },
     {
       "slug": "the-shepherd-wizard-chapter-3",
       "number": "3",
-      "date": "23/02/2026",
+      "date": "24/02/2026",
       "chapter_id": 0,
       "page_count": 109,
       "pages": [
@@ -346,8 +345,7 @@
         "https://img.komiku.org/upload5/the-shepherd-wizard/3/2026-02-24/28_part3.webp",
         "https://img.komiku.org/upload5/the-shepherd-wizard/3/2026-02-24/28_part4.webp",
         "https://img.komiku.org/upload5/the-shepherd-wizard/3/2026-02-24/29.webp"
-      ],
-      "shinigami_chapter_id": "35c97ade-11c6-4e2c-aebe-ecd7272db246"
+      ]
     },
     {
       "slug": "the-shepherd-wizard-chapter-4",
@@ -469,8 +467,7 @@
         "https://img.komiku.org/upload5/the-shepherd-wizard/4/2026-02-24/29_part3.webp",
         "https://img.komiku.org/upload5/the-shepherd-wizard/4/2026-02-24/29_part4.webp",
         "https://img.komiku.org/upload5/the-shepherd-wizard/4/2026-02-24/30.webp"
-      ],
-      "shinigami_chapter_id": "5ca3b5fe-467a-433d-ba52-502f868b74e3"
+      ]
     },
     {
       "slug": "the-shepherd-wizard-chapter-5",
@@ -573,8 +570,7 @@
         "https://img.komiku.org/upload5/the-shepherd-wizard/5/2026-02-24/24_part3.webp",
         "https://img.komiku.org/upload5/the-shepherd-wizard/5/2026-02-24/24_part4.webp",
         "https://img.komiku.org/upload5/the-shepherd-wizard/5/2026-02-24/25.webp"
-      ],
-      "shinigami_chapter_id": "9a13c0e3-5848-4cbe-bfba-290fa1eda9c3"
+      ]
     },
     {
       "slug": "the-shepherd-wizard-chapter-6",
@@ -675,8 +671,7 @@
         "https://img.komiku.org/upload5/the-shepherd-wizard/6/2026-02-24/24_part1.webp",
         "https://img.komiku.org/upload5/the-shepherd-wizard/6/2026-02-24/24_part2.webp",
         "https://img.komiku.org/upload5/the-shepherd-wizard/6/2026-02-24/25.webp"
-      ],
-      "shinigami_chapter_id": "5ab2743d-de7c-476d-8a49-c0fce7472789"
+      ]
     },
     {
       "slug": "the-shepherd-wizard-chapter-7",
@@ -778,8 +773,7 @@
         "https://img.komiku.org/upload5/the-shepherd-wizard/7/2026-02-24/24_part2.webp",
         "https://img.komiku.org/upload5/the-shepherd-wizard/7/2026-02-24/24_part3.webp",
         "https://img.komiku.org/upload5/the-shepherd-wizard/7/2026-02-24/25.webp"
-      ],
-      "shinigami_chapter_id": "b5d200ad-daab-430e-9968-e88151b2bf74"
+      ]
     },
     {
       "slug": "the-shepherd-wizard-chapter-8",
@@ -895,8 +889,7 @@
         "https://img.komiku.org/upload5/the-shepherd-wizard/8/2026-02-24/28_part1.webp",
         "https://img.komiku.org/upload5/the-shepherd-wizard/8/2026-02-24/28_part2.webp",
         "https://img.komiku.org/upload5/the-shepherd-wizard/8/2026-02-24/29.webp"
-      ],
-      "shinigami_chapter_id": "a039e0f2-c8db-4731-a421-c72b957ba6fe"
+      ]
     },
     {
       "slug": "the-shepherd-wizard-chapter-9",
@@ -1027,8 +1020,7 @@
         "https://img.komiku.org/upload5/the-shepherd-wizard/9/2026-03-05/31_part3.webp",
         "https://img.komiku.org/upload5/the-shepherd-wizard/9/2026-03-05/31_part4.webp",
         "https://img.komiku.org/upload5/the-shepherd-wizard/9/2026-03-05/32.webp"
-      ],
-      "shinigami_chapter_id": "d6d763ab-4cee-44b8-b351-2f95b4a72a68"
+      ]
     },
     {
       "slug": "the-shepherd-wizard-chapter-10",
@@ -1160,8 +1152,7 @@
         "https://img.komiku.org/upload5/the-shepherd-wizard/10/2026-03-11/31_part4.webp",
         "https://img.komiku.org/upload5/the-shepherd-wizard/10/2026-03-11/32_part1.webp",
         "https://img.komiku.org/upload5/the-shepherd-wizard/10/2026-03-11/32_part2.webp"
-      ],
-      "shinigami_chapter_id": "673e1547-259d-4895-8668-ade09c521d54"
+      ]
     },
     {
       "slug": "the-shepherd-wizard-chapter-11",
@@ -1285,13 +1276,12 @@
         "https://img.komiku.org/upload5/the-shepherd-wizard/11/2026-03-18/30_part2.webp",
         "https://img.komiku.org/upload5/the-shepherd-wizard/11/2026-03-18/30_part3.webp",
         "https://img.komiku.org/upload5/the-shepherd-wizard/11/2026-03-18/31.webp"
-      ],
-      "shinigami_chapter_id": "a6526da9-87d7-4b25-8577-7a9be8b20f90"
+      ]
     },
     {
       "slug": "the-shepherd-wizard-chapter-12",
       "number": "12",
-      "date": "27/03/2026",
+      "date": "28/03/2026",
       "chapter_id": 0,
       "page_count": 130,
       "pages": [
@@ -1425,8 +1415,7 @@
         "https://img.komiku.org/upload5/the-shepherd-wizard/12/2026-03-27/33_part3.webp",
         "https://img.komiku.org/upload5/the-shepherd-wizard/12/2026-03-27/33_part4.webp",
         "https://img.komiku.org/upload5/the-shepherd-wizard/12/2026-03-27/34.webp"
-      ],
-      "shinigami_chapter_id": "ed319684-c5a0-4844-aaf7-01e412b98542"
+      ]
     },
     {
       "slug": "the-shepherd-wizard-chapter-13",
@@ -1557,13 +1546,12 @@
         "https://img.komiku.org/upload5/the-shepherd-wizard/13/2026-04-03/31_part2.webp",
         "https://img.komiku.org/upload5/the-shepherd-wizard/13/2026-04-03/31_part3.webp",
         "https://img.komiku.org/upload5/the-shepherd-wizard/13/2026-04-03/32.webp"
-      ],
-      "shinigami_chapter_id": "63080d21-419f-4a18-876f-5f69f7adf2a2"
+      ]
     },
     {
       "slug": "the-shepherd-wizard-chapter-14",
       "number": "14",
-      "date": "08/04/2026",
+      "date": "09/04/2026",
       "chapter_id": 0,
       "page_count": 86,
       "pages": [
@@ -1653,8 +1641,7 @@
         "https://img.komiku.org/upload5/the-shepherd-wizard/14/2026-04-08/22_part3.webp",
         "https://img.komiku.org/upload5/the-shepherd-wizard/14/2026-04-08/22_part4.webp",
         "https://img.komiku.org/upload5/the-shepherd-wizard/14/2026-04-08/23.webp"
-      ],
-      "shinigami_chapter_id": "632cc836-3800-4f02-8d7e-74c126c03cd0"
+      ]
     },
     {
       "slug": "the-shepherd-wizard-chapter-15",
@@ -1814,13 +1801,12 @@
         "https://img.komiku.org/upload5/the-shepherd-wizard/15/2026-04-16/38_part4.webp",
         "https://img.komiku.org/upload5/the-shepherd-wizard/15/2026-04-16/38_part5.webp",
         "https://img.komiku.org/upload5/the-shepherd-wizard/15/2026-04-16/39.webp"
-      ],
-      "shinigami_chapter_id": "ebd1c0e1-ff3d-40f4-9b98-2bbab7c2be49"
+      ]
     },
     {
       "slug": "the-shepherd-wizard-chapter-16",
       "number": "16",
-      "date": "21/04/2026",
+      "date": "22/04/2026",
       "chapter_id": 0,
       "page_count": 139,
       "pages": [
@@ -1963,8 +1949,7 @@
         "https://img.komiku.org/upload5/the-shepherd-wizard/16/2026-04-21/35_part4.webp",
         "https://img.komiku.org/upload5/the-shepherd-wizard/16/2026-04-21/36.webp",
         "https://img.komiku.org/upload5/the-shepherd-wizard/16/2026-04-21/37.webp"
-      ],
-      "shinigami_chapter_id": "0f8e01a7-6b24-4da4-9f5d-179e042b8103"
+      ]
     },
     {
       "slug": "the-shepherd-wizard-chapter-17",
@@ -2111,8 +2096,7 @@
         "https://img.komiku.org/upload5/the-shepherd-wizard/17/2026-04-30/35_part3.webp",
         "https://img.komiku.org/upload5/the-shepherd-wizard/17/2026-04-30/35_part4.webp",
         "https://img.komiku.org/upload5/the-shepherd-wizard/17/2026-04-30/36.webp"
-      ],
-      "shinigami_chapter_id": "b874f9e7-f92e-4b23-b2cd-7be9aa1fc9eb"
+      ]
     },
     {
       "slug": "the-shepherd-wizard-chapter-18",
@@ -2263,8 +2247,7 @@
         "https://img.komiku.org/upload5/the-shepherd-wizard/18/2026-05-06/36_part3.webp",
         "https://img.komiku.org/upload5/the-shepherd-wizard/18/2026-05-06/36_part4.webp",
         "https://img.komiku.org/upload5/the-shepherd-wizard/18/2026-05-06/37.webp"
-      ],
-      "shinigami_chapter_id": "af44ce94-b9a5-4329-8636-82af77a894da"
+      ]
     },
     {
       "slug": "the-shepherd-wizard-chapter-19",
@@ -2420,13 +2403,12 @@
         "https://img.komiku.org/upload5/the-shepherd-wizard/19/2026-05-13/37_part4.webp",
         "https://img.komiku.org/upload5/the-shepherd-wizard/19/2026-05-13/38.webp",
         "https://img.komiku.org/upload5/the-shepherd-wizard/19/2026-05-13/39.webp"
-      ],
-      "shinigami_chapter_id": "a49c0557-5949-4a98-8a2e-852be47c2c69"
+      ]
     },
     {
       "slug": "the-shepherd-wizard-chapter-20",
       "number": "20",
-      "date": "20/05/2026",
+      "date": "21/05/2026",
       "chapter_id": 0,
       "page_count": 144,
       "pages": [
@@ -2574,8 +2556,7 @@
         "https://img.komiku.org/upload5/the-shepherd-wizard/20/2026-05-20/37_part1.webp",
         "https://img.komiku.org/upload5/the-shepherd-wizard/20/2026-05-20/37_part2.webp",
         "https://img.komiku.org/upload5/the-shepherd-wizard/20/2026-05-20/38.webp"
-      ],
-      "shinigami_chapter_id": "a08de9d8-6aec-4cbc-aa95-94a8d876c2cc"
+      ]
     },
     {
       "slug": "the-shepherd-wizard-chapter-21",
@@ -2701,8 +2682,7 @@
         "https://img.komiku.org/upload5/the-shepherd-wizard/21/2026-05-27/30_part2.webp",
         "https://img.komiku.org/upload5/the-shepherd-wizard/21/2026-05-27/30_part3.webp",
         "https://img.komiku.org/upload5/the-shepherd-wizard/21/2026-05-27/31.webp"
-      ],
-      "shinigami_chapter_id": "0e030998-e773-4e8e-b4ec-946e9f345205"
+      ]
     },
     {
       "slug": "the-shepherd-wizard-chapter-22",
@@ -2828,13 +2808,12 @@
         "https://img.komiku.org/upload5/the-shepherd-wizard/22/2026-06-04/30_part2.webp",
         "https://img.komiku.org/upload5/the-shepherd-wizard/22/2026-06-04/30_part3.webp",
         "https://img.komiku.org/upload5/the-shepherd-wizard/22/2026-06-04/31.webp"
-      ],
-      "shinigami_chapter_id": "9bc6332e-b186-44f2-a251-b9086b80bc49"
+      ]
     },
     {
       "slug": "the-shepherd-wizard-chapter-23",
       "number": "23",
-      "date": "09/06/2026",
+      "date": "10/06/2026",
       "chapter_id": 0,
       "page_count": 120,
       "pages": [
@@ -2958,8 +2937,7 @@
         "https://img.komiku.org/upload5/the-shepherd-wizard/23/2026-06-09/31_part2.webp",
         "https://img.komiku.org/upload5/the-shepherd-wizard/23/2026-06-09/31_part3.webp",
         "https://img.komiku.org/upload5/the-shepherd-wizard/23/2026-06-09/32.webp"
-      ],
-      "shinigami_chapter_id": "05a9326e-c422-4594-b513-0148669334e9"
+      ]
     },
     {
       "slug": "the-shepherd-wizard-chapter-24",
@@ -3125,8 +3103,7 @@
         "https://img.komiku.org/upload5/the-shepherd-wizard/24/2026-06-17/41_part2.webp",
         "https://img.komiku.org/upload5/the-shepherd-wizard/24/2026-06-17/41_part3.webp",
         "https://img.komiku.org/upload5/the-shepherd-wizard/24/2026-06-17/42.webp"
-      ],
-      "shinigami_chapter_id": "8735f5c3-0fc7-4c46-9114-d591ebcb3713"
+      ]
     },
     {
       "slug": "the-shepherd-wizard-chapter-25",
@@ -3236,8 +3213,7 @@
         "https://img.komiku.org/upload5/the-shepherd-wizard/25/2026-06-23/27_part2.webp",
         "https://img.komiku.org/upload5/the-shepherd-wizard/25/2026-06-23/27_part3.webp",
         "https://img.komiku.org/upload5/the-shepherd-wizard/25/2026-06-23/28.webp"
-      ],
-      "shinigami_chapter_id": "362ef94b-1717-40be-b25d-7eeeaee14848"
+      ]
     },
     {
       "slug": "the-shepherd-wizard-chapter-26",
@@ -3371,13 +3347,12 @@
         "https://img.komiku.org/upload5/the-shepherd-wizard/26/2026-07-01/33_part2.webp",
         "https://img.komiku.org/upload5/the-shepherd-wizard/26/2026-07-01/33_part3.webp",
         "https://img.komiku.org/upload5/the-shepherd-wizard/26/2026-07-01/34.webp"
-      ],
-      "shinigami_chapter_id": "dc0039d7-4a09-474a-8040-e07420360673"
+      ]
     },
     {
       "slug": "the-shepherd-wizard-chapter-27",
       "number": "27",
-      "date": "07/07/2026",
+      "date": "08/07/2026",
       "chapter_id": 0,
       "page_count": 130,
       "pages": [
@@ -3511,8 +3486,7 @@
         "https://img.komiku.org/upload5/the-shepherd-wizard/27/2026-07-07/33_part2.webp",
         "https://img.komiku.org/upload5/the-shepherd-wizard/27/2026-07-07/33_part3.webp",
         "https://img.komiku.org/upload5/the-shepherd-wizard/27/2026-07-07/34.webp"
-      ],
-      "shinigami_chapter_id": "673ce2fd-4885-4cee-a0f2-b4b545835dbc"
+      ]
     },
     {
       "slug": "the-shepherd-wizard-chapter-28",
@@ -3642,8 +3616,7 @@
         "https://img.komiku.org/upload5/the-shepherd-wizard/28/2026-07-22/31_part2.webp",
         "https://img.komiku.org/upload5/the-shepherd-wizard/28/2026-07-22/31_part3.webp",
         "https://img.komiku.org/upload5/the-shepherd-wizard/28/2026-07-22/32.webp"
-      ],
-      "shinigami_chapter_id": "0acbaad0-1a2b-4be7-8bdd-9311f7375c4b"
+      ]
     },
     {
       "slug": "the-shepherd-wizard-chapter-29",
@@ -3794,8 +3767,7 @@
         "https://img.komiku.org/upload5/the-shepherd-wizard/29/2026-07-28/37_part2.webp",
         "https://img.komiku.org/upload5/the-shepherd-wizard/29/2026-07-28/37_part3.webp",
         "https://img.komiku.org/upload5/the-shepherd-wizard/29/2026-07-28/38.webp"
-      ],
-      "shinigami_chapter_id": "f3e91a67-445e-40b9-abd4-9e02f19bc8e6"
+      ]
     },
     {
       "slug": "the-shepherd-wizard-chapter-30",
@@ -3936,8 +3908,7 @@
         "https://img.komiku.org/upload5/the-shepherd-wizard/30/2026-08-04/34_part2.webp",
         "https://img.komiku.org/upload5/the-shepherd-wizard/30/2026-08-04/34_part3.webp",
         "https://img.komiku.org/upload5/the-shepherd-wizard/30/2026-08-04/35.webp"
-      ],
-      "shinigami_chapter_id": "e28400c7-a1d4-4cb7-8a98-8b9161e64240"
+      ]
     },
     {
       "slug": "the-shepherd-wizard-chapter-31",
@@ -4064,13 +4035,12 @@
         "https://img.komiku.org/upload5/the-shepherd-wizard/31/2026-08-11/30_part2.webp",
         "https://img.komiku.org/upload5/the-shepherd-wizard/31/2026-08-11/30_part3.webp",
         "https://img.komiku.org/upload5/the-shepherd-wizard/31/2026-08-11/31.webp"
-      ],
-      "shinigami_chapter_id": "634432a2-71a8-419b-9093-006ceb7fb68e"
+      ]
     },
     {
       "slug": "the-shepherd-wizard-chapter-32",
       "number": "32",
-      "date": "17/08/2026",
+      "date": "18/08/2026",
       "chapter_id": 0,
       "page_count": 117,
       "pages": [
@@ -4191,8 +4161,7 @@
         "https://img.komiku.org/upload5/the-shepherd-wizard/32/2026-08-17/30_part2.webp",
         "https://img.komiku.org/upload5/the-shepherd-wizard/32/2026-08-17/30_part3.webp",
         "https://img.komiku.org/upload5/the-shepherd-wizard/32/2026-08-17/31.webp"
-      ],
-      "shinigami_chapter_id": "ffbf573e-9a20-4203-b3cd-04c9aa382ad5"
+      ]
     },
     {
       "slug": "the-shepherd-wizard-chapter-33",
@@ -4378,13 +4347,12 @@
         "https://img.komiku.org/upload5/the-shepherd-wizard/33/2026-08-24/162_part2_00861c.webp",
         "https://img.komiku.org/upload5/the-shepherd-wizard/33/2026-08-24/163_78762b.webp",
         "https://img.komiku.org/upload5/the-shepherd-wizard/33/2026-08-24/164_76e424.webp"
-      ],
-      "shinigami_chapter_id": "c6f464a2-41ed-475f-ac01-93b34693ef87"
+      ]
     },
     {
       "slug": "the-shepherd-wizard-chapter-34",
       "number": "34",
-      "date": "31/08/2026",
+      "date": "01/09/2026",
       "chapter_id": 0,
       "page_count": 175,
       "pages": [
@@ -4563,8 +4531,7 @@
         "https://img.komiku.org/upload5/the-shepherd-wizard/34/2026-09-01/162_part2.webp",
         "https://img.komiku.org/upload5/the-shepherd-wizard/34/2026-09-01/163.webp",
         "https://img.komiku.org/upload5/the-shepherd-wizard/34/2026-09-01/164.webp"
-      ],
-      "shinigami_chapter_id": "1122e5cd-89d7-47ca-8308-e41278c8d160"
+      ]
     },
     {
       "slug": "the-shepherd-wizard-chapter-35",
@@ -4713,8 +4680,7 @@
         "https://img.komiku.org/upload5/the-shepherd-wizard/35/2026-09-08/134.webp",
         "https://img.komiku.org/upload5/the-shepherd-wizard/35/2026-09-08/135.webp",
         "https://img.komiku.org/upload5/the-shepherd-wizard/35/2026-09-08/136.webp"
-      ],
-      "shinigami_chapter_id": "f880da99-0c67-4ef0-99ee-9dcb39659e3e"
+      ]
     },
     {
       "slug": "the-shepherd-wizard-chapter-36",
@@ -4881,13 +4847,12 @@
         "https://img.komiku.org/upload5/the-shepherd-wizard/36/2026-09-15/147.webp",
         "https://img.komiku.org/upload5/the-shepherd-wizard/36/2026-09-15/148.webp",
         "https://img.komiku.org/upload5/the-shepherd-wizard/36/2026-09-15/149.webp"
-      ],
-      "shinigami_chapter_id": "e2e0d57f-fad7-43d9-b2cd-8d3ee6b20bd6"
+      ]
     },
     {
       "slug": "the-shepherd-wizard-chapter-37",
       "number": "37",
-      "date": "21/09/2026",
+      "date": "23/09/2026",
       "chapter_id": 0,
       "page_count": 189,
       "pages": [
@@ -5080,13 +5045,12 @@
         "https://img.komiku.org/upload5/the-shepherd-wizard/37/2026-09-23/175_part2.webp",
         "https://img.komiku.org/upload5/the-shepherd-wizard/37/2026-09-23/176.webp",
         "https://img.komiku.org/upload5/the-shepherd-wizard/37/2026-09-23/177.webp"
-      ],
-      "shinigami_chapter_id": "6c395ad5-7414-439c-831a-53790a14cd38"
+      ]
     },
     {
       "slug": "the-shepherd-wizard-chapter-38",
       "number": "38",
-      "date": "28/09/2026",
+      "date": "29/09/2026",
       "chapter_id": 0,
       "page_count": 171,
       "pages": [
@@ -5261,13 +5225,12 @@
         "https://img.komiku.org/upload5/the-shepherd-wizard/38/2026-09-29/155.webp",
         "https://img.komiku.org/upload5/the-shepherd-wizard/38/2026-09-29/156.webp",
         "https://img.komiku.org/upload5/the-shepherd-wizard/38/2026-09-29/157.webp"
-      ],
-      "shinigami_chapter_id": "7c674510-9ea8-4628-993e-859f59523b08"
+      ]
     },
     {
       "slug": "the-shepherd-wizard-chapter-39",
       "number": "39",
-      "date": "05/10/2026",
+      "date": "06/10/2026",
       "chapter_id": 0,
       "page_count": 183,
       "pages": [
@@ -5454,8 +5417,7 @@
         "https://img.komiku.org/upload5/the-shepherd-wizard/39/2026-10-06/168.webp",
         "https://img.komiku.org/upload5/the-shepherd-wizard/39/2026-10-06/169.webp",
         "https://img.komiku.org/upload5/the-shepherd-wizard/39/2026-10-06/170.webp"
-      ],
-      "shinigami_chapter_id": "9b3196d0-3b8a-4f61-bc57-1359f717b4fb"
+      ]
     },
     {
       "slug": "the-shepherd-wizard-chapter-40",
@@ -5621,8 +5583,7 @@
         "https://img.komiku.org/upload5/the-shepherd-wizard/40/2026-10-13/155.webp",
         "https://img.komiku.org/upload5/the-shepherd-wizard/40/2026-10-13/156.webp",
         "https://img.komiku.org/upload5/the-shepherd-wizard/40/2026-10-13/157.webp"
-      ],
-      "shinigami_chapter_id": "e7a6385f-9014-42ae-8650-7523c6517d21"
+      ]
     },
     {
       "slug": "the-shepherd-wizard-chapter-41",
@@ -5813,8 +5774,7 @@
         "https://img.komiku.org/upload5/the-shepherd-wizard/41/2026-10-19/167_part1.webp",
         "https://img.komiku.org/upload5/the-shepherd-wizard/41/2026-10-19/167_part2.webp",
         "https://img.komiku.org/upload5/the-shepherd-wizard/41/2026-10-19/168.webp"
-      ],
-      "shinigami_chapter_id": "c3069ad3-d29d-4392-95b4-a551604f6751"
+      ]
     },
     {
       "slug": "the-shepherd-wizard-chapter-42",
@@ -5938,8 +5898,7 @@
         "https://img.komiku.org/upload5/the-shepherd-wizard/42/2026-10-27/29_part4.webp",
         "https://img.komiku.org/upload5/the-shepherd-wizard/42/2026-10-27/30.webp",
         "https://img.komiku.org/upload5/the-shepherd-wizard/42/2026-10-27/31.webp"
-      ],
-      "shinigami_chapter_id": "d88421cc-dbfa-413b-9186-398ee3ed0d23"
+      ]
     },
     {
       "slug": "the-shepherd-wizard-chapter-43",
@@ -6056,13 +6015,12 @@
         "https://img.komiku.org/upload5/the-shepherd-wizard/43/2026-11-03/28_part2.webp",
         "https://img.komiku.org/upload5/the-shepherd-wizard/43/2026-11-03/29.webp",
         "https://img.komiku.org/upload5/the-shepherd-wizard/43/2026-11-03/30.webp"
-      ],
-      "shinigami_chapter_id": "bc61f689-5aba-4db2-aaa9-0af88d7cec8d"
+      ]
     },
     {
       "slug": "the-shepherd-wizard-chapter-44",
       "number": "44",
-      "date": "10/11/2026",
+      "date": "11/11/2026",
       "chapter_id": 0,
       "page_count": 93,
       "pages": [
@@ -6159,13 +6117,12 @@
         "https://img.komiku.org/upload5/the-shepherd-wizard/44/2026-11-10/24_part3_5f6ac6.webp",
         "https://img.komiku.org/upload5/the-shepherd-wizard/44/2026-11-10/25_1fbc26.webp",
         "https://img.komiku.org/upload5/the-shepherd-wizard/44/2026-11-10/26_e28762.webp"
-      ],
-      "shinigami_chapter_id": "23d8115d-3e3d-4b3e-8770-6aa068d0d774"
+      ]
     },
     {
       "slug": "the-shepherd-wizard-chapter-45",
       "number": "45",
-      "date": "02/12/2026",
+      "date": "03/12/2026",
       "chapter_id": 0,
       "page_count": 94,
       "pages": [
@@ -6263,8 +6220,7 @@
         "https://img.komiku.org/upload5/the-shepherd-wizard/45/2026-12-02/24_part3.webp",
         "https://img.komiku.org/upload5/the-shepherd-wizard/45/2026-12-02/24_part4.webp",
         "https://img.komiku.org/upload5/the-shepherd-wizard/45/2026-12-02/25.webp"
-      ],
-      "shinigami_chapter_id": "64376212-7c1d-487a-8a61-a1ace3d61802"
+      ]
     }
   ]
 }

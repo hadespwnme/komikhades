@@ -1,25 +1,24 @@
 {
   "slug": "i-married-the-dragon-i-killed",
-  "title": "I Married The Dragon I Killed",
-  "thumbnail": "https://cdn.shinigami.gg/thumbnail/cover/banner_1795922845325_uvrqal.jpg",
-  "alt_title": "내가 죽인 드래곤과 결혼했다 | My Slain Dragon Bride | Naega Jugin Deuraegon-gwa Gyeolhonhaetda | I Married the Dragon I Killed",
+  "title": "I Married the Dragon I Killed",
+  "thumbnail": "https://thumbnail.komiku.org/new/img/images/2026/07/21/20260721121542_0d2e2d7c3b698950_1e6ec851.webp?w=1200",
+  "alt_title": "Aku Menikahi Naga yang Kubunuh",
   "type": "Manhwa",
   "genres": [
-    "Romance",
-    "Comedy",
     "Action",
-    "Fantasy"
+    "Fantasy",
+    "Magic",
+    "Shounen"
   ],
-  "author": "Bun Jaenamu, Mandutbul",
-  "status": 1,
-  "synopsis": "Circle ke-9, yang disebut sebagai tataran demigod. Kunci terakhir menuju ke sana adalah jantung Naga Merah, Valdrova.  \"Tak kusangka, calon tunanganku sendiri yang datang untuk membunuhku.\"  Entah mengapa, Valdrova menyerahkan jantungnya sendiri tanpa perlawanan sama sekali.  \"...apa ini? Perasaan apa ini? Kenapa rasanya begitu tidak nyaman?\"  Ah... aku benar-benar telah melihatnya. Keputusasaan Valdrova yang begitu dalam dan sudah berlangsung begitu lama, yang bahkan kebencianku sendiri tak sanggup dibandingkan dengannya.",
-  "source": "shinigami",
-  "shinigami_manga_id": "0e65aff8-2b74-404a-8664-4363d0b9e45e",
+  "author": "-",
+  "status": "",
+  "synopsis": "Setelah menumbangkan naga terakhir yang meneror perbatasan, seorang ksatria muda bernama Rhea mendapati kemenangannya memicu kutukan darah kuno. Alih-alih lenyap, roh sang naga terikat pada dirinya dan bangkit kembali dalam wujud manusia bernama Aster. Demi mencegah perang antara manusia dan kaum naga, penguasa kerajaan menetapkan pernikahan paksa sebagai perjanjian damai. Rhea yang tegas dan Aster yang tajam lidah terjebak dalam rumah tangga kontrak dengan aturan sihir yang tidak bisa dilanggar.\nDi balik status pasangan dadakan, keduanya harus bekerja sama mengurai mantra yang menyatukan jiwa mereka. Intrik istana, perburuan artefak, hingga rahasia masa lalu menguji batas kepercayaan. Dari obrolan tengah malam sampai duel melawan pemburu bayaran, hubungan mereka tumbuh pelan namun pasti. Saat retakan sihir di langit mulai melebar, Rhea dan Aster dihadapkan pada pilihan sulit: memutus ikatan dan kehilangan sebagian diri, atau menerima takdir baru yang mungkin menyelamatkan dunia sekaligus hati mereka.",
+  "source": "komiku",
   "chapters": [
     {
       "slug": "i-married-the-dragon-i-killed-chapter-1",
       "number": "1",
-      "date": "13/07/2026",
+      "date": "21/07/2026",
       "chapter_id": 0,
       "page_count": 153,
       "pages": [
@@ -176,13 +175,12 @@
         "https://img.komiku.org/upload5/i-married-the-dragon-i-killed/1/2026-07-21/40_part3.jpg",
         "https://img.komiku.org/upload5/i-married-the-dragon-i-killed/1/2026-07-21/41.jpg",
         "https://img.komiku.org/upload5/i-married-the-dragon-i-killed/1/2026-07-21/42.jpg"
-      ],
-      "shinigami_chapter_id": "829c6f3c-06a9-4c72-bad6-4bd2aeb21afd"
+      ]
     },
     {
       "slug": "i-married-the-dragon-i-killed-chapter-2",
       "number": "2",
-      "date": "13/07/2026",
+      "date": "21/07/2026",
       "chapter_id": 0,
       "page_count": 108,
       "pages": [
@@ -294,13 +292,12 @@
         "https://img.komiku.org/upload5/i-married-the-dragon-i-killed/2/2026-07-21/28_part2.jpg",
         "https://img.komiku.org/upload5/i-married-the-dragon-i-killed/2/2026-07-21/28_part3.jpg",
         "https://img.komiku.org/upload5/i-married-the-dragon-i-killed/2/2026-07-21/29.jpg"
-      ],
-      "shinigami_chapter_id": "c8908fdc-7937-4b8a-81d2-4151eca9948e"
+      ]
     },
     {
       "slug": "i-married-the-dragon-i-killed-chapter-3",
       "number": "3",
-      "date": "13/07/2026",
+      "date": "21/07/2026",
       "chapter_id": 0,
       "page_count": 106,
       "pages": [
@@ -410,13 +407,12 @@
         "https://img.komiku.org/upload5/i-married-the-dragon-i-killed/3/2026-07-21/29_part2.jpg",
         "https://img.komiku.org/upload5/i-married-the-dragon-i-killed/3/2026-07-21/29_part3.jpg",
         "https://img.komiku.org/upload5/i-married-the-dragon-i-killed/3/2026-07-21/30.jpg"
-      ],
-      "shinigami_chapter_id": "051b67db-aebb-47a3-b21d-527eb68a5093"
+      ]
     },
     {
       "slug": "i-married-the-dragon-i-killed-chapter-4",
       "number": "4",
-      "date": "14/07/2026",
+      "date": "21/07/2026",
       "chapter_id": 0,
       "page_count": 80,
       "pages": [
@@ -500,13 +496,12 @@
         "https://img.komiku.org/upload5/i-married-the-dragon-i-killed/4/2026-07-21/22_part3.jpg",
         "https://img.komiku.org/upload5/i-married-the-dragon-i-killed/4/2026-07-21/23.jpg",
         "https://img.komiku.org/upload5/i-married-the-dragon-i-killed/4/2026-07-21/24.jpg"
-      ],
-      "shinigami_chapter_id": "4efdf405-e593-4741-bc26-bb84fa70db80"
+      ]
     },
     {
       "slug": "i-married-the-dragon-i-killed-chapter-5",
       "number": "5",
-      "date": "14/07/2026",
+      "date": "21/07/2026",
       "chapter_id": 0,
       "page_count": 80,
       "pages": [
@@ -590,13 +585,12 @@
         "https://img.komiku.org/upload5/i-married-the-dragon-i-killed/5/2026-07-21/22_part3.jpg",
         "https://img.komiku.org/upload5/i-married-the-dragon-i-killed/5/2026-07-21/23.jpg",
         "https://img.komiku.org/upload5/i-married-the-dragon-i-killed/5/2026-07-21/24.jpg"
-      ],
-      "shinigami_chapter_id": "ffd42b8b-37fb-4ee8-97aa-80e57703d0b3"
+      ]
     },
     {
       "slug": "i-married-the-dragon-i-killed-chapter-6",
       "number": "6",
-      "date": "14/07/2026",
+      "date": "21/07/2026",
       "chapter_id": 0,
       "page_count": 76,
       "pages": [
@@ -676,8 +670,7 @@
         "https://img.komiku.org/upload5/i-married-the-dragon-i-killed/6/2026-07-21/20_part3.jpg",
         "https://img.komiku.org/upload5/i-married-the-dragon-i-killed/6/2026-07-21/21.jpg",
         "https://img.komiku.org/upload5/i-married-the-dragon-i-killed/6/2026-07-21/22.jpg"
-      ],
-      "shinigami_chapter_id": "b52285cd-a8f0-4333-8cd4-909e894b6fd5"
+      ]
     },
     {
       "slug": "i-married-the-dragon-i-killed-chapter-7",
@@ -761,8 +754,7 @@
         "https://img.komiku.org/upload5/i-married-the-dragon-i-killed/7/2026-07-21/20_part3.jpg",
         "https://img.komiku.org/upload5/i-married-the-dragon-i-killed/7/2026-07-21/21.jpg",
         "https://img.komiku.org/upload5/i-married-the-dragon-i-killed/7/2026-07-21/22.jpg"
-      ],
-      "shinigami_chapter_id": "27e4d771-05bc-4d10-8f27-87d4c6c717fe"
+      ]
     },
     {
       "slug": "i-married-the-dragon-i-killed-chapter-8",
@@ -850,8 +842,7 @@
         "https://img.komiku.org/upload5/i-married-the-dragon-i-killed/8/2026-07-28/21_part2.webp",
         "https://img.komiku.org/upload5/i-married-the-dragon-i-killed/8/2026-07-28/21_part3.webp",
         "https://img.komiku.org/upload5/i-married-the-dragon-i-killed/8/2026-07-28/22.webp"
-      ],
-      "shinigami_chapter_id": "794db541-a642-4d62-81b5-ea1ac658185b"
+      ]
     },
     {
       "slug": "i-married-the-dragon-i-killed-chapter-9",
@@ -939,8 +930,7 @@
         "https://img.komiku.org/upload5/i-married-the-dragon-i-killed/9/2026-08-04/21_part3.jpg",
         "https://img.komiku.org/upload5/i-married-the-dragon-i-killed/9/2026-08-04/22.jpg",
         "https://img.komiku.org/upload5/i-married-the-dragon-i-killed/9/2026-08-04/23.jpg"
-      ],
-      "shinigami_chapter_id": "5ce11fb7-c0bf-4e43-abf2-602e7fa6bcf4"
+      ]
     },
     {
       "slug": "i-married-the-dragon-i-killed-chapter-10",
@@ -1023,8 +1013,7 @@
         "https://img.komiku.org/upload5/i-married-the-dragon-i-killed/10/2026-08-10/21.webp",
         "https://img.komiku.org/upload5/i-married-the-dragon-i-killed/10/2026-08-10/22.webp",
         "https://img.komiku.org/upload5/i-married-the-dragon-i-killed/10/2026-08-10/23.webp"
-      ],
-      "shinigami_chapter_id": "a03ce913-efcf-4f73-abff-a55990a2bb41"
+      ]
     },
     {
       "slug": "i-married-the-dragon-i-killed-chapter-11",
@@ -1114,13 +1103,12 @@
         "https://img.komiku.org/upload5/i-married-the-dragon-i-killed/11/2026-08-18/21_part2.webp",
         "https://img.komiku.org/upload5/i-married-the-dragon-i-killed/11/2026-08-18/21_part3.webp",
         "https://img.komiku.org/upload5/i-married-the-dragon-i-killed/11/2026-08-18/22.webp"
-      ],
-      "shinigami_chapter_id": "8f7aa164-c561-4e9b-af4a-888697c4cc21"
+      ]
     },
     {
       "slug": "i-married-the-dragon-i-killed-chapter-12",
       "number": "12",
-      "date": "24/08/2026",
+      "date": "25/08/2026",
       "chapter_id": 0,
       "page_count": 71,
       "pages": [
@@ -1195,13 +1183,12 @@
         "https://img.komiku.org/upload5/i-married-the-dragon-i-killed/12/2026-08-24/18_part2.webp",
         "https://img.komiku.org/upload5/i-married-the-dragon-i-killed/12/2026-08-24/18_part3.webp",
         "https://img.komiku.org/upload5/i-married-the-dragon-i-killed/12/2026-08-24/19.webp"
-      ],
-      "shinigami_chapter_id": "181337e4-97cc-4254-8ec5-dccace08e54a"
+      ]
     },
     {
       "slug": "i-married-the-dragon-i-killed-chapter-13",
       "number": "13",
-      "date": "31/08/2026",
+      "date": "01/09/2026",
       "chapter_id": 0,
       "page_count": 71,
       "pages": [
@@ -1276,13 +1263,12 @@
         "https://img.komiku.org/upload5/i-married-the-dragon-i-killed/13/2026-08-31/18_part2.webp",
         "https://img.komiku.org/upload5/i-married-the-dragon-i-killed/13/2026-08-31/18_part3.webp",
         "https://img.komiku.org/upload5/i-married-the-dragon-i-killed/13/2026-08-31/19.webp"
-      ],
-      "shinigami_chapter_id": "6fde55a2-211c-4e76-8f78-2fbf5e04fc51"
+      ]
     },
     {
       "slug": "i-married-the-dragon-i-killed-chapter-14",
       "number": "14",
-      "date": "07/09/2026",
+      "date": "08/09/2026",
       "chapter_id": 0,
       "page_count": 70,
       "pages": [
@@ -1356,13 +1342,12 @@
         "https://img.komiku.org/upload5/i-married-the-dragon-i-killed/14/2026-09-07/18_part2.webp",
         "https://img.komiku.org/upload5/i-married-the-dragon-i-killed/14/2026-09-07/18_part3.webp",
         "https://img.komiku.org/upload5/i-married-the-dragon-i-killed/14/2026-09-07/19.webp"
-      ],
-      "shinigami_chapter_id": "92d90902-77cf-40fa-9fad-2ea567f39437"
+      ]
     },
     {
       "slug": "i-married-the-dragon-i-killed-chapter-15",
       "number": "15",
-      "date": "14/09/2026",
+      "date": "15/09/2026",
       "chapter_id": 0,
       "page_count": 74,
       "pages": [
@@ -1440,8 +1425,7 @@
         "https://img.komiku.org/upload5/i-married-the-dragon-i-killed/15/2026-09-14/19_part2.webp",
         "https://img.komiku.org/upload5/i-married-the-dragon-i-killed/15/2026-09-14/19_part3.webp",
         "https://img.komiku.org/upload5/i-married-the-dragon-i-killed/15/2026-09-14/20.webp"
-      ],
-      "shinigami_chapter_id": "19287d88-28e2-445c-98cc-ab5e661ba1dd"
+      ]
     },
     {
       "slug": "i-married-the-dragon-i-killed-chapter-16",
@@ -1525,8 +1509,7 @@
         "https://img.komiku.org/upload5/i-married-the-dragon-i-killed/16/2026-09-21/20_part2.webp",
         "https://img.komiku.org/upload5/i-married-the-dragon-i-killed/16/2026-09-21/20_part3.webp",
         "https://img.komiku.org/upload5/i-married-the-dragon-i-killed/16/2026-09-21/21.webp"
-      ],
-      "shinigami_chapter_id": "175cef2c-8c6e-473e-b61f-8b1a8dccdbca"
+      ]
     },
     {
       "slug": "i-married-the-dragon-i-killed-chapter-17",
@@ -1606,8 +1589,7 @@
         "https://img.komiku.org/upload5/i-married-the-dragon-i-killed/17/2026-09-29/18_part3.webp",
         "https://img.komiku.org/upload5/i-married-the-dragon-i-killed/17/2026-09-29/19.webp",
         "https://img.komiku.org/upload5/i-married-the-dragon-i-killed/17/2026-09-29/20.webp"
-      ],
-      "shinigami_chapter_id": "a06c7d8a-be56-44c2-a35c-b2346cf0fedb"
+      ]
     },
     {
       "slug": "i-married-the-dragon-i-killed-chapter-18",
@@ -1682,8 +1664,7 @@
         "https://img.komiku.org/upload5/i-married-the-dragon-i-killed/18/2026-10-06/17_part3.webp",
         "https://img.komiku.org/upload5/i-married-the-dragon-i-killed/18/2026-10-06/18.webp",
         "https://img.komiku.org/upload5/i-married-the-dragon-i-killed/18/2026-10-06/19.webp"
-      ],
-      "shinigami_chapter_id": "d49950f3-61d2-4c65-98c6-584cb671870a"
+      ]
     },
     {
       "slug": "i-married-the-dragon-i-killed-chapter-19",
@@ -1761,8 +1742,7 @@
         "https://img.komiku.org/upload5/i-married-the-dragon-i-killed/19/2026-10-13/18_part2.webp",
         "https://img.komiku.org/upload5/i-married-the-dragon-i-killed/19/2026-10-13/19.webp",
         "https://img.komiku.org/upload5/i-married-the-dragon-i-killed/19/2026-10-13/20.webp"
-      ],
-      "shinigami_chapter_id": "fafe19f3-c0f5-48f1-8885-e156b3901420"
+      ]
     },
     {
       "slug": "i-married-the-dragon-i-killed-chapter-20",
@@ -1840,8 +1820,7 @@
         "https://img.komiku.org/upload5/i-married-the-dragon-i-killed/20/2026-10-20/18_part2.webp",
         "https://img.komiku.org/upload5/i-married-the-dragon-i-killed/20/2026-10-20/19.webp",
         "https://img.komiku.org/upload5/i-married-the-dragon-i-killed/20/2026-10-20/20.webp"
-      ],
-      "shinigami_chapter_id": "9637aa7b-a317-4cd7-9b2c-5cbef50594fa"
+      ]
     },
     {
       "slug": "i-married-the-dragon-i-killed-chapter-21",
@@ -1916,8 +1895,7 @@
         "https://img.komiku.org/upload5/i-married-the-dragon-i-killed/21/2026-10-27/17_part3.webp",
         "https://img.komiku.org/upload5/i-married-the-dragon-i-killed/21/2026-10-27/18.webp",
         "https://img.komiku.org/upload5/i-married-the-dragon-i-killed/21/2026-10-27/19.webp"
-      ],
-      "shinigami_chapter_id": "b1e5ce8e-4b93-405e-85c7-2373f0320e04"
+      ]
     },
     {
       "slug": "i-married-the-dragon-i-killed-chapter-22",
@@ -1998,8 +1976,7 @@
         "https://img.komiku.org/upload5/i-married-the-dragon-i-killed/22/2026-11-03/19.webp",
         "https://img.komiku.org/upload5/i-married-the-dragon-i-killed/22/2026-11-03/20.webp",
         "https://img.komiku.org/upload5/i-married-the-dragon-i-killed/22/2026-11-03/21.webp"
-      ],
-      "shinigami_chapter_id": "b934d2e2-e348-4f08-9103-93bf26ac0258"
+      ]
     },
     {
       "slug": "i-married-the-dragon-i-killed-chapter-23",
@@ -2090,8 +2067,7 @@
         "https://img.komiku.org/upload5/i-married-the-dragon-i-killed/23/2026-11-11/22_part2.webp",
         "https://img.komiku.org/upload5/i-married-the-dragon-i-killed/23/2026-11-11/22_part3.webp",
         "https://img.komiku.org/upload5/i-married-the-dragon-i-killed/23/2026-11-11/22_part4.webp"
-      ],
-      "shinigami_chapter_id": "8808a398-75d8-4ca2-b120-ef6ffcd5c7ce"
+      ]
     },
     {
       "slug": "i-married-the-dragon-i-killed-chapter-24",
@@ -2173,13 +2149,12 @@
         "https://img.komiku.org/upload5/i-married-the-dragon-i-killed/24/2026-11-18/19_part2_ba3e00.webp",
         "https://img.komiku.org/upload5/i-married-the-dragon-i-killed/24/2026-11-18/19_part3_01593b.webp",
         "https://img.komiku.org/upload5/i-married-the-dragon-i-killed/24/2026-11-18/20_35b02f.webp"
-      ],
-      "shinigami_chapter_id": "89517330-0ddc-465c-a0c2-ba4e8f963f7b"
+      ]
     },
     {
       "slug": "i-married-the-dragon-i-killed-chapter-25",
       "number": "25",
-      "date": "23/11/2026",
+      "date": "24/11/2026",
       "chapter_id": 0,
       "page_count": 79,
       "pages": [
@@ -2262,8 +2237,7 @@
         "https://img.komiku.org/upload5/i-married-the-dragon-i-killed/25/2026-11-23/21_part1_a2e7b4.webp",
         "https://img.komiku.org/upload5/i-married-the-dragon-i-killed/25/2026-11-23/21_part2_7ce728.webp",
         "https://img.komiku.org/upload5/i-married-the-dragon-i-killed/25/2026-11-23/22_1d2b69.webp"
-      ],
-      "shinigami_chapter_id": "1f0c2fbe-15f8-4db9-8eff-10247ad640fc"
+      ]
     },
     {
       "slug": "i-married-the-dragon-i-killed-chapter-26",
@@ -2342,8 +2316,7 @@
         "https://img.komiku.org/upload5/i-married-the-dragon-i-killed/26/2026-12-03/18_part3.webp",
         "https://img.komiku.org/upload5/i-married-the-dragon-i-killed/26/2026-12-03/18_part4.webp",
         "https://img.komiku.org/upload5/i-married-the-dragon-i-killed/26/2026-12-03/19.webp"
-      ],
-      "shinigami_chapter_id": "df620705-9cd5-4f9d-8312-c118ca2817f2"
+      ]
     }
   ]
 }

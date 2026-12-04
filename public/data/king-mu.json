@@ -1,0 +1,73 @@
+{
+  "slug": "king-mu",
+  "title": "King MU",
+  "thumbnail": "https://cdn.shinigami.gg/thumbnail/cover/banner_1796391669544_6vk8cy.jpg",
+  "alt_title": "회귀한 줄 모르고 구단이 방출함 | The Team Released Me Without Knowing I'd Regressed",
+  "type": "Manhwa",
+  "genres": [
+    "Sports",
+    "Action",
+    "Drama"
+  ],
+  "author": "Sancheon, Meoyeon",
+  "status": 1,
+  "synopsis": "Dari Author yang mengerjakan The Heavenly Demon Can’t Live A Normal Life.\n\n\n\nHarapan Manchester, Kang Hyunwoo!\n\n\n\nDi kehidupan pertamanya, ia tenggelam dalam hura-hura dan hanya merasakan masa jaya yang singkat.\n\nDi kehidupan keduanya setelah regresi, ia mencurahkan seluruh hidupnya untuk sepak bola dan meraih kesuksesan.\n\n\n\nNamun, yang ia dapatkan justru kanker yang diderita ayahnya.\n\nSaat ia memilih regresi terakhir demi keluarganya, tim yang telah ia bela sepenuh hati malah melepasnya.\n\n\n\nMeski begitu, Hyunwoo tidak menyerah. Bersama klub barunya, ia bertekad mengalahkan Manchester\n\ndan merebut trofi juara dari tangan mereka.\n\n\n\nAkankah tantangan terakhirnya berhasil?\n\n\n\nKING MU !!!",
+  "source": "shinigami",
+  "shinigami_manga_id": "fda82ad7-f982-4b25-8577-c467c0ab67a8",
+  "chapters": [
+    {
+      "slug": "king-mu-chapter-1",
+      "number": "1",
+      "date": "01/12/2026",
+      "chapter_id": 0,
+      "page_count": 0,
+      "pages": [],
+      "shinigami_chapter_id": "2d4f9096-2507-494d-a951-5f8b3648f367"
+    },
+    {
+      "slug": "king-mu-chapter-2",
+      "number": "2",
+      "date": "02/12/2026",
+      "chapter_id": 0,
+      "page_count": 0,
+      "pages": [],
+      "shinigami_chapter_id": "e231862c-5757-417c-b2be-0ed9a062e192"
+    },
+    {
+      "slug": "king-mu-chapter-3",
+      "number": "3",
+      "date": "02/12/2026",
+      "chapter_id": 0,
+      "page_count": 0,
+      "pages": [],
+      "shinigami_chapter_id": "499a2854-e200-499f-a4b6-fce601a495e0"
+    },
+    {
+      "slug": "king-mu-chapter-4",
+      "number": "4",
+      "date": "02/12/2026",
+      "chapter_id": 0,
+      "page_count": 0,
+      "pages": [],
+      "shinigami_chapter_id": "f8494686-4e6c-4d0c-9e19-5a7df334189e"
+    },
+    {
+      "slug": "king-mu-chapter-5",
+      "number": "5",
+      "date": "03/12/2026",
+      "chapter_id": 0,
+      "page_count": 0,
+      "pages": [],
+      "shinigami_chapter_id": "1ac66842-1430-4bc3-9ab1-6c4d75d73f70"
+    },
+    {
+      "slug": "king-mu-chapter-6",
+      "number": "6",
+      "date": "03/12/2026",
+      "chapter_id": 0,
+      "page_count": 0,
+      "pages": [],
+      "shinigami_chapter_id": "4b348023-d23e-4e43-a3e1-e59acab1fd43"
+    }
+  ]
+}
