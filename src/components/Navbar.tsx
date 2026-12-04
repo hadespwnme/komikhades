@@ -25,6 +25,7 @@ export default function Navbar() {
   const [searchResults, setSearchResults] = useState<SearchSuggestion[]>([]);
   const [searchLoading, setSearchLoading] = useState(false);
   const [mobileSearchOpen, setMobileSearchOpen] = useState(false);
+  const [desktopSearchOpen, setDesktopSearchOpen] = useState(false);
 
   const segments = pathname.split("/").filter(Boolean);
   const isReader = segments[0] === "comic" && segments.length === 3;
@@ -112,67 +113,21 @@ export default function Navbar() {
             </svg>
           </button>
 
-          {/* Search bar */}
-          <form onSubmit={handleSearch} className="hidden md:block flex-1 max-w-xs md:max-w-sm relative">
-            <input
-              type="text"
-              placeholder="Cari komik..."
-              value={searchQuery}
-              onChange={(e) => {
-                const value = e.target.value;
-                setSearchQuery(value);
-                if (value.trim().length < 3) {
-                  setSearchResults([]);
-                  setSearchLoading(false);
-                }
-              }}
-              role="combobox"
-              aria-autocomplete="list"
-              aria-expanded={searchQuery.trim().length >= 3}
-              aria-controls="search-suggestions"
-              className="w-full pl-9 pr-3 py-1.5 rounded-lg bg-surface2 border border-border text-sm text-text placeholder:text-muted focus:outline-none focus:border-accent/50 transition-all"
-              style={{ fontFamily: "'Poppins', sans-serif" }}
-            />
-            <svg className="absolute left-2.5 top-1/2 -translate-y-1/2 w-4 h-4 text-muted pointer-events-none"
-              fill="none" viewBox="0 0 24 24" stroke="currentColor">
-              <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2}
-                d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />
-            </svg>
-            {searchQuery.trim().length >= 3 && (
-              <div
-                id="search-suggestions"
-                role="listbox"
-                className="absolute left-0 right-0 top-full z-50 mt-2 overflow-hidden rounded-xl border border-border bg-surface shadow-2xl"
-              >
-                {searchLoading ? (
-                  <p className="px-4 py-3 text-xs text-muted">Mencari...</p>
-                ) : searchResults.length > 0 ? (
-                  searchResults.map((comic) => (
-                    <Link
-                      key={comic.slug}
-                      href={`/comic/${comic.slug}`}
-                      role="option"
-                      onClick={() => setSearchResults([])}
-                      className="flex items-center gap-3 border-b border-border px-3 py-2.5 last:border-0 hover:bg-surface2"
-                    >
-                      {/* eslint-disable-next-line @next/next/no-img-element */}
-                      <img src={comic.thumbnail} alt="" className="h-10 w-7 rounded object-cover" />
-                      <span className="min-w-0 flex-1">
-                        <span className="block truncate text-sm text-text">{comic.title}</span>
-                        <span className="block text-[11px] text-muted">Chapter {comic.latest_chapter}</span>
-                      </span>
-                    </Link>
-                  ))
-                ) : (
-                  <p className="px-4 py-3 text-xs text-muted">Komik tidak ditemukan</p>
-                )}
-              </div>
-            )}
-          </form>
         </div>
 
         {/* Right side */}
         <div className="flex items-center gap-2 md:gap-3 flex-shrink-0">
+          <button
+            type="button"
+            onClick={() => setDesktopSearchOpen(true)}
+            aria-label="Buka pencarian"
+            className="hidden h-11 w-11 items-center justify-center rounded-full text-muted transition-colors hover:bg-surface2 hover:text-accent focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent md:flex"
+          >
+            <svg className="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />
+            </svg>
+          </button>
+
           {user && (
             <Link
               href="/library"
@@ -247,6 +202,81 @@ export default function Navbar() {
         </div>
       </div>
 
+      {desktopSearchOpen && (
+        <>
+          <button
+            type="button"
+            aria-label="Tutup pencarian"
+            onClick={() => setDesktopSearchOpen(false)}
+            className="fixed inset-0 z-40 hidden cursor-default bg-black/60 md:block"
+          />
+          <div className="absolute left-1/2 top-full z-50 hidden w-[min(640px,calc(100vw-2rem))] -translate-x-1/2 pt-3 md:block">
+            <div className="rounded-2xl border border-border bg-bg p-4 shadow-2xl" style={{ fontFamily: "'Poppins', sans-serif" }}>
+              <form onSubmit={handleSearch} className="relative">
+                <div className="flex h-14 items-center rounded-xl bg-surface2 px-4">
+                  <svg className="h-6 w-6 shrink-0 text-[#f5c518]" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />
+                  </svg>
+                  <input
+                    type="text"
+                    autoFocus
+                    placeholder="Cari judul manga..."
+                    value={searchQuery}
+                    onChange={(e) => {
+                      const value = e.target.value;
+                      setSearchQuery(value);
+                      if (value.trim().length < 3) {
+                        setSearchResults([]);
+                        setSearchLoading(false);
+                      }
+                    }}
+                    role="combobox"
+                    aria-autocomplete="list"
+                    aria-expanded={searchQuery.trim().length >= 3}
+                    aria-controls="desktop-search-suggestions"
+                    className="min-w-0 flex-1 bg-transparent px-3 py-2 text-base text-text placeholder:text-muted focus:outline-none"
+                  />
+                </div>
+
+                {searchQuery.trim().length >= 3 && (
+                  <div
+                    id="desktop-search-suggestions"
+                    role="listbox"
+                    className="absolute left-0 right-0 top-full z-10 mt-3 overflow-hidden rounded-xl border border-border bg-surface shadow-2xl"
+                  >
+                    {searchLoading ? (
+                      <p className="px-4 py-3 text-xs text-muted">Mencari...</p>
+                    ) : searchResults.length > 0 ? (
+                      searchResults.map((comic) => (
+                        <Link
+                          key={comic.slug}
+                          href={`/comic/${comic.slug}`}
+                          role="option"
+                          onClick={() => {
+                            setSearchResults([]);
+                            setDesktopSearchOpen(false);
+                          }}
+                          className="flex items-center gap-3 border-b border-border px-3 py-2.5 last:border-0 hover:bg-surface2"
+                        >
+                          {/* eslint-disable-next-line @next/next/no-img-element */}
+                          <img src={comic.thumbnail} alt="" className="h-10 w-7 rounded object-cover" />
+                          <span className="min-w-0 flex-1">
+                            <span className="block truncate text-sm text-text">{comic.title}</span>
+                            <span className="block text-[11px] text-muted">Chapter {comic.latest_chapter}</span>
+                          </span>
+                        </Link>
+                      ))
+                    ) : (
+                      <p className="px-4 py-3 text-xs text-muted">Komik tidak ditemukan</p>
+                    )}
+                  </div>
+                )}
+              </form>
+            </div>
+          </div>
+        </>
+      )}
+
       {mobileSearchOpen && (
         <div className="md:hidden flex items-center gap-2 border-t border-border bg-bg px-3 py-3">
           <button
@@ -284,10 +314,6 @@ export default function Navbar() {
                 aria-controls="mobile-search-suggestions"
                 className="min-w-0 flex-1 bg-transparent px-3 py-2 text-base text-text placeholder:text-muted focus:outline-none"
               />
-              <span className="mx-2 h-8 w-px shrink-0 bg-border" aria-hidden="true" />
-              <svg className="h-7 w-7 shrink-0 text-[#f5c518]" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
-                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M3 5h18l-7 8v5l-4 2v-7L3 5z" />
-              </svg>
             </div>
 
             {searchQuery.trim().length >= 3 && (
