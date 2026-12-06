@@ -4398,5 +4398,32 @@
     "chapter_count": 163,
     "latest_chapter": "163",
     "latest_date": "05/12/2026"
+  },
+  {
+    "slug": "a-regressors-tale-of-cultivation",
+    "title": "A Regressor’s Tale of Cultivation",
+    "thumbnail": "https://cdn.shinigami.gg/assets/image/096a8377-f104-49ef-bf31-f507a81a5111.jpg",
+    "alt_title": "회귀수선전 | Hoegwi Suseonjeon | A Regressor's Tale of Cultivation | La Leyenda de Cultivación de un Regresor | The Regressor’s Tale of Cultivation | 回歸修仙傳",
+    "type": "Manhwa",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Fantasy",
+      "Martial Arts",
+      "Supernatural",
+      "Tragedy",
+      "Isekai",
+      "Psychological",
+      "Historical",
+      "Wuxia"
+    ],
+    "author": "Amazing, Kim Muhyeon",
+    "status": 1,
+    "synopsis": "Sebuah kematian yang datang setelah penderitaan bertahun-tahun di titik terendah, tanpa bakat sedikit pun.   Itulah kehidupan pertamaku, dan awal dari sebuah regresi yang terus berulang.",
+    "source": "shinigami",
+    "shinigami_manga_id": "2b614e49-fbc3-49a7-b9c0-0c35fc4caa07",
+    "chapter_count": 41,
+    "latest_chapter": "41",
+    "latest_date": "04/12/2026"
   }
 ]
