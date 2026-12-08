@@ -426,7 +426,7 @@
     "status": "",
     "synopsis": "",
     "source": "kiryuu",
-    "chapter_count": 432,
+    "chapter_count": 433,
     "latest_chapter": "1.147631",
     "latest_date": ""
   },
@@ -606,7 +606,7 @@
     "status": "",
     "synopsis": "",
     "source": "kiryuu",
-    "chapter_count": 66,
+    "chapter_count": 67,
     "latest_chapter": "0.725161",
     "latest_date": ""
   },
@@ -668,7 +668,7 @@
     "status": "",
     "synopsis": "",
     "source": "kiryuu",
-    "chapter_count": 196,
+    "chapter_count": 197,
     "latest_chapter": "1.422231",
     "latest_date": ""
   },
@@ -1081,7 +1081,7 @@
     "status": "",
     "synopsis": "",
     "source": "kiryuu",
-    "chapter_count": 323,
+    "chapter_count": 324,
     "latest_chapter": "0.154105",
     "latest_date": ""
   },
@@ -1297,7 +1297,7 @@
     "status": "",
     "synopsis": "",
     "source": "kiryuu",
-    "chapter_count": 197,
+    "chapter_count": 198,
     "latest_chapter": "1.559678",
     "latest_date": ""
   },
@@ -1459,7 +1459,7 @@
     "status": "",
     "synopsis": "",
     "source": "kiryuu",
-    "chapter_count": 103,
+    "chapter_count": 104,
     "latest_chapter": "1.548398",
     "latest_date": ""
   },
@@ -1932,7 +1932,7 @@
     "status": "",
     "synopsis": "",
     "source": "kiryuu",
-    "chapter_count": 16,
+    "chapter_count": 17,
     "latest_chapter": "1.846362",
     "latest_date": ""
   },
@@ -4661,6 +4661,83 @@
     "shinigami_manga_id": "3f1c0e4c-0aa1-4606-b51a-d7cb24766479",
     "chapter_count": 58,
     "latest_chapter": "58",
+    "latest_date": "07/12/2026"
+  },
+  {
+    "slug": "absolute-sword-sense-2",
+    "title": "Absolute Sword Sense",
+    "thumbnail": "https://cdn.shinigami.gg/thumbnail/cover/banner_1795923259705_ah4laq.jpg",
+    "alt_title": "절대검감 | Absolute Sword Sense | Perfect Sword Sense | 絶對 劍感 | Sentido Absoluto de la Espada | Le Sens de l'épée | Tuyệt Đối Kiếm Cảm | Jeoldaegeomgam | Jeoldae Geomgam | 절대검감 / 絶對 劍感 | ASS | El espadachín absoluto | 絶対剣感 | 絶對劍感 | 绝对剑感",
+    "type": "Manhwa",
+    "genres": [
+      "Romance",
+      "Comedy",
+      "Action",
+      "Adventure",
+      "Fantasy",
+      "Martial Arts",
+      "Murim",
+      "Drama",
+      "Supernatural",
+      "Historical",
+      "Wuxia"
+    ],
+    "author": "Hanjung Wolya, KDRM",
+    "status": 1,
+    "synopsis": "Dari author yang sama dengan Nano Machine Setelah ditinggalkan oleh keluarganya karena dantiannya yang rusak So Woonhwi diculik oleh Kultus Blood dan hidup sebagai matamata kelas tiga Suatu hari dia mati saat diperintahkan untuk mencari catatan rahasia legendary sword immortal Namun dia kembali ke hari ketika dia diculik sepuluh tahun yang lalu dan memperoleh kemampuan misterius yang memungkinkannya untuk mendengar suara dari pedang",
+    "source": "shinigami",
+    "shinigami_manga_id": "f0a8f3d7-d509-4ea7-b55f-b0a8127fdb99",
+    "chapter_count": 212,
+    "latest_chapter": "212",
+    "latest_date": "07/12/2026"
+  },
+  {
+    "slug": "surviving-as-a-genius-on-borrowed-time-2",
+    "title": "Surviving As A Genius On Borrowed Time",
+    "thumbnail": "https://cdn.shinigami.gg/thumbnail/cover/banner_1795921970024_khtrat.jpg",
+    "alt_title": "시한부 천재가 살아남는 법 | Chronicles of a Doomed Prodigy | How a Terminally Ill Genius Survives | Surviving as a Genius on Borrowed Time | 武術の天才が生き残る術 | 短命天才生存法 | 시한부 천재가 살아남는 법 / 武術の天才が生き残る術 / 短命天才生存法 | Sobreviviendo como un genio con tiempo prestado | Thiên Tài Đoản Mệnh",
+    "type": "Manhwa",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Fantasy",
+      "Martial Arts",
+      "Drama"
+    ],
+    "author": "JP, Cheongsiso, Blue seesaw",
+    "status": 1,
+    "synopsis": "Jung Yeonshin terlahir dengan takdir yang singkat Tidak dapat hidup lebih dari usia 20 tahun Meskipun semua orang di keluarga meremehkan dirinya Namun kemampuannya cukup luar biasa sampai bisa menciptakan seni bela dirinya sendiri Suatu hari Yeonshin sadar jika sisa hidupnya tidak banyak lagi Pada saat itulah Jung Yeonshin seorang Jenius yang sakit parah akan memulai perjuangannya untuk bertahan hidup",
+    "source": "shinigami",
+    "shinigami_manga_id": "7dbb2002-2bc7-4d75-bb48-584f1a8f278d",
+    "chapter_count": 103,
+    "latest_chapter": "103",
+    "latest_date": "08/12/2026"
+  },
+  {
+    "slug": "the-novel-extra-remake",
+    "title": "The Novel Extra (Remake)",
+    "thumbnail": "https://cdn.shinigami.gg/thumbnail/cover/banner_1795926063544_kxclfh.jpg",
+    "alt_title": "소설 속 엑스트라 | 소설 속 엑스트라 (리메이크) | TNE | Extra in the Novel | The Novel's Extra | 소설 속 엑스트라 / 소설 속 엑스트라 (리메이크) | The Ghost Writing Hero | 小説の中のエキストラ | 小说里的叛逆路人甲 | 成為我筆下小說的路人甲 | El extra de la novela",
+    "type": "Manhwa",
+    "genres": [
+      "Romance",
+      "Comedy",
+      "Action",
+      "Adventure",
+      "Fantasy",
+      "Drama",
+      "School Life",
+      "Shounen",
+      "Isekai",
+      "Sci-fi"
+    ],
+    "author": "Jee Gab Song",
+    "status": 1,
+    "synopsis": "Dimana aku Ahh aku tau tempat ini Ini adalah duniaku Dunia yang aku buat sendiri Tapi kenapa Kenapa aku bisa ada di sini",
+    "source": "shinigami",
+    "shinigami_manga_id": "c44dc1b4-898d-404c-855e-910940c0496b",
+    "chapter_count": 186,
+    "latest_chapter": "182",
     "latest_date": "07/12/2026"
   }
 ]
