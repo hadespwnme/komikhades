@@ -483,7 +483,7 @@
     "status": "",
     "synopsis": "",
     "source": "kiryuu",
-    "chapter_count": 83,
+    "chapter_count": 84,
     "latest_chapter": "1.512189",
     "latest_date": ""
   },
@@ -545,7 +545,7 @@
     "status": "",
     "synopsis": "",
     "source": "kiryuu",
-    "chapter_count": 121,
+    "chapter_count": 122,
     "latest_chapter": "1.516193",
     "latest_date": ""
   },
@@ -750,7 +750,7 @@
     "status": "",
     "synopsis": "",
     "source": "kiryuu",
-    "chapter_count": 174,
+    "chapter_count": 175,
     "latest_chapter": "1.281905",
     "latest_date": ""
   },
@@ -793,7 +793,7 @@
     "status": "",
     "synopsis": "",
     "source": "kiryuu",
-    "chapter_count": 118,
+    "chapter_count": 119,
     "latest_chapter": "0.569039",
     "latest_date": ""
   },
@@ -859,7 +859,7 @@
     "status": "",
     "synopsis": "",
     "source": "kiryuu",
-    "chapter_count": 2732,
+    "chapter_count": 3872,
     "latest_chapter": "1.147609",
     "latest_date": ""
   },
@@ -878,7 +878,7 @@
     "status": "",
     "synopsis": "",
     "source": "kiryuu",
-    "chapter_count": 30,
+    "chapter_count": 31,
     "latest_chapter": "1.773198",
     "latest_date": ""
   },
@@ -1062,7 +1062,7 @@
     "status": "",
     "synopsis": "",
     "source": "kiryuu",
-    "chapter_count": 22,
+    "chapter_count": 24,
     "latest_chapter": "0.807773",
     "latest_date": ""
   },
@@ -1504,7 +1504,7 @@
     "status": "",
     "synopsis": "",
     "source": "kiryuu",
-    "chapter_count": 1029,
+    "chapter_count": 1030,
     "latest_chapter": "1.272224",
     "latest_date": ""
   },
@@ -1649,7 +1649,7 @@
     "status": "",
     "synopsis": "",
     "source": "kiryuu",
-    "chapter_count": 30,
+    "chapter_count": 31,
     "latest_chapter": "1.804167",
     "latest_date": ""
   },
@@ -1725,7 +1725,7 @@
     "status": "",
     "synopsis": "",
     "source": "kiryuu",
-    "chapter_count": 20,
+    "chapter_count": 21,
     "latest_chapter": "1.810126",
     "latest_date": ""
   },
@@ -1913,7 +1913,7 @@
     "status": "",
     "synopsis": "",
     "source": "kiryuu",
-    "chapter_count": 74,
+    "chapter_count": 75,
     "latest_chapter": "1.586341",
     "latest_date": ""
   },
@@ -5007,5 +5007,52 @@
     "chapter_count": 188,
     "latest_chapter": "187",
     "latest_date": "10/12/2026"
+  },
+  {
+    "slug": "fell-into-the-murim-with-an-insta-kill-skill",
+    "title": "Fell Into The Murim With An Insta-Kill Skill",
+    "thumbnail": "https://cdn.shinigami.gg/thumbnail/cover/banner_1797034724964_x9zwjk.jpg",
+    "alt_title": "Dropped Into the Murim with an Instant-Kill Skill | 즉사기 들고 무림에 떨어지다 | Thrown into Murim with an Instant-Kill Skill",
+    "type": "Manhwa",
+    "genres": [
+      "Comedy",
+      "Action",
+      "Adventure",
+      "Fantasy",
+      "Martial Arts"
+    ],
+    "author": "Today Too, Parrot",
+    "status": 1,
+    "synopsis": "Yeon Sowol, seorang siswi tingkat akhir SMA asal Korea Selatan, sangat percaya diri dalam satu hal: belajar.\n\n\n\nPada hari pelaksanaan ujian masuk universitas (CSAT) yang telah lama dinanti, bus yang membawa Sowol menuju lokasi ujian terperosok keluar dari jalan raya, membuat segalanya berakhir secara tiba-tiba dan sia-sia…\n\n\n\n…atau setidaknya, itulah yang dipikirkan Sowol.\n\n\n\n\"Sepertinya aku terdampar di dunia murim.\"",
+    "source": "shinigami",
+    "shinigami_manga_id": "b99d0037-0dae-4022-a1c6-dee6327598f5",
+    "chapter_count": 6,
+    "latest_chapter": "6",
+    "latest_date": "12/12/2026"
+  },
+  {
+    "slug": "the-jaegal-clans-son-in-law-for-a-bowl-of-jjajangmyeon-2",
+    "title": "The Jaegal Clan’s Son-in-Law for a Bowl of Jjajangmyeon",
+    "thumbnail": "https://cdn.shinigami.gg/thumbnail/cover/banner_1795780550085_bt2eqi.png",
+    "alt_title": "짜장 한 그릇에 제갈세가 데릴사위",
+    "type": "Manhwa",
+    "genres": [
+      "Romance",
+      "Comedy",
+      "Fantasy",
+      "Martial Arts",
+      "Drama",
+      "Seinen",
+      "Harem",
+      "Historical"
+    ],
+    "author": "Erhut",
+    "status": 1,
+    "synopsis": "Berbekal impian menjadi koki masakan Tiongkok yang tiada duanya, sang tokoh utama tiba-tiba dan secara misterius berpindah ke masa Dinasti Song di Tiongkok! Namun, saat terbangun, ia mendapati dirinya sama sekali tidak memiliki kemampuan bela diri. Satu-satunya bekal yang ia miliki hanyalah keahlian memasak yang telah ia kuasai di kehidupan sebelumnya. Mengejutkannya, hidangan-hidangan tersebut… justru mendapat sambutan yang luar biasa positif!\n\nBisakah ia benar-benar menaklukkan dunia persilatan hanya dengan semangkuk Jjajangmyeon?\nAkankah ia mampu memikat hati masyarakat Dataran Tengah lewat sajian Jjajangmyeon-nya dan menjalani kehidupan kedua yang sukses di era tersebut?",
+    "source": "shinigami",
+    "shinigami_manga_id": "b8b7822a-c9b7-4e13-839f-0f082d48ff8f",
+    "chapter_count": 69,
+    "latest_chapter": "69",
+    "latest_date": "11/12/2026"
   }
 ]
