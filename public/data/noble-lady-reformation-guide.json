@@ -1,7 +1,7 @@
 {
   "slug": "noble-lady-reformation-guide",
   "title": "Noble Lady Reformation Guide",
-  "thumbnail": "http://v7.kiryuu.to/wp-content/uploads/2026/08/image_2026-08-31_094138528.png",
+  "thumbnail": "https://v8.kiryuu.to/wp-content/uploads/2026/08/image_2026-08-31_094138528.png",
   "alt_title": "",
   "type": "Manga",
   "genres": [
@@ -435,6 +435,14 @@
     {
       "slug": "noble-lady-reformation-guide-chapter-54.849219",
       "number": "54.849219",
+      "date": "",
+      "chapter_id": 0,
+      "page_count": 0,
+      "pages": []
+    },
+    {
+      "slug": "noble-lady-reformation-guide-chapter-55.850995",
+      "number": "55.850995",
       "date": "",
       "chapter_id": 0,
       "page_count": 0,

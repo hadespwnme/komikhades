@@ -1,7 +1,7 @@
 {
   "slug": "kingdom",
   "title": "Kingdom",
-  "thumbnail": "http://v7.kiryuu.to/wp-content/uploads/2021/03/a98af85b-ff57-49c3-b7bc-d48b996cc77b-978099-eKZjY7ni.jpg",
+  "thumbnail": "https://v8.kiryuu.to/wp-content/uploads/2021/03/a98af85b-ff57-49c3-b7bc-d48b996cc77b-978099-eKZjY7ni.jpg",
   "alt_title": "",
   "type": "Manga",
   "genres": [
@@ -7171,6 +7171,14 @@
     {
       "slug": "kingdom-chapter-896.848898",
       "number": "896.848898",
+      "date": "",
+      "chapter_id": 0,
+      "page_count": 0,
+      "pages": []
+    },
+    {
+      "slug": "kingdom-chapter-897.851017",
+      "number": "897.851017",
       "date": "",
       "chapter_id": 0,
       "page_count": 0,
