@@ -466,7 +466,7 @@
     "status": "",
     "synopsis": "",
     "source": "kiryuu",
-    "chapter_count": 550,
+    "chapter_count": 551,
     "latest_chapter": "1.388219",
     "latest_date": ""
   },
@@ -917,7 +917,7 @@
     "status": "",
     "synopsis": "",
     "source": "kiryuu",
-    "chapter_count": 32,
+    "chapter_count": 33,
     "latest_chapter": "1.805560",
     "latest_date": ""
   },
@@ -1546,7 +1546,7 @@
     "status": "",
     "synopsis": "",
     "source": "kiryuu",
-    "chapter_count": 65,
+    "chapter_count": 66,
     "latest_chapter": "1.692300",
     "latest_date": ""
   },
@@ -1826,7 +1826,7 @@
     "status": "",
     "synopsis": "",
     "source": "kiryuu",
-    "chapter_count": 157,
+    "chapter_count": 158,
     "latest_chapter": "0.744648",
     "latest_date": ""
   },
@@ -1893,7 +1893,7 @@
     "status": "",
     "synopsis": "",
     "source": "kiryuu",
-    "chapter_count": 375,
+    "chapter_count": 376,
     "latest_chapter": "1.327142",
     "latest_date": ""
   },
@@ -5123,5 +5123,52 @@
     "chapter_count": 144,
     "latest_chapter": "144",
     "latest_date": "12/12/2026"
+  },
+  {
+    "slug": "a-former-pastor-in-another-world",
+    "title": "A Former Pastor In Another World",
+    "thumbnail": "https://cdn.shinigami.gg/thumbnail/cover/banner_1797172771388_430nr3.jpg",
+    "alt_title": "전직 목사가 이세계에서 살아가는 법",
+    "type": "Manhwa",
+    "genres": [
+      "Comedy",
+      "Action",
+      "Fantasy",
+      "Harem",
+      "Magic"
+    ],
+    "author": "SAMmagicboy, MammothXM",
+    "status": 1,
+    "synopsis": "Kim Gwang-o, seorang pendeta ternama di sebuah gereja besar di Gangnam.\n\n\n\nDi puncak kesuksesannya, ia tertabrak truk dan bereinkarnasi ke dunia lain—hanya untuk mendapati dirinya diburu oleh para hantu.\n\n\n\nTanpa perlindungan dari Dewanya sendiri, Pendeta Kim memutuskan untuk mengabdi kepada Solterra, satu-satunya dewa sejati di dunia baru ini.\n\n\n\n\"Pujilah Matahari!\"\n\n\n\nDemikianlah dimulainya kisah bertahan hidup yang penuh kecurigaan sekaligus penuh pengabdian dari seorang mantan pendeta di dunia lain.",
+    "source": "shinigami",
+    "shinigami_manga_id": "2614fde2-3390-4823-9c58-cf381792c07e",
+    "chapter_count": 8,
+    "latest_chapter": "8",
+    "latest_date": "14/12/2026"
+  },
+  {
+    "slug": "the-ultimate-of-all-ages-2",
+    "title": "The Ultimate of All Ages",
+    "thumbnail": "https://cdn.shinigami.gg/assets/cover/4cf349a5e882.jpeg",
+    "alt_title": "The Ancient Sovereign of Eternity | Zhè Yí Shì Wǒ Yào Dāng Zhì Zūn | Rebirth of the Ultimate Master | The Ultimate of All Ages | The Eternal Supreme | Still Supreme in My Second Life | 这一世我要当至尊 | 万古至尊 | 這一世我要當至尊 | Vạn Cổ Chí Tôn | O Antigo Soberano da Eternidade | 这一世我要当至尊 / 万古至尊 / 這一世我要當至尊 | Ancient One | Eternal Deity | Eternal Supreme | Everlasting Supreme | The Ancient One | 二度目の人生俺は至尊になる | 만고지존 | The Ultimate of All Ages Novels",
+    "type": "Manhua",
+    "genres": [
+      "Romance",
+      "Comedy",
+      "Action",
+      "Adventure",
+      "Fantasy",
+      "Martial Arts",
+      "Shounen",
+      "Wuxia"
+    ],
+    "author": "Tai Yi Sheng Shui",
+    "status": 1,
+    "synopsis": "Pertama di antara sepuluh kaisar bela diri Kaisar Bela Diri Peerless Gu Feiyang menemui ajalnya di pegunungan Tiandang Dia bereinkarnasi lima belas tahun kemudian sebagai Li Yun Xiao dari Bangsa Tianshui dan dengan demikian memulai pertempuran yang menantang surga dengan talenta yang tak terhitung jumlahnya dari generasi saat ini Seni bela diri dari sembilan surga dan sepuluh realm suci Sejak saat itu seluruh dunia dibakar",
+    "source": "shinigami",
+    "shinigami_manga_id": "684788e1-8835-43aa-b134-de23e196b6f6",
+    "chapter_count": 592,
+    "latest_chapter": "592",
+    "latest_date": "14/12/2026"
   }
 ]
