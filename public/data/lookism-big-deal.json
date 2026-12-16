@@ -1,0 +1,71 @@
+{
+  "slug": "lookism-big-deal",
+  "title": "Lookism: Big Deal",
+  "thumbnail": "https://cdn.shinigami.gg/thumbnail/cover/banner_1797347418682_h8qh05.webp",
+  "alt_title": "빅딜",
+  "type": "Manhwa",
+  "genres": [
+    "Action"
+  ],
+  "author": "Pak Taejun",
+  "status": 1,
+  "synopsis": "Daniel adalah seorang penyendiri yang kurang menarik, yang tiba-tiba terbangun di dalam tubuh yang berbeda. Kini, dengan sosok baru yang tinggi, tampan, dan jauh lebih keren, Daniel bertekad untuk meraih segala hal yang sebelumnya tidak bisa ia dapatkan. Seberapa jauh ia akan melangkah demi mempertahankan tubuh barunya... serta rahasia-rahasianya?",
+  "source": "shinigami",
+  "shinigami_manga_id": "b68bd8de-1494-489e-88f1-fa8b5a4f4d09",
+  "chapters": [
+    {
+      "slug": "lookism-big-deal-chapter-1",
+      "number": "1",
+      "date": "15/12/2026",
+      "chapter_id": 0,
+      "page_count": 0,
+      "pages": [],
+      "shinigami_chapter_id": "8744463b-696a-4dd2-a408-fa5298a5d241"
+    },
+    {
+      "slug": "lookism-big-deal-chapter-2",
+      "number": "2",
+      "date": "15/12/2026",
+      "chapter_id": 0,
+      "page_count": 0,
+      "pages": [],
+      "shinigami_chapter_id": "e02396c0-0b8f-4dd5-a7bd-b90c752dd16e"
+    },
+    {
+      "slug": "lookism-big-deal-chapter-3",
+      "number": "3",
+      "date": "15/12/2026",
+      "chapter_id": 0,
+      "page_count": 0,
+      "pages": [],
+      "shinigami_chapter_id": "6b3a493c-3c58-4149-ac3e-e7834446d403"
+    },
+    {
+      "slug": "lookism-big-deal-chapter-4",
+      "number": "4",
+      "date": "15/12/2026",
+      "chapter_id": 0,
+      "page_count": 0,
+      "pages": [],
+      "shinigami_chapter_id": "79fd16af-6323-4085-8087-76326ca190d9"
+    },
+    {
+      "slug": "lookism-big-deal-chapter-5",
+      "number": "5",
+      "date": "15/12/2026",
+      "chapter_id": 0,
+      "page_count": 0,
+      "pages": [],
+      "shinigami_chapter_id": "757b14a2-ead7-4758-ac1c-daf49e7ea142"
+    },
+    {
+      "slug": "lookism-big-deal-chapter-6",
+      "number": "6",
+      "date": "15/12/2026",
+      "chapter_id": 0,
+      "page_count": 0,
+      "pages": [],
+      "shinigami_chapter_id": "fd2622c3-5eb2-4dbf-9493-4d31abc6f5b8"
+    }
+  ]
+}

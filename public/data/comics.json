@@ -426,7 +426,7 @@
     "status": "",
     "synopsis": "",
     "source": "kiryuu",
-    "chapter_count": 433,
+    "chapter_count": 434,
     "latest_chapter": "1.147631",
     "latest_date": ""
   },
@@ -606,7 +606,7 @@
     "status": "",
     "synopsis": "",
     "source": "kiryuu",
-    "chapter_count": 67,
+    "chapter_count": 68,
     "latest_chapter": "0.725161",
     "latest_date": ""
   },
@@ -668,7 +668,7 @@
     "status": "",
     "synopsis": "",
     "source": "kiryuu",
-    "chapter_count": 197,
+    "chapter_count": 198,
     "latest_chapter": "1.422231",
     "latest_date": ""
   },
@@ -1081,7 +1081,7 @@
     "status": "",
     "synopsis": "",
     "source": "kiryuu",
-    "chapter_count": 324,
+    "chapter_count": 325,
     "latest_chapter": "0.154105",
     "latest_date": ""
   },
@@ -1297,7 +1297,7 @@
     "status": "",
     "synopsis": "",
     "source": "kiryuu",
-    "chapter_count": 198,
+    "chapter_count": 199,
     "latest_chapter": "1.559678",
     "latest_date": ""
   },
@@ -1893,7 +1893,7 @@
     "status": "",
     "synopsis": "",
     "source": "kiryuu",
-    "chapter_count": 376,
+    "chapter_count": 377,
     "latest_chapter": "1.327142",
     "latest_date": ""
   },
@@ -1932,7 +1932,7 @@
     "status": "",
     "synopsis": "",
     "source": "kiryuu",
-    "chapter_count": 17,
+    "chapter_count": 18,
     "latest_chapter": "1.846362",
     "latest_date": ""
   },
@@ -1952,7 +1952,7 @@
     "status": "",
     "synopsis": "",
     "source": "kiryuu",
-    "chapter_count": 25,
+    "chapter_count": 26,
     "latest_chapter": "1.807699",
     "latest_date": ""
   },
@@ -5170,5 +5170,23 @@
     "chapter_count": 592,
     "latest_chapter": "592",
     "latest_date": "14/12/2026"
+  },
+  {
+    "slug": "lookism-big-deal",
+    "title": "Lookism: Big Deal",
+    "thumbnail": "https://cdn.shinigami.gg/thumbnail/cover/banner_1797347418682_h8qh05.webp",
+    "alt_title": "빅딜",
+    "type": "Manhwa",
+    "genres": [
+      "Action"
+    ],
+    "author": "Pak Taejun",
+    "status": 1,
+    "synopsis": "Daniel adalah seorang penyendiri yang kurang menarik, yang tiba-tiba terbangun di dalam tubuh yang berbeda. Kini, dengan sosok baru yang tinggi, tampan, dan jauh lebih keren, Daniel bertekad untuk meraih segala hal yang sebelumnya tidak bisa ia dapatkan. Seberapa jauh ia akan melangkah demi mempertahankan tubuh barunya... serta rahasia-rahasianya?",
+    "source": "shinigami",
+    "shinigami_manga_id": "b68bd8de-1494-489e-88f1-fa8b5a4f4d09",
+    "chapter_count": 6,
+    "latest_chapter": "6",
+    "latest_date": "15/12/2026"
   }
 ]
