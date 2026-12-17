@@ -627,7 +627,7 @@
     "status": "",
     "synopsis": "",
     "source": "kiryuu",
-    "chapter_count": 109,
+    "chapter_count": 110,
     "latest_chapter": "0.690712",
     "latest_date": ""
   },
@@ -814,7 +814,7 @@
     "status": "",
     "synopsis": "",
     "source": "kiryuu",
-    "chapter_count": 375,
+    "chapter_count": 376,
     "latest_chapter": "1.427426",
     "latest_date": ""
   },
@@ -1523,7 +1523,7 @@
     "status": "",
     "synopsis": "",
     "source": "kiryuu",
-    "chapter_count": 178,
+    "chapter_count": 179,
     "latest_chapter": "1.455158",
     "latest_date": ""
   },
@@ -5188,5 +5188,23 @@
     "chapter_count": 6,
     "latest_chapter": "6",
     "latest_date": "15/12/2026"
+  },
+  {
+    "slug": "lookism-prison-wars",
+    "title": "Lookism: Prison Wars",
+    "thumbnail": "https://cdn.shinigami.gg/thumbnail/cover/banner_1797431169188_fnygzm.webp",
+    "alt_title": "종건교도소",
+    "type": "Manhwa",
+    "genres": [
+      "Action"
+    ],
+    "author": "PTJ Comics, Pak Taejun",
+    "status": 1,
+    "synopsis": "Wang Oh-hyeok dipenjara setelah dijebak atas tuduhan membunuh keluarganya. Di neraka yang hanya diperintah oleh hukum rimba ini, hanya ada satu cara baginya untuk bertahan hidup. Belajar bertarung dari pria terkuat.",
+    "source": "shinigami",
+    "shinigami_manga_id": "7cfe0b47-2ca2-4cda-8046-1ea31948dee8",
+    "chapter_count": 6,
+    "latest_chapter": "6",
+    "latest_date": "17/12/2026"
   }
 ]

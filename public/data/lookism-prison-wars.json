@@ -1,0 +1,71 @@
+{
+  "slug": "lookism-prison-wars",
+  "title": "Lookism: Prison Wars",
+  "thumbnail": "https://cdn.shinigami.gg/thumbnail/cover/banner_1797431169188_fnygzm.webp",
+  "alt_title": "종건교도소",
+  "type": "Manhwa",
+  "genres": [
+    "Action"
+  ],
+  "author": "PTJ Comics, Pak Taejun",
+  "status": 1,
+  "synopsis": "Wang Oh-hyeok dipenjara setelah dijebak atas tuduhan membunuh keluarganya. Di neraka yang hanya diperintah oleh hukum rimba ini, hanya ada satu cara baginya untuk bertahan hidup. Belajar bertarung dari pria terkuat.",
+  "source": "shinigami",
+  "shinigami_manga_id": "7cfe0b47-2ca2-4cda-8046-1ea31948dee8",
+  "chapters": [
+    {
+      "slug": "lookism-prison-wars-chapter-1",
+      "number": "1",
+      "date": "16/12/2026",
+      "chapter_id": 0,
+      "page_count": 0,
+      "pages": [],
+      "shinigami_chapter_id": "88392530-f3c1-4d19-8cf2-acef69e6b6bf"
+    },
+    {
+      "slug": "lookism-prison-wars-chapter-2",
+      "number": "2",
+      "date": "16/12/2026",
+      "chapter_id": 0,
+      "page_count": 0,
+      "pages": [],
+      "shinigami_chapter_id": "17473684-94c9-4472-8254-b1dfbc62f99f"
+    },
+    {
+      "slug": "lookism-prison-wars-chapter-3",
+      "number": "3",
+      "date": "16/12/2026",
+      "chapter_id": 0,
+      "page_count": 0,
+      "pages": [],
+      "shinigami_chapter_id": "24b955a3-6650-4f88-a62c-3e3a2f3ffa6c"
+    },
+    {
+      "slug": "lookism-prison-wars-chapter-4",
+      "number": "4",
+      "date": "16/12/2026",
+      "chapter_id": 0,
+      "page_count": 0,
+      "pages": [],
+      "shinigami_chapter_id": "d7446983-fdcf-4485-9f4e-839a175ea86e"
+    },
+    {
+      "slug": "lookism-prison-wars-chapter-5",
+      "number": "5",
+      "date": "17/12/2026",
+      "chapter_id": 0,
+      "page_count": 0,
+      "pages": [],
+      "shinigami_chapter_id": "d170d148-7300-43fc-b842-5fc16c4f43aa"
+    },
+    {
+      "slug": "lookism-prison-wars-chapter-6",
+      "number": "6",
+      "date": "17/12/2026",
+      "chapter_id": 0,
+      "page_count": 0,
+      "pages": [],
+      "shinigami_chapter_id": "63528893-76fa-4f5e-8353-045b5a8ce611"
+    }
+  ]
+}
