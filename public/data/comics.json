@@ -483,7 +483,7 @@
     "status": "",
     "synopsis": "",
     "source": "kiryuu",
-    "chapter_count": 84,
+    "chapter_count": 85,
     "latest_chapter": "1.512189",
     "latest_date": ""
   },
@@ -878,7 +878,7 @@
     "status": "",
     "synopsis": "",
     "source": "kiryuu",
-    "chapter_count": 31,
+    "chapter_count": 32,
     "latest_chapter": "1.773198",
     "latest_date": ""
   },
@@ -1105,7 +1105,7 @@
     "status": "",
     "synopsis": "",
     "source": "kiryuu",
-    "chapter_count": 1296,
+    "chapter_count": 1297,
     "latest_chapter": "1.147848",
     "latest_date": ""
   },
@@ -1358,7 +1358,7 @@
     "status": "",
     "synopsis": "",
     "source": "kiryuu",
-    "chapter_count": 290,
+    "chapter_count": 291,
     "latest_chapter": "0.297105",
     "latest_date": ""
   },
@@ -5205,6 +5205,75 @@
     "shinigami_manga_id": "7cfe0b47-2ca2-4cda-8046-1ea31948dee8",
     "chapter_count": 6,
     "latest_chapter": "6",
+    "latest_date": "17/12/2026"
+  },
+  {
+    "slug": "the-flawed-knight-returns-with-the-power-of-the-phoenix",
+    "title": "The Flawed Knight Returns With The Power Of The Phoenix",
+    "thumbnail": "https://cdn.shinigami.gg/thumbnail/cover/banner_1797550841268_ib3k77.webp",
+    "alt_title": "欠落騎士不死鳥の力で帰還する",
+    "type": "Manga",
+    "genres": [
+      "Action",
+      "Fantasy",
+      "Shounen"
+    ],
+    "author": "Yuki Izo, Keishi Ozaki",
+    "status": 1,
+    "synopsis": "Terlahir sebagai anak di luar nikah dari keluarga bangsawan terpandang, Kai sejak lama dipandang rendah karena menyandang \"Flawed Crest.\"&#x20;\n\n\n\nMeski berhasil membangun kekuatannya melalui kerja keras tanpa henti, ia justru dibunuh oleh ayahnya sendiri yang mendambakan kekuatan burung phoenix.&#x20;\n\n\n\nNamun, di ambang kematian, kekuatan itulah yang bangkit di dalam dirinya, membawa Kai kembali ke masa lalu saat ia berusia sepuluh tahun.&#x20;\n\n\n\nBerbekal pengetahuan dan kemampuan berpedang dari kehidupan sebelumnya, ia pun bertekad untuk membalaskan dendam bagi ibu dan dirinya sendiri—sekaligus merebut kembali haknya sebagai pewaris yang sah.",
+    "source": "shinigami",
+    "shinigami_manga_id": "b9520dee-5af2-4cac-b76c-40f28f9098dd",
+    "chapter_count": 15,
+    "latest_chapter": "15",
+    "latest_date": "18/12/2026"
+  },
+  {
+    "slug": "lookism-2",
+    "title": "Lookism",
+    "thumbnail": "https://cdn.shinigami.gg/assets/cover/05e8dbb20620.jpeg",
+    "alt_title": "Updating | Oemo Jisangjuui | Lookism | 看臉時代 | 외모지상주의 | Hoán Đổi Diệu Kỳ | 外見至上主義 | 외모지상주의 / 看臉時代 / 外見至上主義 | Apari3ncias | Gaiken Shijou Shugi | Görünüşçülük | Oemo Jisang Juui | Oemojisangjuui | 外貌至上主義 | 看脸时代",
+    "type": "Manhwa",
+    "genres": [
+      "Comedy",
+      "Action",
+      "Martial Arts",
+      "Drama",
+      "School Life",
+      "Supernatural",
+      "Shounen",
+      "Mystery",
+      "Thriller",
+      "Crime"
+    ],
+    "author": "Park Taejoon",
+    "status": 1,
+    "synopsis": "Park Hyungsuk orang yang gendut dan jelek dirundung oleh orangorang di lingkungan sekolahnya setiap hari Namun sebuah keajaiban akan segera terjadi",
+    "source": "shinigami",
+    "shinigami_manga_id": "a1529ab1-5e71-43d6-bb77-754cb6338b67",
+    "chapter_count": 219,
+    "latest_chapter": "639",
+    "latest_date": "17/12/2026"
+  },
+  {
+    "slug": "how-to-live-as-the-vampire-lord",
+    "title": "How To Live As The Vampire Lord",
+    "thumbnail": "https://cdn.shinigami.gg/thumbnail/cover/banner_1795918621454_3t5qfj.jpg",
+    "alt_title": "Crimson Reset, 뱀파이어 로드로 사는 법 | How to Live as the Vampire Lord | 뱀파이어 로드로 사는 법 | How to Live as a Vampire Lord | Crimson Reset | 深紅の主の帰還 | Status",
+    "type": "Manhwa",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Fantasy",
+      "Drama",
+      "Supernatural"
+    ],
+    "author": "Moksu, Kim Hyungjoon",
+    "status": 1,
+    "synopsis": "Setelah enam bulan melarikan diri, vampir bernama Eugene akhirnya tewas.  Dijadikan korban persembahan untuk meningkatkan ketenaran seorang ksatria suci.  Tepat ketika hidupnya berakhir dalam penyesalan pahit, kesempatan untuk kembali datang padanya.  “Aku tidak akan mati seperti itu lagi. Jika aku benar-benar telah kembali ke masa lalu, maka aku tidak akan menyesal untuk kedua kalinya… apa pun yang harus kulakukan.”",
+    "source": "shinigami",
+    "shinigami_manga_id": "fe8d0f33-5e33-4025-bfd6-2746f1588bb0",
+    "chapter_count": 73,
+    "latest_chapter": "73",
     "latest_date": "17/12/2026"
   }
 ]
